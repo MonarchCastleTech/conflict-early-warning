@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "conflict-early-warning",
-    "generated": "2026-12-08T18:29:08.883839+00:00",
+    "generated": "2026-12-09T11:24:51.095447+00:00",
     "mode": "live",
     "sources": [
       "news_articles",
@@ -10,9 +10,9 @@
     ],
     "source_notes": [],
     "source_collected_at": {
-      "news_articles": "2026-12-08T18:29:08.563870+00:00",
-      "nato_articles": "2026-12-08T18:29:08.563881+00:00",
-      "exchange_rates": "2026-12-08T18:29:08.563884+00:00"
+      "news_articles": "2026-12-09T11:24:50.806927+00:00",
+      "nato_articles": "2026-12-09T11:24:50.806935+00:00",
+      "exchange_rates": "2026-12-09T11:24:50.806937+00:00"
     },
     "version": "2.0.0"
   },
@@ -24,7 +24,7 @@
     },
     {
       "label": "News Domains",
-      "value": "43",
+      "value": "42",
       "delta": "deduplicated"
     },
     {
@@ -41,6 +41,42 @@
   "live_data": {
     "news_articles": [
       {
+        "title": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T104015Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Air Power: How Power Distribution Will Shape Future Conflict",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlYyZlA4TjdwUUpmRUNaZXpNak5qNzVhREcyd3B2X3VjMkxlUkZNdWFUWE53QmFjT1E1YnFhQVZWenlublRjM2J6S1J1UlBGenZ4X1MtM2FaRGFrcV9GYXNGRFBTTXVSdklDMmJSUy1faHdEOXZVckotaGttTnp2eEtfZWg4VXZHQkNUZ2tEb2FYQklLcHpwUm9aQ3FVMHFlMWc?oc=5",
+        "domain": "smallwarsjournal",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T061834Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Afghanistan launches strikes on Pakistan as conflict intensifies",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWs1TWVZWm5aay1aS0JZWTlsWk5iQlRqeFB4VTNLcmUtMUF2dW5RcU5pTzA4M3M0NHNicXZfRG9XMl9Bb1gzVnhicGw3YmFKMTdXWUZReHdLdDhCY0JZVEp4M09fTnVzNDZySTMwWUtZaW85LWdVdlRheVlrMUNHWmpEVlc5TkthenIxQkJOemlob2UwUzBvaXhodkFTVExpbXRZY3Y5bjdYSi15bHotTU9CNU1LV2x2TGZDcHBKOGNjVTQ?oc=5",
+        "domain": "france24",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T003327Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Exclusive-Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1R1bW1qc3c4QWFmelg0MDJkbE1CdzhPRExzTGVoaUpiQmdBakw5d0dGTDdLcHA0eEdweVFacU9yZnQ1N0V0QjB1cDU1cFhadlJKUGg4UHc0NmR3LVNCLThJQjlhNHZqV0RIYjNRZUh1SUVGMHJuQi13N3NtcE1Nc094N0FfblpyV1M4V2JZd2x1bWNqb19xaTBqZ0N3aDNZNTFONHdkVzhScXJuV09XZVB4QTR3U3RqZnc?oc=5",
+        "domain": "al-monitor",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T061735Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "UAE trained Colombian mercenaries to fight Sudan’s RSF militia, report finds",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS3BseFBDa0JEMzRKOFZWUzFIMGlHQS1jZnBFMVlFYkJVUUtWMlZwaE5EX1FIYTlrSzFKZlV1bldFR3lOVEFJUzRPcnhKZS0ySWVIczZnWjBQSjU0RWRlVzlFY3NZWGo5NFJVTy1LZ1FTZEdxd1Y0cy1xVC1MV0Zvck9HcXhUR2xib3RyZHFCaHZiR3NPV3hsWVVoUmV3NU1Sa0tyNUFja2RoWlRSd3N3aC1PZ0ZjMnRIcW9R?oc=5",
         "domain": "npr",
@@ -51,47 +87,47 @@
       },
       {
         "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb2dzWkxUMHhuaTJ3OExaQkFxa1c3djkyLWdPVFBURnlZWnFBS1JMUmFrZEF0WWpBNGxtUFI4ZWd1cno2NTRvX195dElaYTVSSUZ3bVFFRVh5dU1qVjJGUUJJS3pQdW53SUxFR09XS3hTaDh4Z3ZreVd4cnRPazFrVnFqLXRCOTBUS2JwdFh2LWRhZm4tekdWV1pNMnpadjY3TXEtc2pKQQ?oc=5",
-        "domain": "unitednationsinlebanon",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrRlQzV2NxYVpmSlRDM3B3ZGx0cHhWdzdMWW9uQWtkQUhkR0FtZG1pTXV2a2dCTE14X0dtemFMckZaUkc5V1BvbFBxb2xsTzQ1YzBOejBObw?oc=5",
+        "domain": "unnews",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T134511Z",
+        "seendate": "20261207T144130Z",
         "source": "GoogleNews"
       },
       {
-        "title": "From silence to justice: Rebuilding a life after conflict-related sexual violence",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVzRYcTN3MVJOeGdOZHlFc2YzME95QXhZTzd5aHhyZno1UHlHVDRIbm9YbXo0LUx0QkkwcFpORTZYZ3B0OUVzMDVUbGlkMzhmRUZYcmYzUHZtcFJ5ZFItUXAwaDMweU9JT1lvLUphYUdJOVlXdDZvLWZua0tlcy12NDhGeWU3VG5uZnFzLXFGTEVPZlZFUWE5bU9oRFB5elI3QnlOczVWaTFEMUhXWi0xa1dLNFY0NjdZcHRrQmhVNXJuZDFodHd0SENDX1hvYVJRNmNR?oc=5",
-        "domain": "unwomeneuropeandcentralasia",
+        "title": "Iraq’s Zaidi Backs Down as Iran-Linked Militia Refuses to Leave Strategic Stronghold",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaVlRZVh2WmlZM0pFb25rNk15NjBpb0VDd0N2dmlaY0hpVmdrOEkzZnNiNnJUakVmZ1VfLWlCR3BFcHp5YnNKU293aDFRYVE4bFU5bUFSd2xCTEhXR0lCUlVZVHNtWVd2ZUxlUjUtOW1lU3RFaGhubGNWeHRvNmJoSzcwYWF0dHFkRF91LWNTb0RzSlBoNHdtWEI3SnRyX1hraGNQRDV5NDlhUG1zTHVlS2kwMzFnVVZXQ1hGSnYyUQ?oc=5",
+        "domain": "moderndiplomacy",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T120000Z",
+        "seendate": "20261209T071422Z",
         "source": "GoogleNews"
       },
       {
-        "title": "UN Security Council demands end to attacks on hospitals in war",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2QxSFIwOXVVbkRFQzI0RnNxN3hJcTFRdUxaRFJSSUtQLWY1N1JGb2FDRmdMcTFSRXFQNzJVeUxzNVExS3JCc05KZTFJZ0xZRHlZTFk5MjNJd3FCbDhyQVpKTzFBQVBUalZkX2dBTGU5ejhVMGx0cE51QVUzb0xXU19CRV9mNVJ5QjkyX21MQmx5aU9FaTI4UWQ4OExZUUpwOEFZeTh30gGrAUFVX3lxTE9oMVZrOGc3MTBlQ3I5ZlNIQWFHT1BKTjBmTXN0bUptaTM2Tm5fOFIwQ1IxUDNydkU2eG1Ja251UUplOGdUTlBGOWZ4d2VHMFFtS05aYkxQZFRzRVRCZTFtMmpsRkZ2dS1XVXpDbmtDdzIxX2NaV0hrWlItd3hneGtuZDczVkxLQlBiRkJyc1NDbk5URG9fbkFaQjZDdXh5UXV2elVQUnNjTzh6Yw?oc=5",
-        "domain": "aljazeera",
+        "title": "Niger - Key Message Update: Low agricultural production is worsening food access in conflict-affected areas, November 2026 - May 2027",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcEhiWHlHUkZGMkN0Z0k2V21ZTzM5aUdlbFZQdmM5REZ2QTdEUGVWeHd5WGU0dWJnUktzbEt1bGthODBTV2Q3WUVGd1hMQkRiZFhYOS1GbU5aZERaYThqeU5FcXU3Z0hzU2VkcHU4Mk9tdThxdjQ4M2plXzB1ZWpnTmNETEhWdTBGdl90S2J0UzRPLTdMcjllOFdiQ0dXdFpZVXdSMF8tSmZob3hBY0Zsdy0tNHlyLXlEclNwbzRxS3BiOVU4a05yRmk4cjdnbUN2Vkt2SS1wZFFaZWt2cV9ka3UyeVJvaDNiZUU5Tw?oc=5",
+        "domain": "reliefweb",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T150144Z",
+        "seendate": "20261209T031518Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Bangladesh: Social unrest and political violence add to the energy shock in clouding the economic outlook",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnN4VVFPcGtreC1JaVJzSFJkRVJfT1FOaDlEajZhLTJOdG4ybW1aLVBfelZfdEM4ME5pVDBSdUxoV0JmbkhiZkRXM2xBU2Z5T3ZYUVVOYmRpNlo4cHdDZ2MyQnIzRDZMQzBuNl9pdjZBSm5SSXAyWTB4MXJHLUptOGZJRExyRDVaQ3Nsbl9sdk5FWi1xcGtENGZFQ2NnRjlwNnJDSExGNUkzMjVvV0wyNGpXWlM3SVpRTWpXSQ?oc=5",
-        "domain": "credendo",
+        "title": "What led to Indonesian Papua's deadliest riots in more than a decade?",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ubjllWXh4ZXVlVmVTX0gwVzdTeld3QVJKdkIzOVB5ZWVrMjdRZG05c245SGM3TnhmeGRGdFhENldZb2dpVzExRGhGVldYRDhIbVBab2Q3a2VKZVE?oc=5",
+        "domain": "bbc",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T080805Z",
+        "seendate": "20261209T075031Z",
         "source": "GoogleNews"
       },
       {
-        "title": "HSE Board to Take Up Conflict-of-Interest Policy Despite Legal Counsel’s Concerns",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUGV5aDE5dnlKaFNoZXZtM3JzdTVQMHJrT25lYUMtQm84TExyXzdCN0lfTkM5Q1NRdjQ0eDB5ZURYZ21XWTF3TTRMRnh2UGNPMG91aHJiYWw0QWJTUEx0WHFzbUsxVFRpby0xQVhYSy10VEtJY0FRaEVDNy1QTTJuU2xhQWN5aHJ6Zms1S0tjRGtBWVY5UFZaSkVYYldOeFIxVWRBS1owcXF4R1Z6d1B6SEFHeFhOS005dlBsX2xWSkw?oc=5",
-        "domain": "larryinfishers",
+        "title": "Yemen Slams Iran for ‘Reducing an Entire Nation to a Militia It Arms and Funds’",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmcydUI4bDhBU2JYb3BqeHpxNHFoekk4a3J4MlJsdjdFR3pXWjR0aU01UEdFM1kxOWZ2Ykh3Qno1am9Wcl9CcS1wTm9YekJGNE9SYkl0SXhfVGJjc1BtMDdPYzhGQ0pNU3E5elRMR3ktUmtFakpJSm9tYkM1RzM5SThMeF9OWE5aSk5rOUhORWVRUWZKVnJEdHZPWXB4cHlPbzJSVVA0LXJkSHBaZGxqRlQxN096NmhPNXZueHhvMGUwQWl5TU9pRA?oc=5",
+        "domain": "asharqal-awsatenglish",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T181702Z",
+        "seendate": "20261209T071415Z",
         "source": "GoogleNews"
       },
       {
@@ -104,57 +140,48 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Civilians among 100 killed in Somali forces, regional militia clashes | Daily Sabah",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUU92aWtGdjk3LUhIeVpra0pwRk9mTUJWUWZIeG5Odllta3lCWFBfQWdwZmhocVp5RmcwY2FXdXZtVUw5cUROMWplZ2ZBaWg2YXJsM29kaGVKSnNlOGROVHU1U2Y5dWRGS0F2VTZjTlhOSnJaSUM5WXNkekx1RVBhZjRySV9jZ1VwWFo5NEU2V1FEbUtYelpVSi1jOU54NjBoWVJnRUR3TTR4ZDlz0gGyAUFVX3lxTE1wVHdyVXZ2OXVoT2s4Mkxub2lwRnhleXpYSlJlQTFsQ2xqWXJKYkJod25HQ2dTY0FTSjlTOFpsQjlJNzk2ZndLNFpHVkVERzJiUnB3cEVGNlBEWE9VYlRJbFlKVXJZN1FkRld6LWRZRnRvVkk0emNnbk0zRTNWb3EybTRLNUVHdGxySU45dzhqOVNWQlhJTFNLSzV2SUh3VjNyMVpoR3NKdm5WM2xlanhnRnc?oc=5",
-        "domain": "dailysabah",
+        "title": "Cofounder conflict spirals fast. Here's what it costs",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03VXE5ZFpTbWplUUF6UkdMWFZmRUl0NC1LN2c3NE5zNVBEUC1yU0dUTXpYdmdqS3BSRDhhMmdJS0Ytd1NxTnBjbEpBMXotaWhxR0dJaEplN3huQjA1LWdVMXJKQ1FjNXpnRnc?oc=5",
+        "domain": "sifted",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T101600Z",
+        "seendate": "20261209T104427Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Nigeria Conflict",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXladkNmaDhENlpqSkhMTnFFUWZFX2JtekV6R01WSlZ2S0NpMElDNjNZREZLY3RTektBVnF5aHBoZjhkN3hOWlZLeTZXNG1nT0ZFWkM2eE9ielhpeFZpczZGeThDdzN4UWl0YlR0MVRYXzAzQXJwV3FuN2xpOW5xQndPc0RfcnhmTUhhVWVPRDY1Ym9VOHNUbDdVVFZyVFRZazNjWUtyekFjejcySUE?oc=5",
-        "domain": "daytondailynews",
+        "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWtHQkctc0VYVlZ5emJsd0R2cUpxaWpDTGRVUHh0TFdqTE53UDZjbTk5c3dhd0pKWUNrdkZwZUY3eVdVbndiRmhSdjUtbFhTMkhmYmVEODN0MURXU0lzWWUyNlZoQjRlUUllSmJkT3p5N2p2c3FCOEY3ejZHcnl4dVAxS1VXaWs0VUtXRkhLUWxTVl9QSWNwQV9FT3o2cHpuZHI5ZFZmcW9PWmw2X25JSnc0VdIBuAFBVV95cUxOdW9DYktVN0dVTzRNTFBGWDl0ZFNCMGVGWHNVY1JCMGI2WDJxdV9oaGhpLVo0YmgxOW1acHZvYTFlVHRXb2FBN0xvd3pzdm5XLTZ0ZWVqNmpURUhiR0NIMUtOLTIzSU1sdkVKa3lEcEdXU21ORWt1OHdibFdPakRZQ2xhV2dyVkRHS1NQRElWclI3MWwxZ0Z4RVYwY1VpMFhiR05mQ1ZXeFFLdXpsekozQncweWJRY0NY?oc=5",
+        "domain": "aljazeera",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T155435Z",
+        "seendate": "20261209T104451Z",
         "source": "GoogleNews"
       },
       {
-        "title": "UNMISS leadership urges Jonglei authorities to end conflict and invest in political solutions",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMXlyYzloZVB3MlZvZEYyYzlfd0NSX2dRbWZPeC1JRUk4SGNnSTJfcE83MWpwV2F5ckZWOGRrYkM3NDFQdU9UYy1tTWFwREJzZDEtZHlQMHNEVEotOGNyOExIWlFBWEQzazd2bzFCdkxTOWtZcDJRcWhNSGsweHpmLXd4R3E2cGtxbjl2alNLMmNCbW9ENDVRaTl1WFdFQXVEV25pODlUbzdSaTNNMXN6cFhuQTZWU3Nabkc3a0R0NzVsdHlzQ3JLel8wVQ?oc=5",
-        "domain": "unmiss",
+        "title": "UAE using NBA to 'sportswash' support for militia accused of genocide in Sudan, experts say",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnVTZm5SVmJhVV9XS05JajIxMUdWV3RDcnVrSmRaWGVpUGdQQWRGNFFmZjZDRGJhbE5MdFYxUTFMOXdpeDNxUDFxS3FRMUY4dlFrbmlGWXNTYnNmbklVNjdjSlJVVlZLYlNvQ2hkZ191SGs1cXk2Qjkxek5sVVppeS0yM2lteW93ZEQ3RWZEUjg2MlZWZXRvUmVqTEhsWE9JdjU4THRTeEZQU1Z4emtid1VuUV9hZllZNjJwSkpncWlFdHB4QzVN?oc=5",
+        "domain": "middleeasteye",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T125404Z",
+        "seendate": "20261208T225700Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Four routine conflict counts forecast reported disappearances without actor network features",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzA4QmpMc2JUT0FvNVNPZmpzcnpiSThlWFRPRzBLVE56em5JcmlnMmcwRlNHbm1VUnE1Y3R0RWhVTkRYd3pVODNRM3RxSGIwYkJTZk5WOUoyUF8xWDduUlh2c0szZngyM24yOFdPS2pMVmJCTjByMERaTjhfaXdIQ1YxZFM3aHlLZTRibGlaUzl0dEgtQldFWXZfcHpSZGpWeTdSVkRiRlNjcW5LNUxwWk5CdlI4UUVX?oc=5",
-        "domain": "bioengineer.org",
+        "title": "Lisbon mayor denies conflict of interest, bypassing council for village project",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQWkzLS1kbnJIMmw2LW4wbXlodEotckFxUnVFRDNLRlRTUTJyN0JJeUNjcXNLUDBTNkI2UFVzRWI0ZVl4dTZ1MzhqZzlJaHQ2ZGVicUhyNmxranVvanNBQmt1Y1puM0tndzFzTHNFMEpBNWFqQnl3YUl4dEpQNzZJMnVfbUNJN013REFIV3ZLVDJlcDhEWXQ5MGlFVFRLaEhDTmt2STBGbkxXLW9mTmFERjJsSEZ6NGtMSmFmNXZoNm9yLXRqQmZXX3kzVmdPZ2YyM2Y4TjdtSU4wYzdUbVhJcE4zOUw2VHppbHF1Mkc2Nm9wMkZBeFhBYzNma0ZQdm03T0E?oc=5",
+        "domain": "wfmj",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T182135Z",
+        "seendate": "20261209T094500Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Can't rule out oil at $150 a barrel if Middle East conflict escalates: Dan Pickering",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZVY4U3VRcHpwMXRKVmxSb1ctbDlvZlFiWGdGejQ4Vlg0dS1JTEg3eEFNUWEwMVdyRUdjNy0zaXZzMUpMMVBOZTh2WGRqVkpUM3JudG9ZZ1ZTNUhFa2pUcVlzcVRSc0h1eWNXUVVCR1JmVHB0MUVQUUpKdy0tcXhCOFhISjB1S1hTYnNvcDlIOXE2aEtRR1pCdTFMSkpTUk1NSmgzWHJ5a21VcmZY?oc=5",
-        "domain": "cnbc",
+        "title": "From Seasonal Trends to Early Warning: Leveraging Multi-Year mVAMData to Measure Shock Impacts - Evidence from Haiti, Cameroon, Mozambique and Madagascar (November 2026)",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQV01pU2xzd25HenQ5SGdxdEg4QXBjSW9YWlJGWmN5UlE2WlZBbmJPbklIckVGbDZxbGkzVHdXdE5vVFBiVldNN0x2NXhJMHZqbnREbEVNMk4ycFVoUjZKMkRSRHZMc1dFNmg3Q0hiWWhBU09JSzZYX1oyU2xNcWpKYnFDeUFKc1ZXcC00alVneW9LMVNIU1RQckxSNjRwS0x1ZjRZUW9WY0NEa3pYLWRwQi16cDFkYVdSWG9iMHY3ZDlteS1jRkptMWFqUnR6VzdnLVdiZUFvanhzYUpSZzUwMFIwdTM4cFhObDNtYzU2REdCcHVvT2U3ZURSM3hRbFdRcWROUHRsOW5uNjNLTkV6OEhzbTc?oc=5",
+        "domain": "reliefweb",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T025626Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Satellite Imagery Tracks Ethnic Cleansing in Armenian-Azerbaijan Conflict",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTJSb0FKWEtzaWxKSG9reU9zSmJkY2FERkZZY0ROMlo5cUNjY2FXWThwTndhT1NmWW9KeXpnWVFSZ2pJc1hWV0tiamQtNmtGem9tejNWM3R0SUw3WFhiVEg3REJrME52M3ROYmUydzRLN2RNNVhzbHp2QTdRRWlsM0VsQlo2YUtuazlkcUVUbWU0T2FEbEJlcHNuQXVBUldWd0pnb1FPVC03bGZSTkEyQ05Eb3lFeWM?oc=5",
-        "domain": "thecornelldailysun",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261205T231640Z",
+        "seendate": "20261209T083958Z",
         "source": "GoogleNews"
       },
       {
@@ -167,12 +194,39 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Democrats Prepare Trump Conflict-of-Interest Investigations",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYV94Q3lFbVNJcDdJZDVTQURfenZjUWNBYTVjSEhvLVJVOHpIZDhkN2p4UWlwZTN2WlZXcUpmd3FYNGl6dUhaNkw0MFJOSDlaRUg2cEVyUEhQVC1abmxnc1RNQ2pxcUt2TjlraU9scWhaMEZMZTYwSmY0bGlhMTg2VjVYa0ZoU0xidUp2S1czMGxoYVk0Nk9lY183UDEzOXNieHNYRTdJVm41dUk?oc=5",
-        "domain": "lavocedinewyork",
+        "title": "HSE Board to Take Up Conflict-of-Interest Policy Despite Legal Counsel’s Concerns",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUGV5aDE5dnlKaFNoZXZtM3JzdTVQMHJrT25lYUMtQm84TExyXzdCN0lfTkM5Q1NRdjQ0eDB5ZURYZ21XWTF3TTRMRnh2UGNPMG91aHJiYWw0QWJTUEx0WHFzbUsxVFRpby0xQVhYSy10VEtJY0FRaEVDNy1QTTJuU2xhQWN5aHJ6Zms1S0tjRGtBWVY5UFZaSkVYYldOeFIxVWRBS1owcXF4R1Z6d1B6SEFHeFhOS005dlBsX2xWSkw?oc=5",
+        "domain": "larryinfishers",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T163536Z",
+        "seendate": "20261208T181702Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "‘It’s like Tom Brady calling Raiders games’: The conflict in government stock ownership",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONC1EYk1IajQ3NDhSTXp2bGt0RWlQNzhMeHpFZ0VnZHRrLUJ0NHVMWUZ0Rm5pUkpZMmRPMFBIaG9CMlRsX1lvRlNJMGY4TmxfOVdVYTdJWjVFMVFrQ0xqOWs1UFdlZ2tEb0tYUFlsR2lwT05kdUE2Umo2NlBEalI1Y2d3?oc=5",
+        "domain": "cnn",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T205131Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "MedAire Focused on Continuing Conflict Risks in Middle East",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDFBX2dEU3M5ME9lZHh1am5RMVBuRXNZYzZrQ1V3TXBxQjFoZ2lpLUYwdllTaTd1YWxFb3VISExFUkZ0WXMwYWZIalpkUXRCUExUSWI2STRsdFlWVlVYRks3YXRWUVlUX3p3UXUwZEpXbnd5TG9kTkgwTFQ5MTNQcTJrQkZOaXhYT28xYjdUT2RGSWx5VmRJeFY0bm5pazhmVDdGZXA4aGs?oc=5",
+        "domain": "aviationinternationalnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T070938Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Somali city of Baidoa mostly under opposition militia control, residents say",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2FsVW1vNlduRmxnblZPdkxxekZVc0dLd1VsM0F5WFBZOTZTQUE0ek52QTYyZ2tnOG02YlVvd3EzQUxpQ0JMT2lzaEhnRTk2SnBueERGeTk3b19CNVNUS2ZhSGRzY2JZRUx4REtIZ1BNUTNrdmh0bUVjWUZvZTE5TlRmcnB6ajhrYXBlYXc4YmtGbEdYNXNTdy1KXzVJai1vUWZfQnExa3lZWFZyd093?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261207T123258Z",
         "source": "GoogleNews"
       },
       {
@@ -185,12 +239,39 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Louisiana gas prices fall despite ongoing overseas conflict",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRlNsRDc5RmJGOWNSRDNvTEpHT0d3RDJScDZobDhNeTR3ZWNneGFhUElFWlNmNUdZVHEtSGVQbXg2THk5aUlFZUZUb0hKdW9LQlFzcUxWR0NOQjlSd3hOSzA4YmRZZERVYTJmeThCR3BWTHI5ZE1KanE1SXFsajdIRTIwOFdDemVneEk1RDZralJZMldWRUlv0gGrAUFVX3lxTE1vbmVma2cxdG1ZcHhvUVpfWHVWS01JTmtOOWRwejdELW5MVWp3Y3BrQVd0LWRVYjhJR1JqNHZmQzVOaDBmWXJXRGUxU2xPYldWeWNYZThFU3QzOFdoX2l1YVJ4U2FZcGEwSlNqTWYxV2FIRUg2V0pyUFhJYVlTYl8zaWJVenY5bVdyLW92UlpEWGF4REF5NmxpRkhmQVpCcXRjRWtfRXVKM0hiZw?oc=5",
-        "domain": "knoe",
+        "title": "Mozambique Conflict Monitor Update: December 2026",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNVRieWc3NXhkWUo5YlUzbHQ5U0dVNGFiMGFJV25uNFEzNjNSNW1WVDRzLU5EekxQN0dYdG55bUFHWUExMmNnd1dMeHRTZHRJbkEzbWdWbHhNV0Y0bng1YktGeUpLSHdUY2EzaFg0MkNoM3Bzc1hYU1M0bkY2c3F1bTFRSVFyZk0yd1lsVTNZLUpFZw?oc=5",
+        "domain": "reliefweb",
         "language": "",
         "tone": 0,
-        "seendate": "20261207T235000Z",
+        "seendate": "20261208T160305Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UN Security Council demands end to attacks on hospitals in war",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2QxSFIwOXVVbkRFQzI0RnNxN3hJcTFRdUxaRFJSSUtQLWY1N1JGb2FDRmdMcTFSRXFQNzJVeUxzNVExS3JCc05KZTFJZ0xZRHlZTFk5MjNJd3FCbDhyQVpKTzFBQVBUalZkX2dBTGU5ejhVMGx0cE51QVUzb0xXU19CRV9mNVJ5QjkyX21MQmx5aU9FaTI4UWQ4OExZUUpwOEFZeTh30gGrAUFVX3lxTE9oMVZrOGc3MTBlQ3I5ZlNIQWFHT1BKTjBmTXN0bUptaTM2Tm5fOFIwQ1IxUDNydkU2eG1Ja251UUplOGdUTlBGOWZ4d2VHMFFtS05aYkxQZFRzRVRCZTFtMmpsRkZ2dS1XVXpDbmtDdzIxX2NaV0hrWlItd3hneGtuZDczVkxLQlBiRkJyc1NDbk5URG9fbkFaQjZDdXh5UXV2elVQUnNjTzh6Yw?oc=5",
+        "domain": "aljazeera",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T150144Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "FCPA Docket: Ex-Vitol trader fights sentence, alleging Quinn Emanuel conflict",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMFdWTGZYaDUtRzNLUFJ5MG5BeTAtNWw1V2VvbzZuQldiYUg0bTZhYnZsWUJHeWd3WnZqR1FRXzZjWHlHZ3dBN2d5OWVNOVl6TVZYNFdLVk1neTRfLW5CX21qWHN5QWRkTEdySmtxNGNSaHlkZi1GVFJVWDQtYi1tQVJrSmxfQVlxb3VCdndmYm80c0EwM3pvQjFwVWpKaVVUUm1sSlltM2NRaXFaTm9YTFFaU2cwV3dUYWE5X24xNHVIZnZhd0x1VUoyMjZsSzlud1RUQWhtWHJJaHc?oc=5",
+        "domain": "globalinvestigationsreview",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T230222Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "From silence to justice: Rebuilding a life after conflict-related sexual violence",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVzRYcTN3MVJOeGdOZHlFc2YzME95QXhZTzd5aHhyZno1UHlHVDRIbm9YbXo0LUx0QkkwcFpORTZYZ3B0OUVzMDVUbGlkMzhmRUZYcmYzUHZtcFJ5ZFItUXAwaDMweU9JT1lvLUphYUdJOVlXdDZvLWZua0tlcy12NDhGeWU3VG5uZnFzLXFGTEVPZlZFUWE5bU9oRFB5elI3QnlOczVWaTFEMUhXWi0xa1dLNFY0NjdZcHRrQmhVNXJuZDFodHd0SENDX1hvYVJRNmNR?oc=5",
+        "domain": "unwomeneuropeandcentralasia",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T120000Z",
         "source": "GoogleNews"
       },
       {
@@ -203,129 +284,39 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Landmine kills six women in northeast Nigeria: militia",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWkhTb3FJM2ZjaktqQUczaXNQR2R4M010RjVOVDRwaVh3ZnJ5ZmVuTlJKNUFVTlhYRXZRY3ZSai1LQ0J4bnZwVUplWFZwYnZvcmQ0ZGs3Z3NlMTZwUjhDc3JrXzVnR3ZtS3NvUlBqdWZqMklyQV85d3M1eGx1MTI4amxISU1ZdmhHMWo5YW1vZkdpdHAyY2Fr?oc=5",
-        "domain": "arabnews",
+        "title": "Iran reiterates stance on conflict",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PdUJSYzF3TGFCYTFYeHY2U29kUVQ4bFdtM0NDUXd0WmtnZ0k4U0UwM1YzOVo4VUx2WlVOR3Zjak84am5YbkVpS3l1S19uSGYyVS1INmhoUk9WdWdXSlJzVmh2QlA3aVhvSm1fYXBjVVBvdkRmY2hRaUNPS1NGZw?oc=5",
+        "domain": "chinadaily",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T154413Z",
+        "seendate": "20261209T010820Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Somali city of Baidoa mostly under opposition militia control, residents say",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2FsVW1vNlduRmxnblZPdkxxekZVc0dLd1VsM0F5WFBZOTZTQUE0ek52QTYyZ2tnOG02YlVvd3EzQUxpQ0JMT2lzaEhnRTk2SnBueERGeTk3b19CNVNUS2ZhSGRzY2JZRUx4REtIZ1BNUTNrdmh0bUVjWUZvZTE5TlRmcnB6ajhrYXBlYXc4YmtGbEdYNXNTdy1KXzVJai1vUWZfQnExa3lZWFZyd093?oc=5",
-        "domain": "reuters",
+        "title": "Bangladesh: Social unrest and political violence add to the energy shock in clouding the economic outlook",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnN4VVFPcGtreC1JaVJzSFJkRVJfT1FOaDlEajZhLTJOdG4ybW1aLVBfelZfdEM4ME5pVDBSdUxoV0JmbkhiZkRXM2xBU2Z5T3ZYUVVOYmRpNlo4cHdDZ2MyQnIzRDZMQzBuNl9pdjZBSm5SSXAyWTB4MXJHLUptOGZJRExyRDVaQ3Nsbl9sdk5FWi1xcGtENGZFQ2NnRjlwNnJDSExGNUkzMjVvV0wyNGpXWlM3SVpRTWpXSQ?oc=5",
+        "domain": "credendo",
         "language": "",
         "tone": 0,
-        "seendate": "20261207T161052Z",
+        "seendate": "20261208T080805Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Lebanon braces for further unrest as Aoun signs Hezbollah case referral",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFhYc29pTGlVbE5VZWpCNWdRUnVPU1lVV3AxNlBaVXFTTWFkMWladzVYaDhFalhJZ2NTZkZoblR5NXR3QllXSUs1SXJ1WjNXSDdlTHpyMUJpVWtDRU5lU1VYa2dQX1l0NVEzb1Blc0RZbl9MMy1XUmR3ekxzbnU5RzN5LXhoUTJjT0V5M0Jvb3JhYXlRSkZ2RWNwVF9IM2xJcEc3S0xmOHVOcGdnZEJ4RlU3UkYzUGkwcy1VLUwzN1pWRWc?oc=5",
-        "domain": "thenational",
+        "title": "Four routine conflict counts forecast reported disappearances without actor network features",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzA4QmpMc2JUT0FvNVNPZmpzcnpiSThlWFRPRzBLVE56em5JcmlnMmcwRlNHbm1VUnE1Y3R0RWhVTkRYd3pVODNRM3RxSGIwYkJTZk5WOUoyUF8xWDduUlh2c0szZngyM24yOFdPS2pMVmJCTjByMERaTjhfaXdIQ1YxZFM3aHlLZTRibGlaUzl0dEgtQldFWXZfcHpSZGpWeTdSVkRiRlNjcW5LNUxwWk5CdlI4UUVX?oc=5",
+        "domain": "bioengineer.org",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T141500Z",
+        "seendate": "20261208T182135Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Trump’s Nvidia holdings raise conflict-of-interest questions",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaDFKcnRmLUNxaC1ZTkVVSWxkS1lWTVQzS0tPamFyLWFmY1dqSzRqbEFJblFSUFdNeWpTUXFyZ3dHZTVuWHBIVUdwZzJDc19ldXk3bno2V2c0cGlBTi1WUGRETE9oS1ZfbmpyT0VOLWNrU0pEWVAyZm51dXJ5ZS1MR3l6VkZXbFdRTi1SV0tlWk41R21CQnhWaFk5XzNTV1JDR1FJT0t3Qmp5RUQ3M1E?oc=5",
-        "domain": "cnbc",
+        "title": "MSP probing NHS Grampian scandal rejects 'conflict' claim over mother's job",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnZXEzMG9wUUZLREFXcVNWdGg5STNEZmlCRldrdFJ6bUpNbHdRS0xORkdNNTdnSDlHaXktVHpTNUcxczdVNHBMMkxHTFBRNHdvQTdLWTBmZlRLcGc?oc=5",
+        "domain": "bbc",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T115147Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "How the Balochistan insurgency reached a Canadian-backed mine",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRE5LeUh1ZnotVXFvLUNvekZSM3pDbG1fV1Zoa1dQT1pHOHJCVlV6QngzNmhybWlaem8wdUotZC1ydWVMZVdQcmVvYkhMWmZ2S1hpTHNwUFVMNVJtc09CcnlCRXczU3JnQ1hBTEk0Q2trelRFV3dORlBPUG0xTFFDQU1yTzFzOWZNNVl6QzBhaFdGOVlOc2c5OWlRMDQ?oc=5",
-        "domain": "theconversation",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T151314Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The Middle East War’s Long Shadow: How the Middle East conflict is straining food, livelihoods and aid across six countries",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVndPVFV6TmIxaFlZNHNUbktXVDVSQ01BZ0FFalQzOFV6WE5IeXhqNmNCdXhaUlUxeVVxVzg5YVN1SlYxdmNjUEEzMkZfdE1LSlFsd1UyVWtRQ0VXX1lnMW9RV1E0Qmhsby1zU2N4bnplLUZ5TUY4Z184cmZNOWtHRVNkT3RKSFQ1MzFxU3VSUkU2cG5jZ2VMUWswNFRvSjRCOHJiZTNMTzZ4S3REVzBlbzNrM1pxVmlXRWV6VFYxNkxCeGJmUThFbEFkTEoyMGNUbHhQbm1qT3hPV1lTXzBV?oc=5",
-        "domain": "reliefweb",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T052041Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XTWR0bC1haG1lY2VycjFLQVQ4bjFYU1VBaW5Lc3BNTTU3Sk0tdm5XLUVHTGp3T0hhbHBjZm9TV1JHeEtsZG80U2hwRnZBNzlGcnN4UG9Vd2VGX2dQcFc2TjBuU1RKQ3YzSWFiS2tNM3haeGg1?oc=5",
-        "domain": "substack",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T163036Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Israeli government rushes through settlement changes to entrench occupation",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2E0WklHaXJkRHpEMU1qTjJ2aTdCdFB2NktLM3UyUnd1QzEwM1c4cS1NY0s4MTVkMkJhSEJLYXdkUzlsX2xIazJHdzhQVUxpMVktR0VjVlo3QnFVVUFoQXFFZlBGYWZXdlJCTVBPa0ZsbDBZTmQybmlGLXpiZEpjTmRkNTRCYW5wQ3V1azAycU9JM1h6NVRFVWtZVU1mdUpxRE5mbnhaUk1MZlVta2REQUdpR2tqWTjSAbwBQVVfeXFMTk9QVGxTeXlBV3d4QjRET3NOQkV5WEdTbGlQbDd6RlhtTXozdmRHZzE3Q0pPbWplamsyYzJtcXVRXzdOZFVMMzJOY3NKa0lRWjBtWEdTTmlncWw3b1VJVDZsbEtoRUlMSjFrblZtaGE0SFFRTjNhcGtLZWpyV1E4VGZqbzJ0WkxnbG9Sa2xWYlk4NDliMHJEUUkwUlB2cXlVcWJfV1hXd3lEbHFSUEJkSkFueU9QTlFuUEJVQzk?oc=5",
-        "domain": "aljazeera",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T131614Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "AI, conflict and consumption: How global shifts reshape economies",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEFjZ3VrX3haZ3lqSDNPR0RMcUhYeUdUTHFVYmxCU3I5QXBQdzlVX3lPcHFIT2l1eThoelNKUjdxazBVTENxUmdhZVNHM2MzM2dSWl9LbGxZRTZfbDVuZHRWSnVmbXFUdUJYdkY3ZEhxb2NnTkFlbDhzZUxoTS1oOHhqa1owYm1kTjNGVGN3V2xzUnZLc0JUNXdCR1hRR0xxVHc?oc=5",
-        "domain": "dw.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T195517Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Water, Peace and Security partnership launches Phase 3 at UN Water Conference to boost locally-led conflict resolution",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbDdSMDJUQ2Zib2xhTm1fTGdBa0t3YnZyZTlvRTFwQUNmZjJjOG1Ed3hGcDZyNkI4TFpIRENod205V0huMmNXakVhYi1HOWpKT2duZGJpVTc0cldWSElvbHc3T1FzT3RuMktOcnBSX29FU1JVSjhvWXJydkxpRVNSaE12R1ZFR1Z2T0FpUUVyZUdEdXp5b29wcTkzY1NETlg2WFAyZllHRUxHRVI0LXVLLUthWkNaNHZvdzl6Wnk5dF9WTV82bHRZc2JReXl4UFhPZ0dvVE1B?oc=5",
-        "domain": "thehaguecentreforstrategicstudies",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T085231Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Conflict of Interest Allegation Filed Against Pleasant Valley, Westlands Board Member",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc3FoUlJxSURUQ3VLNWU3Q0MzVnZEUEVkV0Zvc1l4TV80SnRWZkZpQlhXRUlQSlJXMWtfY0xack9xUE94eFdXMkJpMFVZZi10WnN5WmdaNnM3UWxBZUpzLXZCc1MxVnZkYzZOczB4VzFTZkNNMHpEMXh0NmdCeDNRT1FZZ3hTMFlaS0hqcVF1eWl2OTJBMkFRZENrN3FVZzJKOV9NbEQzWDFqdjZLelNBSTdadVh4QQ?oc=5",
-        "domain": "gvwire",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T180952Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Online hoaxes may have sparked Papua unrest, but did land grievances fuel anger?",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVEczbk1HRXZNalcxRVJRXzJhWm9WSC1GQ2liMjZXQVc1LTAxUUc3d1FxX1lQS1hhakEyaV9ubm4xaHBodGJXc3FaNzZ0Z3JnRDJkcnpQUlFLeEtaUGxtOVA0cmRWeW5Xa2NhQzhlNmx2a21jX1ZzcXdSLUpQVHJ6X1FsUzI3Z2pDSExFWHV1T3ZhS3JGbTBEMUdaOGJNeFNwd01TTFN1NzkzWkt2RkJoa2xXSmhQX0N4cVhiN3RXcnF4VU5wbTVFS3pyaEhvVjBWelNB0gHTAUFVX3lxTE8xLUVlZ3oya1RKUDNFdHFVcmJ6S0hCckxNNTRYOHRwdE5pQWh3N09hdUZxR2JHVUI3aGRhZFRYSVQ0a21pWEFnQWZxZk9NZWw4anlTZnNpcVA5T2V6U3hlTTk4b3NKMmhJTHJkZ3E0bUFfVFRtQ2lGaEFFLTAtbjBVZ3pzWXptaFBMVTc0aXdKd3IyV2dPSkhTdlhMRzhTSFpZRnJ1OXBoVkRHNXQ5MkdXQ0pMODczQkd0cU9xbnBmWnY3Qm5VSnU5N3F6bzFwblRhY1E?oc=5",
-        "domain": "southchinamorningpost",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T025528Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Houthis strike landmark Saudi skyscraper and power plant as conflict escalates",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ3VOSDdHbmEwbXZGSmdFd1paNXU2Z1ctTlNKUG5jdzZqQjRVS3RaUHQ2QjZDSzZEQTNGb2d5ZmgwMjROZkZKYmswMWJkRFIwSlZvR1BRRWd3Y1pxb1NNRnRwd1EtMDhtMEQwOExoTnFNOUtCekVaTG94eFdwVzF5czFfMkVIZjYyMHVZaDFndWtsQWhkZjlpRTRQN3VjZXAyNk41YVlIOUVvTkY5Q0dyaEZ0RFlpLW9IU3lyMEZxRXRmR3RELWh2ajdRNGxpWTRsczVv0gHTAUFVX3lxTE44bFdRcGk0QUhwbW5CeHNMYjVhM0tSYll6VGZCbURHZ2JZY0w0dEhzVVBfZVc0bEEtNFc1Y3dVb1JVUllYSFpBZ2x3cVgzTi1qYkdMY3RyT0I1UzJEQkt2SWxscjVySEt0aDVVTnlZRjNJeS1RTHJMTEw2RDY5NnM1ajBITEY1X1R2OUttbG5KSXNFSDN6VTZxZGxXSmVLX0E1QTVGR20wbHh3bnZqa1BIX0ZHZVo1aEs5YWZ2UUlHMF9UQW1Ma0dLYzUtMlQ0Zk40VVk?oc=5",
-        "domain": "southchinamorningpost",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T011309Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Eisenkot's pick for economy minister faces a potential conflict of interest",
-        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdldNSnJIbGRCdTh2QUVUeWhPLVFGdlhGVEN2dllDelRPc3RzZDdQaVJ4UHFZUmdIaWJkaHB6NTlsVGhhMDZBYTNOWTlyUjJsOFhCRWpMblJQeUdNdlF4SUd3VGJXWFJqd0lGTE4ya0JVaEtCRDR5cFdOTmN4RjY2WlZsSjd0ZkxUNGxEUzhpd09TNlhuWnp5bDJPRThUYmNIaHlCVVV5ZkdZUFI2NFFqRFgySmNNRS1nZFRlUVNsWWg3Qzhwc3RXOExPSU9JRlc5YlJJcmR5OEtkMTJSMTFIbVdtTXBvWmR5dHNvdWJTdjN0MldwMDQyTEhaTkU0SnFtRHZCaTZ1SjNWNHlBSTE5ZmtXYWdGcS1aQmV4T2labw?oc=5",
-        "domain": "haaretz",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T190000Z",
+        "seendate": "20261208T182442Z",
         "source": "GoogleNews"
       },
       {
@@ -338,21 +329,39 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcUg2ZER0VV9kQk1PSUJ6VmFLSlNoWmhlVk5ORzFaUjBPSUQwRW9JWkowN1BEdUVhNTBFcmstU1o4RTJGUWNJS0tHQW1UcEhzSG1YcFRxSnFjSkUwb0c4SXFuYWdhemMtTm9hZ1RQYXBFZXBNZWY5Zy1ZR0tyX1F3eUpnbWg1cW9EWTVLdjBLZXl4WHlLYmwtZ1EtVXY0d0Fua3NFb1BR0gGrAUFVX3lxTE5rOVRrTnJET1Q4TGNRdDhpdmVxUl9acFhkX3MydjFiV195aHdfMWFHUVhCU2V4WU1QVUFxVG85SU1jUU1MZUstbzBHOWJvNVVEbV9WMnJWWks4SUNXbWRidnZJTkxtUUFKb3lYdFg0SzRkTENqOE1hb1kyVmoxNEFwZ3BtWTFGZm5kT0w1UVNpZ3hZa0RWZGlrNW9BbkFvMnRlU2lqa0NWdnlFZw?oc=5",
-        "domain": "aljazeera",
+        "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX1R0MDcwNjBaeXlOcDZCLUZSeXlieVhFaWNqSEVVSDZQbjBUbUdMem9Vcko1dlBBM3pZRUlFdjNGQ1hkQXE2NGU0RU1uWlNzNGRpOE00elJsMUZUYUZBdWdiQjlvaXdWYk5MSW5oZDg4bFA3SkRpQ0o0UUUzMGVPcmhieW5CLWV6cVI0SzN0Mkg5LTdGanc?oc=5",
+        "domain": "thenewyorktimes",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T082905Z",
+        "seendate": "20261209T090400Z",
         "source": "GoogleNews"
       },
       {
-        "title": "‘Neither War Nor Peace’: Iran’s Araghchi Urges Trump to End the Conflict",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQjJsdTU2QUlmeGxoS0ZTSGJudTR3VUZTUjdxOHhHWmRyLXYwZTNoX291RzhqZWxDRWRsYWh1VVF4YUp1bXJiMXNIRmpiMjQ2YkptN2g5ZVRHT1I2NHpOYjVUWjVVLXQtMWdZMEc5Z1ljeGFwTndhUVl1OWNnRFFOZGw4RDJRX2VWYXFRZWw3LUNhaFRUQURLdUlFQmxoM0Vxb09kSA?oc=5",
-        "domain": "openmagazine",
+        "title": "Conflict of Interest Allegation Filed Against Pleasant Valley, Westlands Board Member",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc3FoUlJxSURUQ3VLNWU3Q0MzVnZEUEVkV0Zvc1l4TV80SnRWZkZpQlhXRUlQSlJXMWtfY0xack9xUE94eFdXMkJpMFVZZi10WnN5WmdaNnM3UWxBZUpzLXZCc1MxVnZkYzZOczB4VzFTZkNNMHpEMXh0NmdCeDNRT1FZZ3hTMFlaS0hqcVF1eWl2OTJBMkFRZENrN3FVZzJKOV9NbEQzWDFqdjZLelNBSTdadVh4QQ?oc=5",
+        "domain": "gvwire",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T032655Z",
+        "seendate": "20261207T180952Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Jake Lang Burns Quran Amid Unrest At Memorial Park In Wheaton: Report",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjVrakVBVk5qUHBySGxRc2RLSmFrcWxIMjRwZ1JGTFAwUWw5SWJldElIeW94bDZYd1JuQXlXaHBlQU1QaDBodUNRRTNjbEtWNWNPazJmaU9iVmhVUVpEV1lxdUJfWG1PS3ZOWklBZXItUGZSSFhSa0JYaTlsWVJUZ0lQZklmMUFoM2l6UVFWZUx2S1BOMWhiNk50YldPd9IBtwFBVV95cUxQREJPUW5PWTF0V2Y1N2lpNTMtWkswM2duTjF3UmNCVS15czkwZDBvR3UtNVA0V3kwdWlvWHRpaUY5U2gxdkM4M0hLbzRvQ3J2S0ttbFhuZy13bmhkeGttMGd2MW5CTWxoS0wwZFc3QWhLLWVvMnZKVFZBR0pHOEI0VlQ3QkNtYXUtZll6NzRuLVl5ZEFfS0lpaTUyc3VyeG5lX2ZfMnE5TXlnS2dObHktMkc1RFNPdUk?oc=5",
+        "domain": "patch",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T033700Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Lebanon braces for further unrest as Aoun signs Hezbollah case referral",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFhYc29pTGlVbE5VZWpCNWdRUnVPU1lVV3AxNlBaVXFTTWFkMWladzVYaDhFalhJZ2NTZkZoblR5NXR3QllXSUs1SXJ1WjNXSDdlTHpyMUJpVWtDRU5lU1VYa2dQX1l0NVEzb1Blc0RZbl9MMy1XUmR3ekxzbnU5RzN5LXhoUTJjT0V5M0Jvb3JhYXlRSkZ2RWNwVF9IM2xJcEc3S0xmOHVOcGdnZEJ4RlU3UkYzUGkwcy1VLUwzN1pWRWc?oc=5",
+        "domain": "thenational",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T195336Z",
         "source": "GoogleNews"
       },
       {
@@ -365,48 +374,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Top US commander seeks to define 'victory' in Iran war nearly 10 months into conflict: Report",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UZW9hNHJieHVUTG1mVE4wd3dfY0dSamlfYktkMnhwSHRpdlVzSEVTOHRZdlVMaUlGWm9XUWFtaHA3ODc5WGVrb0VGU3JTdktmN0NCQnVvNkY?oc=5",
-        "domain": "trtworld",
+        "title": "Finding common ground in a time of religious conflict",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjRVFJREl3UzktaThoNENvNGpPVTJFTzhCTGZ0UUxsdDdOeTRPM3dfeHljNkd2TnlxNDkzdXp0R2IxSVFTWFQ2WTVBQkoxQUxFOFFNMEdUT1Bicl9MSWxIU3p3?oc=5",
+        "domain": "broadviewmagazine",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T085530Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Two years after Assad's fall, Syria's new leader faces unrest, minority tensions and Israel",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmVnRZTW9HX1QtVGNUM1BSY24zd0hCUUtRV0J5aXRLUzNsREQ3WGp2bXI0SktpYy11YUltdnZ0Mm5WOGJKRlNKWlJNWmdIZ3hTUlBKeFBn?oc=5",
-        "domain": "ynetnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T044149Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Mauritania fears becoming a frontline in Morocco–Polisario conflict",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlpWVWJVWVJHMXFGLUppRGhNNlpDOXFEV3NDeUNINVE2elVRN2lmZUlMell2RHhpY0VjU2pXcU9JZmNOSnYzWVdiNnprOUo0M0dUSHZmYkFvNlBzSjA5elZpVDVpMzlQN3FmMk9BNkxsZnItd1dISmp4cHZTT3JBbkF4NnNiSHp4ODg3U3R1bHNkY2t6Tk1aT2pBYmlfN205ZGIxY3ZPdmRMUXJmZEYtdU9iZ3U5UHgy?oc=5",
-        "domain": "escudodigital",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T051002Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nigeria Conflict",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZk8yb3pIYzVPZkhsWkJxUGxDbnY4Q2RudVFsVWFWLVVBT21nZHZpbmFYNk1nU0x0SjdmTUFJUm1EWW9XT1lFTEZvOGZFcEVpeEd6cXpPSE1NYl9xdlYzTlMwNUdQUGhyOUJMUld3MmVFR2ZoZ2pDNk1xMlFKQVVBaURtSUt4WTRvWC04QkhDenZJSjVoYjEydnFld1dZcEJKT2pyYmhfVm5GZVNXaEF3?oc=5",
-        "domain": "goshennews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T152806Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UN Security Council adopts resolution on protecting medical care in armed conflict",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdnZYdWw1SEJIbHFScThHUFRCNGc5RnZPSDRsRXBnUVhDWlptSXk3WldTYmdJandXOFNxQUMwX2x0TXhoeW5OMHRnb0p1XzVNWGxER2tPMEFGZEE5Y1F2cWRnZS1VZUlVTXFFa3V2WXA3dng3dnF4ZmZXTS10MzNOWko5SWtDa1NGTG9yQVpuSlRSTWlZS19xMllDZjBtMjFrMTUtbnJWVmVTNWlMYTJJTTY0T3NoZGxE?oc=5",
-        "domain": "anadoluajans",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T202312Z",
+        "seendate": "20261208T184717Z",
         "source": "GoogleNews"
       },
       {
@@ -419,6 +392,51 @@
         "source": "GoogleNews"
       },
       {
+        "title": "How the Balochistan insurgency reached a Canadian-backed mine",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRE5LeUh1ZnotVXFvLUNvekZSM3pDbG1fV1Zoa1dQT1pHOHJCVlV6QngzNmhybWlaem8wdUotZC1ydWVMZVdQcmVvYkhMWmZ2S1hpTHNwUFVMNVJtc09CcnlCRXczU3JnQ1hBTEk0Q2trelRFV3dORlBPUG0xTFFDQU1yTzFzOWZNNVl6QzBhaFdGOVlOc2c5OWlRMDQ?oc=5",
+        "domain": "theconversation",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T151314Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Houthi militia attacks iconic tower in Saudi capital Riyadh, wounding locals, foreigners",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Sby01OGs1TVdGUXhHOHphM1ltRTdkWnVjVUVadzdxZHhNbko0QjA2bkRQX0VFTGtrRGdqdjl1Nm40ZnVYWnhoYXdtVTBmLUtMNUVwb2NCRkY?oc=5",
+        "domain": "trtworld",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T031208Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iraq denies reports of continued militia presence in Jurf al-Nasr",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NN0dfbmtCaHNGdEozT2JnYnExeExlZU03a1NjTDEzdkY4WU9XbG5IYTZwRGNHdVRfRVVmTjVIVUpqbnBzQ1BuUzNzTQ?oc=5",
+        "domain": "thenewregion",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T105545Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Can't rule out oil at $150 a barrel if Middle East conflict escalates: Dan Pickering",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZVY4U3VRcHpwMXRKVmxSb1ctbDlvZlFiWGdGejQ4Vlg0dS1JTEg3eEFNUWEwMVdyRUdjNy0zaXZzMUpMMVBOZTh2WGRqVkpUM3JudG9ZZ1ZTNUhFa2pUcVlzcVRSc0h1eWNXUVVCR1JmVHB0MUVQUUpKdy0tcXhCOFhISjB1S1hTYnNvcDlIOXE2aEtRR1pCdTFMSkpTUk1NSmgzWHJ5a21VcmZY?oc=5",
+        "domain": "cnbc",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261208T025626Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Chronic leaks: Fairview Park residents in conflict over HK$500m pipe repairs",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNemxENm92TWE1UnFTYnc1YTJUbVY3bEFHNVptN0JKcTBTZHdtcDAxVlhyMTIxWWRGOXR3RFBod0tPZmpucWRxQ0JUT3VPLW9qb3dCSGZWTnJjTUYydUtPVXBsUFlQU1F4aFFITEJSVThKWUxZZEM4YVBubzd6c0tvYnNKWmpPclZCZmlvNEVHYVhFeFlwOWRqWXRPdnRuM1FjLXpESGpXeUh2MVJaLTdjVEJRaE81UGVaSFB5clpsdUxTa2l4Zmsta2FsdVZGZ9IBzgFBVV95cUxNRTdJSmJpNkFuMXF5LWJsVU1ValBEOGNPZEprZWdkWE1DajRrVjdPMlFObkEwMVFfbHJBQ19hN3Q1Q0pxamxSM3JtZmgxNUxpaVlmYnpyNzl1R1VjZkJ3QkNBSFM0MThLamFvdksxQjNpaVVNdG1GUnZZbjI3ekFGbm9JT0JQYV9hWGVpNUk2dlN0a0VtMFhRZzl1Q3VPVFZKUW9QYVdZWFhsdF9xOEc1WmZkVnhrZ3VZRnVSb2hiUDg0UkpBZkxFZDM4Z2g1dw?oc=5",
+        "domain": "southchinamorningpost",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T003008Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Supporting Connection and Conflict Resolution in Beaverton",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2ZrNGZyODEwT01nclNRaklJcUhhcDAtREx6ZGZCTEZZUDBITDJCUUhOeGRQLWc5UHV0d0NyMy1KdEFpZkN0SzVPZTNGc3VlUWlQdmRPbFVvVGNiVmhHeUFRNF90Vm5zczdITXpkbng5U3FGazQyRV8zMkRZbHJENFlZdkdoemZPbEhpVURsTmpBR2k0?oc=5",
         "domain": "cityofbeavertonoregon.gov",
@@ -428,66 +446,48 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Yemeni army reports 507 strikes on Houthi positions, 92 militia members killed",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IVER0Q09KNlJIckp4a0pDd2pDekxMbWk0bjRXQlZMUkctbjExSUszaE1UR0VreEVHMWtIal83ZjRWZTRTbTBxYjVfZW96QkMxay03YkJDODc?oc=5",
-        "domain": "trtworld",
+        "title": "How conflict impacts our environment",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkRSeXdQanBtRzBTcUpkbXZXVlF0RjBQRUxQMTJyN3ZmdVQ5eVFFYTJHb3g5TGp3VzNyb2dpaVFwTm9mZ1hUcVRpTjhCRmxPZ0pIeHRiNS1hMmdJdS13ZnI2b2Jtb3NCY2xOcjBJdkhGVjhUSWNhYWJ4OWhEOS1aNg?oc=5",
+        "domain": "welcometotheunitednations",
         "language": "",
         "tone": 0,
-        "seendate": "20261207T192751Z",
+        "seendate": "20261002T230522Z",
         "source": "GoogleNews"
       },
       {
-        "title": "US public split over military support for Taiwan in potential conflict with China",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1vVVVHVGM4bzFhNzdhT2Y1cjhMMl9aaDNSSHFYY0dsTUlBVnlSME1uVXFoQ0wwb1EyVm9XTnRINTR0TzVJX2hUbWg0MEZpV0JkUHNQRg?oc=5",
-        "domain": "azernews",
+        "title": "Louisiana gas prices fall despite ongoing overseas conflict",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRlNsRDc5RmJGOWNSRDNvTEpHT0d3RDJScDZobDhNeTR3ZWNneGFhUElFWlNmNUdZVHEtSGVQbXg2THk5aUlFZUZUb0hKdW9LQlFzcUxWR0NOQjlSd3hOSzA4YmRZZERVYTJmeThCR3BWTHI5ZE1KanE1SXFsajdIRTIwOFdDemVneEk1RDZralJZMldWRUlv0gGrAUFVX3lxTE1vbmVma2cxdG1ZcHhvUVpfWHVWS01JTmtOOWRwejdELW5MVWp3Y3BrQVd0LWRVYjhJR1JqNHZmQzVOaDBmWXJXRGUxU2xPYldWeWNYZThFU3QzOFdoX2l1YVJ4U2FZcGEwSlNqTWYxV2FIRUg2V0pyUFhJYVlTYl8zaWJVenY5bVdyLW92UlpEWGF4REF5NmxpRkhmQVpCcXRjRWtfRXVKM0hiZw?oc=5",
+        "domain": "knoe",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T050000Z",
+        "seendate": "20261207T235000Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Nice thing about Duterte? His ‘promise of peace’ to end insurgency",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM0djSFQ0WUtXSkstWHBZekpmTE5WZ0N2TWx5OXhUanZjSERiVHRYRW1ST09HemN6TTl0UHo3LUVIekJUcThVVDlFWlBIMThKUF8tTE9zSjVGdXYyQWE3RGFmaElfT2RxQ3FYYVVMNVdCbnRzd1ZiNkRSM1lBWXJRTTBkaTRYbG5TMXZ6d0hVUG5DbXJ3anVLNEl1Mm5YaE9NaUtCbTZnSdIBrAFBVV95cUxNeExwaFNWdEt6TDZjYV9hNk9aZjZMaUZ5WG11U0xMTHNOQ3phR2xSZDZ0REFfZEYxT2lMSVJRQVNWRnJTRVpVNzVIYlhMTmRTb1dGcHlHNE5rbjd6X3ZUZFNsTmVQQS01YVlrUXRTLTBJd1lXMjlqS3R2TnZaMmcxQVRqeUZyM05VN2FGUUV0cFlodWhvVjRyMnRfQVJuVHlzVjVnUnBSMktTWS1u?oc=5",
-        "domain": "inquirer.net",
+        "title": "Eisenkot's pick for economy minister faces a potential conflict of interest",
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdldNSnJIbGRCdTh2QUVUeWhPLVFGdlhGVEN2dllDelRPc3RzZDdQaVJ4UHFZUmdIaWJkaHB6NTlsVGhhMDZBYTNOWTlyUjJsOFhCRWpMblJQeUdNdlF4SUd3VGJXWFJqd0lGTE4ya0JVaEtCRDR5cFdOTmN4RjY2WlZsSjd0ZkxUNGxEUzhpd09TNlhuWnp5bDJPRThUYmNIaHlCVVV5ZkdZUFI2NFFqRFgySmNNRS1nZFRlUVNsWWg3Qzhwc3RXOExPSU9JRlc5YlJJcmR5OEtkMTJSMTFIbVdtTXBvWmR5dHNvdWJTdjN0MldwMDQyTEhaTkU0SnFtRHZCaTZ1SjNWNHlBSTE5ZmtXYWdGcS1aQmV4T2labw?oc=5",
+        "domain": "haaretz",
         "language": "",
         "tone": 0,
-        "seendate": "20261208T143900Z",
+        "seendate": "20261207T190000Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Lebanon’s Aoun warns against escalation as pro-Hezbollah unrest continues",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHBrTDVMbnpEWm1FTzRHaDZyeDBqYm50SzgxVHVpUVNFWGdfM3pHbFg2WlUyVngyalQ3SUVIQ1BSSkRvMHJ4bUl4S2VJR2tXUjRzdGg5MEs1c291N3RqNGFMWnhta1BBV0hvZ3JudUVLYWN1UE1kVE1jcENNSVZYcF9leEFrUWcwWk5oY3Fld0FzR3ZMbTlCVW5ORl9VejFzNUVSRm1B0gGrAUFVX3lxTFAyRDdKSENhRjRSYnVHSkpwMGl2V2hpYjhKb3pSR190Z1VhOU1ZYzNXcG4yNWVDOVZwTUlnNndZaXpEQ01RcHNZT0sxT1hiRDVDdVd0ZEVFNTREbF9CT1Q5UktvWW5FMzFzWmtjVTlQWGJ2ZHhOWHFDbzBMWG03ZFpldWVUUEtvVm9rYzJpZU5IdGxUQTQ4UlZRdEhYVDNLWFZIYnczd2RLZUU5dw?oc=5",
-        "domain": "thetimesofisrael",
+        "title": "Navy Readies Warships for Papua Unrest Evacuees",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR3NEQVZWU3BTTjdsN0dqSWZEeGFBX19Xem04cTdZYjFHalZtd3J6dURWTE5oYlZfNUtQQnhUekpvNzVaWm9ERlNrMlNvUEVIenRBcFdpRlY5N0tnZmhEdGVMUUFUVTdna3djcmhPYkwtQnFTa2hkcVhRRWNCZFVnU1JB?oc=5",
+        "domain": "jakartaglobe",
         "language": "",
         "tone": 0,
-        "seendate": "20261206T185500Z",
+        "seendate": "20261209T082700Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Danny Namaso: The England World Cup winner helping Cameroon's 'hidden' conflict zone",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WV2RXanRDRUwteWNERER0Z3NsQ2htNkFScEZsNHNyT2IyczVlbHkybGg3U2hNZ1RoZE5PNTVmTjlGcVhIZGpsTVp3V0JPVnA5aDZrbnBNX0lrQ3l5ZEtOWUFEbE1mMlJw?oc=5",
-        "domain": "bbc",
+        "title": "Israeli government rushes through settlement changes to entrench occupation",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2E0WklHaXJkRHpEMU1qTjJ2aTdCdFB2NktLM3UyUnd1QzEwM1c4cS1NY0s4MTVkMkJhSEJLYXdkUzlsX2xIazJHdzhQVUxpMVktR0VjVlo3QnFVVUFoQXFFZlBGYWZXdlJCTVBPa0ZsbDBZTmQybmlGLXpiZEpjTmRkNTRCYW5wQ3V1azAycU9JM1h6NVRFVWtZVU1mdUpxRE5mbnhaUk1MZlVta2REQUdpR2tqWTjSAbwBQVVfeXFMTk9QVGxTeXlBV3d4QjRET3NOQkV5WEdTbGlQbDd6RlhtTXozdmRHZzE3Q0pPbWplamsyYzJtcXVRXzdOZFVMMzJOY3NKa0lRWjBtWEdTTmlncWw3b1VJVDZsbEtoRUlMSjFrblZtaGE0SFFRTjNhcGtLZWpyV1E4VGZqbzJ0WkxnbG9Sa2xWYlk4NDliMHJEUUkwUlB2cXlVcWJfV1hXd3lEbHFSUEJkSkFueU9QTlFuUEJVQzk?oc=5",
+        "domain": "aljazeera",
         "language": "",
         "tone": 0,
-        "seendate": "20261207T111618Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "2026 Lynx Monday Night JV Conflict",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXcTU2VDlPTllCNS1KRXBZOEpBVkc0LTM0RzZBSF9Pd2VLWnVUS19WR2pOdmowX3VzX3VaX014bjcxeG5INlBGdkhXVnQ4YnExMWlqb2UyMTdPQmU2bmtod3BlOA?oc=5",
-        "domain": "flowrestling",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T030531Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Shapiro Defends UFC Event in Saudi Arabia Amid Conflict",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdU15UHNHTXFCRk1nQXJVRVhKUWlwanpfYmVva0JTOWZDeVpGalAxZjZjVEJlN1ZCenBRR2JxTUdrYVBpMzJ2QnBFMlhfUXVSWGRIb0pDQlB6WHAxMVZQUGdmTG1BU05fOHM5YXZ4b2JLUVpuT29pSzFiaWtKbkJPZFJsdw?oc=5",
-        "domain": "rg.org",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261208T114602Z",
+        "seendate": "20261208T131614Z",
         "source": "GoogleNews"
       }
     ],
@@ -508,6 +508,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261008T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO concludes exercise CYBER COALITION: Ready to Defend, Ready to Fight",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zc0lleFVkeVh5UFM4TzA5NUFTUnFmZGg0NHdiczNmaVo4NGxUX0pqejJhMDdiVzJuNFZqMVhnTlYyRWNXR3Frakg0M1l4N0Q0N05qQlp0WUp2bmFicnJRT1d0OTdTVm9oN2VaZjV2Snl2U2dn?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261204T144145Z",
         "source": "GoogleNews"
       },
       {
@@ -538,15 +547,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "NATO Allies and partners strengthen cooperation on resilience and civil preparedness",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnd2ZzdhckpuMWp0djItMHNsc1FKeDZrU0FoS2tfYnUzemJsR1BBd3hEX19yY0RtLXBvcjdzTGFOU3lHdy1yNWh6M0UtLUgxSHRxU0tDN2tpVGQycnctbjNvVDdaVGx1cTg0d25FREVsTktrMGVyUGZSWmlsd1NoWFVIVnVvenFwSlpaUGlDZXQ5MmRheGwyVHl3QklfLWdFM1BKeVlkQnl4Z21wWC1UOFAya3FlVUNrRDgzNXNUblhHQ0dhdERueWxLNXhRQnNRN1R5Q2RxLWttV21TSWtacUpqTQ?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261203T165716Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Press conference",
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQaWl5SzR0dWpOYm9WSkYzNndxU0hwRm9EenFRR3dXTUtTNWVZOUMtWXJOSDVVMm5CRUJJYk0wWjNXUk9sQ0pRWjllTnVYVkl6bVJOV0RxUXZ4VGJnME9POUdNOUo4a2xwWkQ5cGF6cTBSNVktMW9PS21oZk12NVhVbWlsNnlQcElDbUp6WE1OQ3VHN2hvSWhvOWtUZTZnZDY5cVBMVzFxbk5uWl91cVNaYXJaX2s0MFlDWkdjUDYweHhxUXJWdTJxQmtMX3NPRFRGWGl5NkUyQzlycWNBQm41Zl9tYmhfTFJ3YzJRT0J2bjNQMExzaDV0anl4VEFYU1Mw?oc=5",
         "domain": "northatlantictreatyorganizationnato",
@@ -556,57 +556,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Opening remarks",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZjBhSERwNnYtVVZkVy1ONS1BWWVYUlRtY3h3WDA5SjluNlhqdjc4YklRM0NkaG5EZHJRd1JHak9zeFVNY0tCY1FYVXpGM25qbTh6b2tCNFZfOXRUZFhDV3NVOW43VUZqdlpKWkZXbHAtM0xNdG9HaS1kZjdYRnZ6dGpodzBiZmhOb2Y2WVZWYXRpa3AzSmp1Z0RwWTF1cjA0enNRd21hbjg3RXBzcDFOZm1zQU1qNUNwYmc?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261202T092950Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "RFI ACT SACT 08-26",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zWWFQNkl2TG03TkhyUnZRUXhLQkZWd0lTUzJqM0p2VTJfVGxMbzQyWHlBdDhwTXZfZmExU0RKVVc0U2JKYTliSEZlbVhvaHI5TXlQU1VlYllPZVBwbU5SZ1d5bEtoVDd3elVLc1huMUdkeWwtZk1yZHpR?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261203T131416Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Pre-ministerial press conference",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZlVocGltV0duY25PbFhGMjM1b1lqcFJXb0l3VHBBTFpLMXZYMF95QTBSd1J1ZU5nVllNdFhOdm1zT3Fycmt0SFYxcUJKdEIwOVpsSFlpemlySDh0ZXhnOEY0Q2dqSl8weEhsNkRGYk05WWp2X1o2QWlNSy1Ta0x2eWYybTRWMWU5aHhab1pMRFQwNmd6UXhsRUk2REFBYUJtNHI1eFdKSHB4RXowRDRJLXl1dWdIb1ZmS0RMN2pPR3FOSlpCa0pMcTlQaEk?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T122402Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Secretary General previews meeting of Allied Foreign Ministers",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUDhjUHFoX0RzY2RISTNFaGJmLUhzOVA3NzR3aDhKMnd2LWdjWVk4cGVoR0xIWFBILTJFMGo5Nmx6OVU5RXgyUE1McmVrcHVUbzF6aW0zUWF2Z1R3enRFTDlFdUtSdXUzQUFpMjJxN1FlMGNtSkNjajdZR0hLb2drLXdZMzBnb1BGOVR6RUlYWWQ2V28xZzJTaTQxYWR4aFVEMnUydVFWcHJCbHZ4b0pPMVJUcDZ3WlRyRFFCNlhvcmJTQWdKOVF0a0FySFI?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261202T071942Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "NATO Allies strengthen Arctic readiness during Exercise Arctic Shield",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZkNJbE5nVFBJWW1IeGxkZk02NmRPd2V3WF9tQnB4ZUJSTkhyZ0V6RmFmdEdUX0xtVy1OeXpPMzZlc0RCSjJBb3cxaHZ3NWJWYi0xbWN6aTVoRnF4bGVDdGU1c3NYMzduUEVTVkNKSGVIbWcwM0ZNUzJlaUEwWnZiQzRaQ2hyam9jSy1VNHgtYmhIa09mN1JQYzU1OVJnMlBrWnRHVlR6Y3ZnX2FwWXFOWQ?oc=5",
         "domain": "natojfcnorfolk",
         "language": "",
         "tone": 0,
         "seendate": "20260916T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Allies strengthen medical support for NATO’s collective defence",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUlPNnBsb0FWZENvekMtWjUzbjF4WXNteDNpVVhNdG5MNkxlTXZ6LTFUY2JCSjdTNkpSaWxmTVRZSVVyTVNLTk9IbXZRYVdDcEZHcHhwNnF1Z0R0NV9oYjdKY0IxUmdRNlNVbjNPeG8tSWIwMlZWVm03QmtGSGVrUkhWaHdxTkplU2FUTERXd2xQcmZfMXFpQkZPamwtb2JzSXNaVFc0NlFVZURJcThTVldWVkJnWTViRzZQNTVjNXNCdWJIV3c?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261119T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -628,6 +583,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Opening remarks",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZjBhSERwNnYtVVZkVy1ONS1BWWVYUlRtY3h3WDA5SjluNlhqdjc4YklRM0NkaG5EZHJRd1JHak9zeFVNY0tCY1FYVXpGM25qbTh6b2tCNFZfOXRUZFhDV3NVOW43VUZqdlpKWkZXbHAtM0xNdG9HaS1kZjdYRnZ6dGpodzBiZmhOb2Y2WVZWYXRpa3AzSmp1Z0RwWTF1cjA0enNRd21hbjg3RXBzcDFOZm1zQU1qNUNwYmc?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261202T092950Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "STEADFAST DISCOVERY 26 (STDY 26): Allied Reaction Force strengthens readiness and Allied cooperation in the Baltic Region",
         "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNT1RqQlRfZkotaTVBLTBXX1BDN0E3M3c4UVE0aVZNSmxMdE45SWtfd1dfcFNVNFlvTWlmbzNWYTk3bU5xcGxuM3J4M1NfUnhyY2s5Vm0tdXVFRW92WV9DTl9BaVdSNlgyUHhyNXZRNXo3bWNKYWJCemFzbmU1dGhFZHprSUFpdldMVmlHb0d6eGhRb1AyQlJnUkdDU01ya2x6UF96WGdQblFfMWhmZUp6SEIyVkgtb2hacTgyQ3FrZ091aDBPQzZ5V1UzZW50U1g2RmxZSHhNOGRpUnppZVV1QzY2X2VEdS1iaEU3bVVHMlhVYkQ4b3NneFpPQ1Roejd3?oc=5",
         "domain": "nrdc-ita.nato.int",
@@ -637,12 +601,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "General Nick Perry assumes command of JFC Norfolk",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUUxpU191OVdfVVJYcndOb2U4STJwb25vTTVtVTVpT21tQzFJVlh0ZTFxdWhwZVRRZTFqSFRqZW1aY0F0NlR0MXRWNVlKa1h0aEc5bmdObEtwUmtZOFNvWTdGdTVRZGxhck5UY1Z6djJYa29ISmktZEF0V0dfQVU2eS10VGxyeE1qbFlmaFNENzJLcFhuNWc?oc=5",
-        "domain": "natojfcnorfolk",
+        "title": "Allies strengthen medical support for NATO’s collective defence",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUlPNnBsb0FWZENvekMtWjUzbjF4WXNteDNpVVhNdG5MNkxlTXZ6LTFUY2JCSjdTNkpSaWxmTVRZSVVyTVNLTk9IbXZRYVdDcEZHcHhwNnF1Z0R0NV9oYjdKY0IxUmdRNlNVbjNPeG8tSWIwMlZWVm03QmtGSGVrUkhWaHdxTkplU2FUTERXd2xQcmZfMXFpQkZPamwtb2JzSXNaVFc0NlFVZURJcThTVldWVkJnWTViRzZQNTVjNXNCdWJIV3c?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
         "language": "",
         "tone": 0,
-        "seendate": "20260924T070000Z",
+        "seendate": "20261119T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -652,6 +616,24 @@
         "language": "",
         "tone": 0,
         "seendate": "20261113T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Meeting of NATO Ministers of Foreign Affairs, 02-Dec-2026 | NATO Event",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRFg1Z2NxZVJ4cjI3OE1jRkJZMENkenpkcTlpNUxUamFNQXQ3UHhQdjBKbTBOYXJkdXR1d250elZHck4yRDR5end2T29QUmVTV0dNZHdOckpXdTdqV00ydXZZSXplRnRGUVF6Z2FFdGNFcFhQWkxNZTRUZTUxQ28yYnpTN3M0VWdhbDlKbklSazF2YmJrMWdORkVsY1dWU1B0Y2pGTzJUT3BXdEF2clJBQXc0ZDQyS0k?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261202T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Article 5 of the Washington Treaty: Its Origins, Meaning and Future",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3dpaThDRDBhQ0FDVmNOUkV2S1VXUWlGX3djdS1uUkFvZUo3ZUNoa3dFWGtqZm54MlZ1djVicEV5RTVLcGo3MkUtZm12a2hXRWtyUVVsYjhVVmhWMTBWVzh1aVU4XzBsSWljYmpOUloyT0NISzlNU2VhSDZRcGMwVFgweE5lVWRqdHdQdmpvY1dXN2EwUHhDSnRCNXFTeXE3N0E?oc=5",
+        "domain": "natodefensecollege",
+        "language": "",
+        "tone": 0,
+        "seendate": "20250707T232523Z",
         "source": "GoogleNews"
       },
       {
@@ -862,15 +844,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "NATO land commanders emphasize readiness, warfighting, and alliance unity at Izmir conference",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTXVGUnBfYkNyU3VCQjdrQ0U3d1N5bWp3MFV4RWstUk9XN2s4bVFxSWxjVmQ2eE9NYno1MWllMjIxZjJQQU5vVkZ4RjZXTmNBbUNxWkxtN1dkSnluaVc5V0JyTnhaVlhhQjNFYlRiaHBhOUh6UkVBQktWd1JQN1N3dVNJVm5pLWJIR1h4ZXh3Q3l1RjRlUzRqeDBPMHA3VG5SMmdqazh3UXpaS0NQR2dtTmNzQ3FiNXY4ZDB4QTEwVzI2VVJMa2lWalpBNXlFbGdtc1hsUnZjelUxUQ?oc=5",
-        "domain": "lc.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260910T070000Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "NATO highlights space’s role in collective defence at Marshall Center",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXZad3RZSEpON0o4MnRtc0xMT1JVVjBoRHJkRFg1aUE3Y1BVZWk2RXI5LVZhWnZQN3RZRkFjc2I5a0VueGpudHFyRUtqbllYeWV6LXU0bTl2TXV3aUpyLUpXRkdNdlZlek5pcEFieUFxMlp6WDNfWm13ZHhWaGRhNHRrZTBEZDc5NXZBM3p1SUpTRUlGS2U3dlRyM1JPN3lwdnhZbFE0eVdrUnBYeU9UQ3RXR3k?oc=5",
         "domain": "shape.nato.int",
@@ -949,15 +922,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20260914T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NOTIFICATION OF A CIVILIAN PERSONNEL REQUIREMENT AT JOINT FORCE COMMAND BRUNSSUM HEADQUARTERS Our Requirement: Title: Staff Offi",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVC1sV1lQWkR2c0NRMDZzNjZkS0RiVFhRd1JaNUNfdmlOMld5N29UbzVZam55dmRCZmpKYWxDZUd0eHlGV2JmVHRXWGgwaVJYN1haWDFDOTFNbHdHTzdKa1BjWkU0Z2lLR1RFOWs5YVpPTVd6SGV3bTRveTJXYVdiRjN4cVdyWHJNd0JXM2pWQUV0YTJMWmhNYnlOQkdIdDRVWjFiSGhPQ2Q2NURXNlF2b05qeEM0MEc2LUo4aWQ0QXFjMmRVNGhmTUlDLUtheUtRNlp3ZnZ5Tmo?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261111T204652Z",
         "source": "GoogleNews"
       },
       {
@@ -1042,12 +1006,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Résilience, préparation du secteur civil et article 3 | OTAN Sujet",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVDZTYjkxOVRfbGd1dEJBamN6cHI1dmxlY3Jyd2NpUVd5cTJ3N1RNckRjN1lhbjdsSXBINmpIUWZnNV9HTFVPbllrTmhRelhKX1VRbUh3MDNiemItUDNUX1ZDNnpLWDBWcURpdEk3b0ppQ2N0bUxFRl9HeU5SMWkyRm1RTFg3Y05jeGRVRzNabmFEMndaTVMycVhsQWp0X21lNzVN?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
+        "title": "Allied Air Command | Allies train on counter drone threats in Baltic Air Defence mission",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVg2UTlWT3hzRjNOQlFBbVVRTUNOb2dTZ0xLYjJKMmZqUTQ1NmJVNlp2ZU1jWFF5MGdSU3FjRU1NdDNza05HSHhYR2F1WEd4RmJoR1p0YlR1dHNCOGtEWmJxX2VFeURlZS1jTE1lWkFQd3EycnFrdWJySTlmWkMyNDd3LWtCUFYyRDdNYkNIclQ4cXVEd1Q5U1hJbUVRNWJSQzJ6R1VaQXpTZzlSS3F2dGlTSQ?oc=5",
+        "domain": "shape.nato.int",
         "language": "",
         "tone": 0,
-        "seendate": "20261008T070000Z",
+        "seendate": "20261124T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -1060,6 +1024,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "KFOR Completes Multinational Exercise “Drawn Sabre” at Camp Sparta",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSW84Mk1GejVqUmtzdzA4OEp3RUNLYjVVTjNrdEV1YU1kaW1yRDNuU2g3bjdYczdpeUdxZk9TdTBDY2FYRFBrenJxRWlFODlaSGpnNkw3MVhfemV4Xzh2eXMxYXlhRnpHRHhUYkVIY242bVoweTBwRlNEekh1UzhKNXo4czIyM2VBZG5jenI1bnhsQl9sUFVBRC1tczkwaUJydFZ1N2VpakM3RnFCS0VXTkNUR3VjallKRDVWeFpHTlp5eUJMWkE?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261117T080000Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "JFC Norfolk briefs 149th NATO Defense College Senior Course Delegation during visit to Norfolk",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcDRiNS1FTFJYdG9sLVgwX0dRUGxYSktRY3VTTzZLeEdPcktianB0S2o2djg5dVUxN3MwT1piMFp2OWlyUDU4YTJ3RmpxY01tcXJYUk5WZkdwTXh2bm8xbjFOUVdwVk5HcXg1R3B5MUw2MVVMWTFGYmU0ZkdXQTBRZC1oU2YzQzcxQ0pON2RLSk4xR1Q5NklrV1dhUnpaY3gxZUpwVUlvUGo3R1BVWnZrcFA3NHpEUVVBTXA1NkFmYXVFMkhySjUtY2ZvWXc4R1JNNk9wNTJpWHQ?oc=5",
         "domain": "natojfcnorfolk",
@@ -1069,21 +1042,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "KFOR Completes Multinational Exercise “Drawn Sabre” at Camp Sparta",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMVhpcVk1WHF0aEpyV3A4QlRNbHowYU50ZENBT19UdFQwYmJIYmNpLWxlNlB4Z3BoVHBPb2g5SXlGWEtwd2Y5TkhyT2N4emo0YUY5QzFkaHFsZ1ZSbHUxbkZPYmNyMFU2alVkZDRIUkdMd0Z2SHdrYUtJVjZOTkRiSU1fS3RQeGY4YW56Z0pFX01DSVNWOGhVMkpiVzhZcWRfWjlYOXh4Qi1sNUJ2cDRQcnhSeVVIek90RVBiTlJ4amxlRldHSS1manBTc3k?oc=5",
-        "domain": "jfcnaples.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261117T080000Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "NATO JFC NORFOLK | Neptune Strike 26-4 demonstrates NATO multi-domain capabilities across the Alliance",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX0NWdG1sZFZrREFZa2NLRy1wOG1UZDl6VEY3cm84Q0FiNVY4UmMwTzFRMmczMnhPNDZVN1c4ZjNaVlRJRHhYQjd3clo4SmVRZUJITFZrX0FpWUZTT1h6d1h6WGtoM0dqZ1JUT21JSm1xNC1CZk5OSS1pRXNaUHhFdzI4dGs5MGdaeFlHdExvcE1YUFMwQmVmY1FQa2p2azBPWFpnZ3UwZnlhcENtQ3ZCSG1LNlVkazF2STd1eEFzSklLanlxTlE?oc=5",
         "domain": "shape.nato.int",
         "language": "",
         "tone": 0,
         "seendate": "20261019T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "AGENDA",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWFndVlzQmJGbVZOeE5jYmYyWmZPNGQ3akl5bEtVa0JSZ1ROblhLSDdfR3lSb0xMaVJuYWRQek5zdUZMSmZBM1prLUJkZUh6NGhHRlNZSVB5cUtqY3pzSDJIWTlPdUdzLWkyeEl3U1hlLXltTUNlckxwTzQteDhYRzBPR2ZWdw?oc=5",
+        "domain": "natoedge",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261119T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -1106,11 +1079,11 @@
       },
       {
         "title": "French 3rd Division Commander Visits ARF Headquarters",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHJMcWlXSVRJRkpqY09PTXBxZVAxUk50YllWX1R5RmtmMzNMRWYySDJsTlltZ2lTMFd5Y0F2V0JuRGpJQzI2SW1zRjA0NXJOSnNJMFcwTy05MGxZUVRBMTNPeFZ1WFp1UVROcm9hR3l0bFFtZ1NGamxtdnpYM1RQdWEyVmU2YVFmYS04aW83STNpYzRLdHZSY0pzNmUydlZ0ZjRqVVBBRm1RZw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUZYWHotTHZCbl90dU11NTlLZ2dWTzREc1MtSDBzanZ3TFJUcVNCZ21uOF9GRnA1c1o0bU4tZ3N5dXlXYjRYSDg2dkdaSkZXUFdOODNHWjgwUlo4MmhuZlJlMy1RX2lveThCb05xZVNEWmFqbVdHTFBQZ0FfYm1KaE5xWE45MVEyY2pCMXhvWGJ4b2lOb2RfTzRRRGlUV2Y3R3ZZcGVjTmhGTS1NaTRRWg?oc=5",
         "domain": "nrdc-ita.nato.int",
         "language": "",
         "tone": 0,
-        "seendate": "20261019T070000Z",
+        "seendate": "20261019T162358Z",
         "source": "GoogleNews"
       },
       {
@@ -1204,15 +1177,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Relations with Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlhJTWVrR21ySE5Fc1VGNXo5aFRwY09CcDlyRGhocjFJSHN2LU16VE5PNXVBTGNjdl9MV1Z2Um1BMk1XSU8tTHp6SUhZenlIT3p3bnFfTWpOSGstV3R4N2tWUGpVaTB5QnctdDl1Wi1zMTAyQjhhcVdyT2U1dy1FVEdZalFncjRmVi05c3I4OA?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261008T070000Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Our role in NATO",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YQTNXYmFrNXB3WnRVRmc3ckMzUkZRQ3ZGcGxyMmpUQTd3MHMzajctYzMtbmRjWVpFUU9QckNPN0FuUWJ4V0JIZWVTSjQxZ1p1bmlLcm40NmU5YUptNGJxejlB?oc=5",
         "domain": "arrc.nato.int",
@@ -1258,12 +1222,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Deepening the NATO-Ukraine Partnership Through Education: 2026 International Week in Kyiv",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FWXBJblUtcF9EWXl4dy1DREI3Tjk3Q01FSUJialNfUjhTUXNOd0FxZFVoZENyQnROY2RtNnRrLXpxM2hBMFVNZmV4Q0RlUFIyTEE?oc=5",
-        "domain": "natodefensecollege",
+        "title": "Relations with Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlhJTWVrR21ySE5Fc1VGNXo5aFRwY09CcDlyRGhocjFJSHN2LU16VE5PNXVBTGNjdl9MV1Z2Um1BMk1XSU8tTHp6SUhZenlIT3p3bnFfTWpOSGstV3R4N2tWUGpVaTB5QnctdDl1Wi1zMTAyQjhhcVdyT2U1dy1FVEdZalFncjRmVi05c3I4OA?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
         "language": "",
         "tone": 0,
-        "seendate": "20261201T141810Z",
+        "seendate": "20261008T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "RFI ACT SACT 08-26",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zWWFQNkl2TG03TkhyUnZRUXhLQkZWd0lTUzJqM0p2VTJfVGxMbzQyWHlBdDhwTXZfZmExU0RKVVc0U2JKYTliSEZlbVhvaHI5TXlQU1VlYllPZVBwbU5SZ1d5bEtoVDd3elVLc1huMUdkeWwtZk1yZHpR?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261203T131416Z",
         "source": "GoogleNews"
       },
       {
@@ -1276,9 +1249,27 @@
         "source": "GoogleNews"
       },
       {
+        "title": "JFC Norfolk welcomes Supreme Allied Commander Europe General Grynkewich",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3dVTFA1VzhtckxBUVUwbGU3OURuMXFKSGZGcXh1dUhRWWNfNllYeks0QUkwQmtNUzhBSjF0Tl93WHA0dDlUbWRWYUFLZ3pJbEVrQzR4OE56X2VzbVJTTFBrckJxQ29vNkNxOXpEb2IzUmo0c1EtRUNpc2gwS3YtZTJNMVpBQ0VzOGJveExTc2s4c3FKVTJDMXp2WE1rYnJhOHBtS29DM25tQldoS3o0bjdlN2lreklt?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261123T080000Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "NATO upgrades Air Command and Control Training Facility in Italy",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2cwdzB2QmRLZkt3TlFfdGJsSXR1WE1pRnR3LXNyY0JRR1paeUo2UXFFSUtPUlJFeUpkaGpJcGFMWXlFc19oTDdMMXZuR1REQUM2WGk4RzlkLWFVdkRqVk5PX21JMVp4bkdMQ0FpZExnWUE0MkFsaURUS0w4WkdfSnZ3UThUU3VYNl9PUzBzdVZjLVdBdW9iNGxfMFVncVdzNmR1SW56NGd6a2xXWGFB?oc=5",
         "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261015T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Understanding NATO 3.0: First Field Study for Senior Course 149",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WZHgzUFhfSkZJUmZnTlhIS19TMDJ6NkFTSFlYVEtZa0NiVlp0UTllSnd5N1FqaTJJMmFTLXdGZEk5VHpCQVBZMDM4bw?oc=5",
+        "domain": "natodefensecollege",
         "language": "",
         "tone": 0,
         "seendate": "20261015T070000Z",
@@ -1291,15 +1282,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261016T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Understanding NATO 3.0: First Field Study for Senior Course 149",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WZHgzUFhfSkZJUmZnTlhIS19TMDJ6NkFTSFlYVEtZa0NiVlp0UTllSnd5N1FqaTJJMmFTLXdGZEk5VHpCQVBZMDM4bw?oc=5",
-        "domain": "natodefensecollege",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261015T070000Z",
         "source": "GoogleNews"
       },
       {
@@ -1327,15 +1309,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261005T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "JFC Norfolk Commander General Nick Perry's first visit in Finland",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGNtVkFERHZkZHVLZE1XbHVRRlg4RGZIc3diQ21TNUhxc05YcE1EdlVrTXlCR3MzT193Zm1DbEVNYXUyQURFNzBROGJnTmZtYTFXeG9lVXFhU2ZENDY5NThfYncya3QxN3hqdlJidnhFUnB2cGN3alV4eDVOQWtOdVptWW1HR0Q1b3dUTzF1S3J4Ymw4SGI1ZU9Pc0drakZ4TWk2c1RNVnVGWm4tbXcwWg?oc=5",
-        "domain": "natojfcnorfolk",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261119T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -1391,6 +1364,33 @@
         "tone": 0,
         "seendate": "20261007T070000Z",
         "source": "GoogleNews"
+      },
+      {
+        "title": "NRDC-ITA hosts ACO DCOM CABAL 26-2, strengthening Allied cohesion and operational alignment",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMlVTQUtaaW15cnFrLUlHWnRwSEJsRFpndkJoNkhGRVRYbEdGRDFybDA3SE0ydlMwOFpHZmJMWkUtVnQzd0V3SjlRY2Q1ajZ2d2JiQWo1VkpRTFA1ZjBZUDB5QURqM0VtY0VVY0VBcDQ3aDJFaTBQS215bWlVMUZKTHNDMkRHU2IyTjR6UDcxcnpTVVIwdGRQQW8yWUo1b1M5eWZpLWZKS0pRNkhQSUN0WXBTdzEyWHRMTGFWSjBnc2I5TW9DS2hSRHhFekQ1X1Yxb0l3QjM0V1lLZw?oc=5",
+        "domain": "nrdc-ita.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261023T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "KFOR Multinational Soldiers Complete Exercise “Kelly’s Heroes 2026\"",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb2tuVmxycE95aFRHZDlvdGstN2hrbUtUd1lsbnBtQV9JN0Q4ZjRhSk1yMnNZUU1jVXpLWDI4cnNHVUlRREYtOUtkVHFEcDRUOWFNaERhcVZNa3RZN09BTkVUU3d3cmxEdENldllOdmREMnJFX0NmQVRkdU1oRExjQWFST211TXJtN1ZVY0NEMi1jM0ZWdUVmcHJ3ZGpDbF9xMTNLVi1UWUlTM0p5RGc?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261113T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "KFOR ISR Battalion holds Change of Command Ceremony",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbEgzMEpkRjhFWHRWTFlkajNhcUdWQ3dad2FuM2EtcWN6SFlnclhWRkFZZjB0X2RwWWFMbFhCWFFZM1pxbVZvbFo1VlVuckVPZTV1QXA0UU55YmhadlJ6R2NOcF9jUmZXTjA5eENzdGkzUGlFSENMNm5LYUVGWTFPNGRIeU1pVU1GcGtzRHdiVE04a3VQRG9JYWlxaXJ3TV94bkczNGpONFdSVGRIcU5TVTZSUG8?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261105T080000Z",
+        "source": "GoogleNews"
       }
     ],
     "exchange_rates": [
@@ -1404,15 +1404,15 @@
       },
       {
         "currency": "AFN",
-        "rate": 65.96
+        "rate": 66.59
       },
       {
         "currency": "ALL",
-        "rate": 82.56
+        "rate": 82.61
       },
       {
         "currency": "AMD",
-        "rate": 359.82
+        "rate": 359.71
       },
       {
         "currency": "ANG",
@@ -1420,7 +1420,7 @@
       },
       {
         "currency": "AOA",
-        "rate": 928.9
+        "rate": 930.89
       },
       {
         "currency": "ARS",
@@ -1448,7 +1448,7 @@
       },
       {
         "currency": "BDT",
-        "rate": 124.94
+        "rate": 124.72
       },
       {
         "currency": "BGN",
@@ -1460,7 +1460,7 @@
       },
       {
         "currency": "BIF",
-        "rate": 3011.48
+        "rate": 3011.25
       },
       {
         "currency": "BMD",
@@ -1472,12 +1472,48 @@
       },
       {
         "currency": "BOB",
-        "rate": 12.01
+        "rate": 12.08
       }
     ]
   },
   "entities": [],
   "events": [
+    {
+      "title": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
+      "domain": "reuters",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261209T104015Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Air Power: How Power Distribution Will Shape Future Conflict",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMlYyZlA4TjdwUUpmRUNaZXpNak5qNzVhREcyd3B2X3VjMkxlUkZNdWFUWE53QmFjT1E1YnFhQVZWenlublRjM2J6S1J1UlBGenZ4X1MtM2FaRGFrcV9GYXNGRFBTTXVSdklDMmJSUy1faHdEOXZVckotaGttTnp2eEtfZWg4VXZHQkNUZ2tEb2FYQklLcHpwUm9aQ3FVMHFlMWc?oc=5",
+      "domain": "smallwarsjournal",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261209T061834Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Afghanistan launches strikes on Pakistan as conflict intensifies",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWs1TWVZWm5aay1aS0JZWTlsWk5iQlRqeFB4VTNLcmUtMUF2dW5RcU5pTzA4M3M0NHNicXZfRG9XMl9Bb1gzVnhicGw3YmFKMTdXWUZReHdLdDhCY0JZVEp4M09fTnVzNDZySTMwWUtZaW85LWdVdlRheVlrMUNHWmpEVlc5TkthenIxQkJOemlob2UwUzBvaXhodkFTVExpbXRZY3Y5bjdYSi15bHotTU9CNU1LV2x2TGZDcHBKOGNjVTQ?oc=5",
+      "domain": "france24",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261209T003327Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Exclusive-Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1R1bW1qc3c4QWFmelg0MDJkbE1CdzhPRExzTGVoaUpiQmdBakw5d0dGTDdLcHA0eEdweVFacU9yZnQ1N0V0QjB1cDU1cFhadlJKUGg4UHc0NmR3LVNCLThJQjlhNHZqV0RIYjNRZUh1SUVGMHJuQi13N3NtcE1Nc094N0FfblpyV1M4V2JZd2x1bWNqb19xaTBqZ0N3aDNZNTFONHdkVzhScXJuV09XZVB4QTR3U3RqZnc?oc=5",
+      "domain": "al-monitor",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261209T061735Z",
+      "source": "GoogleNews"
+    },
     {
       "title": "UAE trained Colombian mercenaries to fight Sudan’s RSF militia, report finds",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS3BseFBDa0JEMzRKOFZWUzFIMGlHQS1jZnBFMVlFYkJVUUtWMlZwaE5EX1FIYTlrSzFKZlV1bldFR3lOVEFJUzRPcnhKZS0ySWVIczZnWjBQSjU0RWRlVzlFY3NZWGo5NFJVTy1LZ1FTZEdxd1Y0cy1xVC1MV0Zvck9HcXhUR2xib3RyZHFCaHZiR3NPV3hsWVVoUmV3NU1Sa0tyNUFja2RoWlRSd3N3aC1PZ0ZjMnRIcW9R?oc=5",
@@ -1489,47 +1525,47 @@
     },
     {
       "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb2dzWkxUMHhuaTJ3OExaQkFxa1c3djkyLWdPVFBURnlZWnFBS1JMUmFrZEF0WWpBNGxtUFI4ZWd1cno2NTRvX195dElaYTVSSUZ3bVFFRVh5dU1qVjJGUUJJS3pQdW53SUxFR09XS3hTaDh4Z3ZreVd4cnRPazFrVnFqLXRCOTBUS2JwdFh2LWRhZm4tekdWV1pNMnpadjY3TXEtc2pKQQ?oc=5",
-      "domain": "unitednationsinlebanon",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrRlQzV2NxYVpmSlRDM3B3ZGx0cHhWdzdMWW9uQWtkQUhkR0FtZG1pTXV2a2dCTE14X0dtemFMckZaUkc5V1BvbFBxb2xsTzQ1YzBOejBObw?oc=5",
+      "domain": "unnews",
       "language": "",
       "tone": 0,
-      "seendate": "20261208T134511Z",
+      "seendate": "20261207T144130Z",
       "source": "GoogleNews"
     },
     {
-      "title": "From silence to justice: Rebuilding a life after conflict-related sexual violence",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVzRYcTN3MVJOeGdOZHlFc2YzME95QXhZTzd5aHhyZno1UHlHVDRIbm9YbXo0LUx0QkkwcFpORTZYZ3B0OUVzMDVUbGlkMzhmRUZYcmYzUHZtcFJ5ZFItUXAwaDMweU9JT1lvLUphYUdJOVlXdDZvLWZua0tlcy12NDhGeWU3VG5uZnFzLXFGTEVPZlZFUWE5bU9oRFB5elI3QnlOczVWaTFEMUhXWi0xa1dLNFY0NjdZcHRrQmhVNXJuZDFodHd0SENDX1hvYVJRNmNR?oc=5",
-      "domain": "unwomeneuropeandcentralasia",
+      "title": "Iraq’s Zaidi Backs Down as Iran-Linked Militia Refuses to Leave Strategic Stronghold",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaVlRZVh2WmlZM0pFb25rNk15NjBpb0VDd0N2dmlaY0hpVmdrOEkzZnNiNnJUakVmZ1VfLWlCR3BFcHp5YnNKU293aDFRYVE4bFU5bUFSd2xCTEhXR0lCUlVZVHNtWVd2ZUxlUjUtOW1lU3RFaGhubGNWeHRvNmJoSzcwYWF0dHFkRF91LWNTb0RzSlBoNHdtWEI3SnRyX1hraGNQRDV5NDlhUG1zTHVlS2kwMzFnVVZXQ1hGSnYyUQ?oc=5",
+      "domain": "moderndiplomacy",
       "language": "",
       "tone": 0,
-      "seendate": "20261208T120000Z",
+      "seendate": "20261209T071422Z",
       "source": "GoogleNews"
     },
     {
-      "title": "UN Security Council demands end to attacks on hospitals in war",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2QxSFIwOXVVbkRFQzI0RnNxN3hJcTFRdUxaRFJSSUtQLWY1N1JGb2FDRmdMcTFSRXFQNzJVeUxzNVExS3JCc05KZTFJZ0xZRHlZTFk5MjNJd3FCbDhyQVpKTzFBQVBUalZkX2dBTGU5ejhVMGx0cE51QVUzb0xXU19CRV9mNVJ5QjkyX21MQmx5aU9FaTI4UWQ4OExZUUpwOEFZeTh30gGrAUFVX3lxTE9oMVZrOGc3MTBlQ3I5ZlNIQWFHT1BKTjBmTXN0bUptaTM2Tm5fOFIwQ1IxUDNydkU2eG1Ja251UUplOGdUTlBGOWZ4d2VHMFFtS05aYkxQZFRzRVRCZTFtMmpsRkZ2dS1XVXpDbmtDdzIxX2NaV0hrWlItd3hneGtuZDczVkxLQlBiRkJyc1NDbk5URG9fbkFaQjZDdXh5UXV2elVQUnNjTzh6Yw?oc=5",
-      "domain": "aljazeera",
+      "title": "Niger - Key Message Update: Low agricultural production is worsening food access in conflict-affected areas, November 2026 - May 2027",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcEhiWHlHUkZGMkN0Z0k2V21ZTzM5aUdlbFZQdmM5REZ2QTdEUGVWeHd5WGU0dWJnUktzbEt1bGthODBTV2Q3WUVGd1hMQkRiZFhYOS1GbU5aZERaYThqeU5FcXU3Z0hzU2VkcHU4Mk9tdThxdjQ4M2plXzB1ZWpnTmNETEhWdTBGdl90S2J0UzRPLTdMcjllOFdiQ0dXdFpZVXdSMF8tSmZob3hBY0Zsdy0tNHlyLXlEclNwbzRxS3BiOVU4a05yRmk4cjdnbUN2Vkt2SS1wZFFaZWt2cV9ka3UyeVJvaDNiZUU5Tw?oc=5",
+      "domain": "reliefweb",
       "language": "",
       "tone": 0,
-      "seendate": "20261208T150144Z",
+      "seendate": "20261209T031518Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Bangladesh: Social unrest and political violence add to the energy shock in clouding the economic outlook",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnN4VVFPcGtreC1JaVJzSFJkRVJfT1FOaDlEajZhLTJOdG4ybW1aLVBfelZfdEM4ME5pVDBSdUxoV0JmbkhiZkRXM2xBU2Z5T3ZYUVVOYmRpNlo4cHdDZ2MyQnIzRDZMQzBuNl9pdjZBSm5SSXAyWTB4MXJHLUptOGZJRExyRDVaQ3Nsbl9sdk5FWi1xcGtENGZFQ2NnRjlwNnJDSExGNUkzMjVvV0wyNGpXWlM3SVpRTWpXSQ?oc=5",
-      "domain": "credendo",
+      "title": "What led to Indonesian Papua's deadliest riots in more than a decade?",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ubjllWXh4ZXVlVmVTX0gwVzdTeld3QVJKdkIzOVB5ZWVrMjdRZG05c245SGM3TnhmeGRGdFhENldZb2dpVzExRGhGVldYRDhIbVBab2Q3a2VKZVE?oc=5",
+      "domain": "bbc",
       "language": "",
       "tone": 0,
-      "seendate": "20261208T080805Z",
+      "seendate": "20261209T075031Z",
       "source": "GoogleNews"
     },
     {
-      "title": "HSE Board to Take Up Conflict-of-Interest Policy Despite Legal Counsel’s Concerns",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUGV5aDE5dnlKaFNoZXZtM3JzdTVQMHJrT25lYUMtQm84TExyXzdCN0lfTkM5Q1NRdjQ0eDB5ZURYZ21XWTF3TTRMRnh2UGNPMG91aHJiYWw0QWJTUEx0WHFzbUsxVFRpby0xQVhYSy10VEtJY0FRaEVDNy1QTTJuU2xhQWN5aHJ6Zms1S0tjRGtBWVY5UFZaSkVYYldOeFIxVWRBS1owcXF4R1Z6d1B6SEFHeFhOS005dlBsX2xWSkw?oc=5",
-      "domain": "larryinfishers",
+      "title": "Yemen Slams Iran for ‘Reducing an Entire Nation to a Militia It Arms and Funds’",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmcydUI4bDhBU2JYb3BqeHpxNHFoekk4a3J4MlJsdjdFR3pXWjR0aU01UEdFM1kxOWZ2Ykh3Qno1am9Wcl9CcS1wTm9YekJGNE9SYkl0SXhfVGJjc1BtMDdPYzhGQ0pNU3E5elRMR3ktUmtFakpJSm9tYkM1RzM5SThMeF9OWE5aSk5rOUhORWVRUWZKVnJEdHZPWXB4cHlPbzJSVVA0LXJkSHBaZGxqRlQxN096NmhPNXZueHhvMGUwQWl5TU9pRA?oc=5",
+      "domain": "asharqal-awsatenglish",
       "language": "",
       "tone": 0,
-      "seendate": "20261208T181702Z",
+      "seendate": "20261209T071415Z",
       "source": "GoogleNews"
     },
     {
@@ -1542,82 +1578,46 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Civilians among 100 killed in Somali forces, regional militia clashes | Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUU92aWtGdjk3LUhIeVpra0pwRk9mTUJWUWZIeG5Odllta3lCWFBfQWdwZmhocVp5RmcwY2FXdXZtVUw5cUROMWplZ2ZBaWg2YXJsM29kaGVKSnNlOGROVHU1U2Y5dWRGS0F2VTZjTlhOSnJaSUM5WXNkekx1RVBhZjRySV9jZ1VwWFo5NEU2V1FEbUtYelpVSi1jOU54NjBoWVJnRUR3TTR4ZDlz0gGyAUFVX3lxTE1wVHdyVXZ2OXVoT2s4Mkxub2lwRnhleXpYSlJlQTFsQ2xqWXJKYkJod25HQ2dTY0FTSjlTOFpsQjlJNzk2ZndLNFpHVkVERzJiUnB3cEVGNlBEWE9VYlRJbFlKVXJZN1FkRld6LWRZRnRvVkk0emNnbk0zRTNWb3EybTRLNUVHdGxySU45dzhqOVNWQlhJTFNLSzV2SUh3VjNyMVpoR3NKdm5WM2xlanhnRnc?oc=5",
-      "domain": "dailysabah",
+      "title": "Cofounder conflict spirals fast. Here's what it costs",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03VXE5ZFpTbWplUUF6UkdMWFZmRUl0NC1LN2c3NE5zNVBEUC1yU0dUTXpYdmdqS3BSRDhhMmdJS0Ytd1NxTnBjbEpBMXotaWhxR0dJaEplN3huQjA1LWdVMXJKQ1FjNXpnRnc?oc=5",
+      "domain": "sifted",
       "language": "",
       "tone": 0,
-      "seendate": "20261208T101600Z",
+      "seendate": "20261209T104427Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Nigeria Conflict",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXladkNmaDhENlpqSkhMTnFFUWZFX2JtekV6R01WSlZ2S0NpMElDNjNZREZLY3RTektBVnF5aHBoZjhkN3hOWlZLeTZXNG1nT0ZFWkM2eE9ielhpeFZpczZGeThDdzN4UWl0YlR0MVRYXzAzQXJwV3FuN2xpOW5xQndPc0RfcnhmTUhhVWVPRDY1Ym9VOHNUbDdVVFZyVFRZazNjWUtyekFjejcySUE?oc=5",
-      "domain": "daytondailynews",
+      "title": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWtHQkctc0VYVlZ5emJsd0R2cUpxaWpDTGRVUHh0TFdqTE53UDZjbTk5c3dhd0pKWUNrdkZwZUY3eVdVbndiRmhSdjUtbFhTMkhmYmVEODN0MURXU0lzWWUyNlZoQjRlUUllSmJkT3p5N2p2c3FCOEY3ejZHcnl4dVAxS1VXaWs0VUtXRkhLUWxTVl9QSWNwQV9FT3o2cHpuZHI5ZFZmcW9PWmw2X25JSnc0VdIBuAFBVV95cUxOdW9DYktVN0dVTzRNTFBGWDl0ZFNCMGVGWHNVY1JCMGI2WDJxdV9oaGhpLVo0YmgxOW1acHZvYTFlVHRXb2FBN0xvd3pzdm5XLTZ0ZWVqNmpURUhiR0NIMUtOLTIzSU1sdkVKa3lEcEdXU21ORWt1OHdibFdPakRZQ2xhV2dyVkRHS1NQRElWclI3MWwxZ0Z4RVYwY1VpMFhiR05mQ1ZXeFFLdXpsekozQncweWJRY0NY?oc=5",
+      "domain": "aljazeera",
       "language": "",
       "tone": 0,
-      "seendate": "20261208T155435Z",
+      "seendate": "20261209T104451Z",
       "source": "GoogleNews"
     },
     {
-      "title": "UNMISS leadership urges Jonglei authorities to end conflict and invest in political solutions",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMXlyYzloZVB3MlZvZEYyYzlfd0NSX2dRbWZPeC1JRUk4SGNnSTJfcE83MWpwV2F5ckZWOGRrYkM3NDFQdU9UYy1tTWFwREJzZDEtZHlQMHNEVEotOGNyOExIWlFBWEQzazd2bzFCdkxTOWtZcDJRcWhNSGsweHpmLXd4R3E2cGtxbjl2alNLMmNCbW9ENDVRaTl1WFdFQXVEV25pODlUbzdSaTNNMXN6cFhuQTZWU3Nabkc3a0R0NzVsdHlzQ3JLel8wVQ?oc=5",
-      "domain": "unmiss",
+      "title": "UAE using NBA to 'sportswash' support for militia accused of genocide in Sudan, experts say",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnVTZm5SVmJhVV9XS05JajIxMUdWV3RDcnVrSmRaWGVpUGdQQWRGNFFmZjZDRGJhbE5MdFYxUTFMOXdpeDNxUDFxS3FRMUY4dlFrbmlGWXNTYnNmbklVNjdjSlJVVlZLYlNvQ2hkZ191SGs1cXk2Qjkxek5sVVppeS0yM2lteW93ZEQ3RWZEUjg2MlZWZXRvUmVqTEhsWE9JdjU4THRTeEZQU1Z4emtid1VuUV9hZllZNjJwSkpncWlFdHB4QzVN?oc=5",
+      "domain": "middleeasteye",
       "language": "",
       "tone": 0,
-      "seendate": "20261208T125404Z",
+      "seendate": "20261208T225700Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Four routine conflict counts forecast reported disappearances without actor network features",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzA4QmpMc2JUT0FvNVNPZmpzcnpiSThlWFRPRzBLVE56em5JcmlnMmcwRlNHbm1VUnE1Y3R0RWhVTkRYd3pVODNRM3RxSGIwYkJTZk5WOUoyUF8xWDduUlh2c0szZngyM24yOFdPS2pMVmJCTjByMERaTjhfaXdIQ1YxZFM3aHlLZTRibGlaUzl0dEgtQldFWXZfcHpSZGpWeTdSVkRiRlNjcW5LNUxwWk5CdlI4UUVX?oc=5",
-      "domain": "bioengineer.org",
+      "title": "Lisbon mayor denies conflict of interest, bypassing council for village project",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQWkzLS1kbnJIMmw2LW4wbXlodEotckFxUnVFRDNLRlRTUTJyN0JJeUNjcXNLUDBTNkI2UFVzRWI0ZVl4dTZ1MzhqZzlJaHQ2ZGVicUhyNmxranVvanNBQmt1Y1puM0tndzFzTHNFMEpBNWFqQnl3YUl4dEpQNzZJMnVfbUNJN013REFIV3ZLVDJlcDhEWXQ5MGlFVFRLaEhDTmt2STBGbkxXLW9mTmFERjJsSEZ6NGtMSmFmNXZoNm9yLXRqQmZXX3kzVmdPZ2YyM2Y4TjdtSU4wYzdUbVhJcE4zOUw2VHppbHF1Mkc2Nm9wMkZBeFhBYzNma0ZQdm03T0E?oc=5",
+      "domain": "wfmj",
       "language": "",
       "tone": 0,
-      "seendate": "20261208T182135Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Can't rule out oil at $150 a barrel if Middle East conflict escalates: Dan Pickering",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZVY4U3VRcHpwMXRKVmxSb1ctbDlvZlFiWGdGejQ4Vlg0dS1JTEg3eEFNUWEwMVdyRUdjNy0zaXZzMUpMMVBOZTh2WGRqVkpUM3JudG9ZZ1ZTNUhFa2pUcVlzcVRSc0h1eWNXUVVCR1JmVHB0MUVQUUpKdy0tcXhCOFhISjB1S1hTYnNvcDlIOXE2aEtRR1pCdTFMSkpTUk1NSmgzWHJ5a21VcmZY?oc=5",
-      "domain": "cnbc",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261208T025626Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Satellite Imagery Tracks Ethnic Cleansing in Armenian-Azerbaijan Conflict",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTJSb0FKWEtzaWxKSG9reU9zSmJkY2FERkZZY0ROMlo5cUNjY2FXWThwTndhT1NmWW9KeXpnWVFSZ2pJc1hWV0tiamQtNmtGem9tejNWM3R0SUw3WFhiVEg3REJrME52M3ROYmUydzRLN2RNNVhzbHp2QTdRRWlsM0VsQlo2YUtuazlkcUVUbWU0T2FEbEJlcHNuQXVBUldWd0pnb1FPVC03bGZSTkEyQ05Eb3lFeWM?oc=5",
-      "domain": "thecornelldailysun",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261205T231640Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Iran conflict lifts US household costs to $2,340, Moody's analyst says",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZGw4VHEyeXh4NHdVWkhBSmZNU05IR21tWHVyX0ZtSUc1NmRiYm96Sm1XcDFUR2RYSFhSTDhLR3M2WGViNk4tUWs4WkhGQUFteU1GUkxCbTJVYWdmRlFUSzNrN0hkYm1kVmRzOUdlb3MyVzBYVl9KWG1jbFFrbDNpR1BJUVkwemxzelc5OXR0RllKTWJZYzQtNlQxX0wwZjVrY1lJeFZlZ0I5eEVx?oc=5",
-      "domain": "reuters",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261207T145543Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Democrats Prepare Trump Conflict-of-Interest Investigations",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYV94Q3lFbVNJcDdJZDVTQURfenZjUWNBYTVjSEhvLVJVOHpIZDhkN2p4UWlwZTN2WlZXcUpmd3FYNGl6dUhaNkw0MFJOSDlaRUg2cEVyUEhQVC1abmxnc1RNQ2pxcUt2TjlraU9scWhaMEZMZTYwSmY0bGlhMTg2VjVYa0ZoU0xidUp2S1czMGxoYVk0Nk9lY183UDEzOXNieHNYRTdJVm41dUk?oc=5",
-      "domain": "lavocedinewyork",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261208T163536Z",
+      "seendate": "20261209T094500Z",
       "source": "GoogleNews"
     }
   ],
   "timeseries": [],
   "llm_summary": "",
   "early_warning": {
-    "issued_at": "2026-12-08T18:29:08.883893+00:00",
+    "issued_at": "2026-12-09T11:24:51.095499+00:00",
     "horizon": "0-14 days",
     "classification": "precursor-anomaly-watch-not-event-probability",
     "score": 0.0,
@@ -1633,7 +1633,7 @@
         "events_considered": 50,
         "precursor_event_count": 0,
         "precursor_share": 0.0,
-        "independent_sources": 43,
+        "independent_sources": 42,
         "signals": [
           {
             "id": "force_posture",
@@ -1675,10 +1675,10 @@
         "available": true,
         "score": 0.0,
         "articles_considered": 100,
-        "current_window_articles": 8,
+        "current_window_articles": 6,
         "current_weighted_term_rate": 0.0,
         "baseline_weeks": 12,
-        "anomaly_z": -0.69,
+        "anomaly_z": -1.41,
         "evidence": [],
         "query_scope": "Google News RSS results restricted to site:nato.int; 90-day window"
       },
@@ -1717,16 +1717,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-01T13:17:52.173677+00:00",
-        "score": 0.2,
-        "level": "ROUTINE",
-        "components": {
-          "narrative_pressure": 0.0,
-          "nato_posture_shift": 0.6,
-          "cross_market_dislocation": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-01T22:42:48.160655+00:00",
         "score": 7.7,
@@ -3516,11 +3506,21 @@
           "nato_posture_shift": 0.0,
           "cross_market_dislocation": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-09T11:24:51.095499+00:00",
+        "score": 0.0,
+        "level": "ROUTINE",
+        "components": {
+          "narrative_pressure": 0.0,
+          "nato_posture_shift": 0.0,
+          "cross_market_dislocation": 0.0
+        }
       }
     ],
     "data_health": {
       "events_considered": 50,
-      "independent_sources": 43,
+      "independent_sources": 42,
       "nato_articles_considered": 100,
       "market_series_available": 0,
       "available_components": 2,
