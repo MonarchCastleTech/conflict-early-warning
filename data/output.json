@@ -1,18 +1,20 @@
 {
   "meta": {
     "project": "conflict-early-warning",
-    "generated": "2026-12-18T12:47:45.402023+00:00",
-    "mode": "live",
+    "generated": "2026-12-18T22:00:09.939445+00:00",
+    "mode": "partial",
     "sources": [
-      "news_articles",
       "nato_articles",
-      "exchange_rates"
+      "exchange_rates",
+      "news_articles"
     ],
-    "source_notes": [],
+    "source_notes": [
+      "news_articles unavailable; retained a snapshot less than 72 hours old."
+    ],
     "source_collected_at": {
-      "news_articles": "2026-12-18T12:47:44.916266+00:00",
-      "nato_articles": "2026-12-18T12:47:44.916276+00:00",
-      "exchange_rates": "2026-12-18T12:47:44.916278+00:00"
+      "nato_articles": "2026-12-18T22:00:09.197546+00:00",
+      "exchange_rates": "2026-12-18T22:00:09.197559+00:00",
+      "news_articles": "2026-12-18T12:47:44.916266+00:00"
     },
     "version": "2.0.0"
   },
@@ -39,6 +41,990 @@
     }
   ],
   "live_data": {
+    "nato_articles": [
+      {
+        "title": "NATO’s nuclear deterrence policy and forces",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3YtYmp5RTdGQ2wwSEpXd0lWalRYQjl1M2JpOGVBaElnQW9YYTRaNWFldXlOTk9kalI5VEJhdVYxXzNPdllDRlVVNjhkakdaX2tfMVpkTTJZRVQxRk5ydzRGSURScWhDaEFEMXhGWjhNTmQwbVBCSDh2MFVmYlllMXZ2UjNkUHplZ01oQjluWW54Q2VqNUoxNGxLdzJURE1SQVE?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260925T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NSPA awards COMLOG a contract for Patriot GEM-T interceptors for NATO allies",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNlliVnUyZG9OVlpKN29aZzA3VVN4SXUyNTRsaW5oTTBNdnJZeTJDZl96WjRDX25UY1EzQ0ZRLWZfQ1ZHQjNxamI4bDVDVW5aLWJtZEtJOFFWdGVMdVVsOXhlRlcxci1BVFh1ZjBLeGcxUUVvTEJ4ak93TFFxeFBlN0dOcnNEVkZ3T0xNdGlJSHItd1NYX2NzVGRMVW1vRE9NeW5JVURTQnJReG03dkJzSQ?oc=5",
+        "domain": "natosupportandprocurementagencynspa",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T130117Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Defence Innovation Accelerator announces 2027 cohort to help deliver Allied capability needs",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUEgyNUhhdlpVRFpPX2dRQkVFM0FDRmVsSExESnNDMlJ3SzBIZkx2TFdrWWJtTUVtUjNrRGtCMUpFWTdyLXdoNGhWc2Q0YjY0cEd5RkFCSk5IdW5kckVZVlY3RW9IVjJZelJSS0N4cHVqV2pZRHNGakp6ZVJlUU0yeldlMXBCM0tpU2E2VVRROUh0eXNUOEk1SjVOQ1J1Y0lDc0Jkc0dPMlktY1dhM1VERU9qRHRiVHNEV195RTBBaGhVQTRrbURsaGtMajN2UXJZdTZXR2RwVl82SkljTUVmekZqWHVuVmZhb3hRdjZhRjQ5SURN?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261210T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Research Security Policy",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGFZV1VrV2tYWjNBd2x5WmtYVDdmQmRESldoN3BlWnVwRXl3NWpqZ3FSeF9Ta3hXMHU4eFpUbjVKc3g3Z2kzYzc2Zk81UEl4eldQcHZ1QlZzRzV0Qmw4clBuOUNNclFjWWhjZHRhWEl4WXU2RnJONWJnTHctLTB6WDNJODJ0MkcxQ0Q2TjBkWU1tekE5Q2tiM0dKdTlfb1NDdGRlbFAyOTItM0UzM3JjWjUzeVBBbXhL?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261204T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Secretary General to meet the President of Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUHJmWFdlSDFCU202cG1adGJGRF9Zb2E2ZWxyQm9JUTMyajRfRkhmUHZ1aFZqcWtvRHRTX29zVXNoVmhzLVlSOWRHX2k1dlJKU0pSekFYNDRZdkpnZWRjeXJGRldueFl1NnV2RlhWY0VmcGdiN3NnZFd6blNyQmx3NmtQb2RNcEFyLTNjeTBoSk1XOEZteWc2bk9scDlpUElmTzRrUUlIREtBbVBkODg4ZnFXRF9IMjJPT3RaS1FVaklyOEh2TVdxV2ZR?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T012607Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Croatia to host the next meeting of NATO Ministers of Foreign Affairs",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORl83UzZseEsxaW9mMVRiMFN2TzNNT0tkWlB6VzZ0cVdQX1ZsTWdUTGNWdkNFWjVrSEo1Zm5PMkdLODg0anhXNGI5OFFmOV85LWNPRjNhWHMzNzBJbFVZOVZsUVFWTTRrQ29zWkYtdHFUaWdnN0RoNFpETEVRT1F5bDBJbTVCUG9uc0F4ZTVoZlAtbUtxX2pjaVV3c2VfWnhRV3J1allQTXRCMTJDcWZad21TbEhadkR3cjRBeGJod1pWdUEzZmRJRkJHYlYtRTQ?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T090450Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO and EU discuss Russia’s hostile actions",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTV8yNGVnRzdnLXBneFJpM2dsUkNrcE9uSlRVaWpfZVVQeWxnVlNiMTkxYUlTYnAzTVdtVExPTFhlN3FhZEZ1RnVHRXdicUR2VTNqeVpDaGhOSV9ORjlaa016eHNjbmJUNmhVa0ZNTmVqd28xeF9remF5aG1aa0hZME1lM2NNVURmejBxNXVRTTJzU0VfbE5sbFpZRVc0RlJ6OFZwZ1ZXMlIzZGlv?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T174450Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Secretary General visits Hungary",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVOMU1CbjlfZ3VIT19va3ZMeEJFZ2FLMTNwMmZoSEZ0emVIZV9LSTQ1UkFCd2V3RFpaQVRlYTZBVlRlekR0VzNXMF9Sd0pIbkRkM285OVpTUXRld2QybXZSRlVVeF9NSDRzUFVHeFlleVBZLUZMazcydHpPYW1PUDYxWmpsVlo3cG5WaGlIRDhYR0Y1cjNLU1hYaW90YTAxRkZzSA?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T125513Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Italian Air Force trains special forces and 5th-generation jets for NATO Agile Combat Employment",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGFqMU9IYXE3TXhvZG9WZ21MMjctemlvWnYtbERUc0l6c3hlWFBaMlpCTGcyUjVJZVFka2MyX1M5OUlEZm9FQXFUQ2plWE45dE5OS05hYTNzLUV2WHYwOTlGRS1YUndEcEJMZHp0cmltR24yLVM1WUVncTFnWjB2MmEteWstcWY1cnBNbEFWNnd1bFJsZnNZQWdFQ1lBNDZHd0xSYnVHSVZFTEhTUkpyYTBRVjRBX2JycThEb2s1MFFKRWJRUzlF?oc=5",
+        "domain": "ac.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T111136Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO DIANA announces 2027 innovator cohort as DIANA evolves to meet changing Allied capability needs",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTlI4YnltaVdESGVFMWJWM3p5eVJfZl9GcFctUDVUNXdNOXJtSnloZk5lMTMyeENTRDNSb1g3b19zR0s0WllnU2hKUWlzcXRZTTNURjM2QWlDdVJzdzBvOFFvM3J4YjVnQlliME5wU0J1aWtKTV9sXzVSc01aWmJPMXZfV0xxZDVUZG9leGxqOUVnSnU4YklBcld0ME1YZU52VEE1VVZvb0xzUUxpUUpmTVU0QWZSal8wbW1ZbXN1VnBMemU4NGc?oc=5",
+        "domain": "natodiana",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261210T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO strengthens civil-military planning to enhance collective defence",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVUw1cGUyY0REd1dTTG9SX2ZmeFNZNk16SnJwTThQZjNZajd3QWhaUFdIQTE4QlVHcDVYcENZdGhiRGt5WnNXbW1KTlpMM3lsZnZTT0J3a19MbXNJYWdYMzZOSUVXdjNhVUhYOWY4LWVXVkI1MUN1a29WUkc5Z2pmZlRGS0w4OFZWbzZpVFpBd3I0ZWE5RHRQMFJiWFRfT01BRno1OTVQZGhtMjNwZkVscXZQNVpJSktZWG9jMmNDcmdIdmpydW1DTVVWWDBJZVNN?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261209T160941Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO’s TRACIA 26 tests brigade-level readiness in Bulgaria",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUC11ZXRELW1BRVRsanVDQUc1cFNuY1JfZmRWRlhGWWJZQ28xSmw0OUJ3MkFVUVpNYjBoVEJPQTByVkU0dlBGNHRia3dfN1ItTk0xM0xLaEtYTktsRGRkWHo2cUk1QVVMV1g2NEd4TXRvcmZyTXBXM1FmVGVwU1V4dlQxd3hoU19KX2JRaGRLcjFRZF9sNHo3MzNWczdydDFRdzU2cGRpbUc1UUlqX3pCWmpXX19mNzNnTDZPdw?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261204T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "From Battlefield to NATO Readiness: NSATU brings Ukraine's Logistics Lessons to the Alliance",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZDlsdTlkOXhlQnBoNHRqajJ4Y21PWGtFdXItZ2p5QjltNDg2cHNVcW55bjVnLVZRODJaNFRITzh4aG9mc2JyNWlmUDhoQjBScHFwSE85a2tCcVRxa0hPTjBUQjV2RktmRWdwUVRKRXc4TV9kQjdJdlA1LUJFN2c3b3Q3cEM2TEVRYVJSbG5zaDd4OFQ0NjJsUG5nZnEyOXM2eEttUkkwbUpiRlBNcldObGtHcFdvckJvQndCSFB3R296TzRpY2c1bDgtTXN0Zw?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261126T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO concludes exercise CYBER COALITION: Ready to Defend, Ready to Fight",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zc0lleFVkeVh5UFM4TzA5NUFTUnFmZGg0NHdiczNmaVo4NGxUX0pqejJhMDdiVzJuNFZqMVhnTlYyRWNXR3Frakg0M1l4N0Q0N05qQlp0WUp2bmFicnJRT1d0OTdTVm9oN2VaZjV2Snl2U2dn?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261204T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Strengthens Collective Resilience to Support Deterrence and Defence",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55NVNmM0ctdlREVHY4ell6dGZ1U1k2TTdHeThJMkxtdmNrNFpEY0xJR1FjdDhwS280bG96a1h4TUM1S2tVVzBCVzFRd1NxMUc5UzJhYm5tRWhmdmlfaC1mazNONkN0Ti1feDlz?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261127T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Allies strengthen medical support for NATO’s collective defence",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUlPNnBsb0FWZENvekMtWjUzbjF4WXNteDNpVVhNdG5MNkxlTXZ6LTFUY2JCSjdTNkpSaWxmTVRZSVVyTVNLTk9IbXZRYVdDcEZHcHhwNnF1Z0R0NV9oYjdKY0IxUmdRNlNVbjNPeG8tSWIwMlZWVm03QmtGSGVrUkhWaHdxTkplU2FUTERXd2xQcmZfMXFpQkZPamwtb2JzSXNaVFc0NlFVZURJcThTVldWVkJnWTViRzZQNTVjNXNCdWJIV3c?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261119T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Allies demonstrate strengthened deterrence and defence during Polish-led Dragon 2024 exercise",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaUxJNlpJTk1LT3BLTV9CWUxQRGxCRVZVX3FzRS0zLWh1eDEwaDZrZjBhLXNhaTFJS29tMGppZ194ZmtsT1MyZXl2V1dHT2RTN2NLWVRjbm93NXhZRVBkdkgyM25tZll0ek1GczJoclZDN0NhTjdCVkxXdzZTR3Y0dmRRSU0zVThxNTEzZmo4U2FvR2x3bTljeWRfalE5RmNRQXJOa1Boa2ljMk9mVVdZam0wNWVpWG1sNHVIb3VFbXNFcFZtSUdiaC1lWDAwdXJPS25TTXd1OFhwWThRTGs1cUs2LVpMb1BmTkUwcDdNZWN3X1VW?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261128T012410Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Allied Air Command | Allies train on counter drone threats in Baltic Air Defence mission",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVg2UTlWT3hzRjNOQlFBbVVRTUNOb2dTZ0xLYjJKMmZqUTQ1NmJVNlp2ZU1jWFF5MGdSU3FjRU1NdDNza05HSHhYR2F1WEd4RmJoR1p0YlR1dHNCOGtEWmJxX2VFeURlZS1jTE1lWkFQd3EycnFrdWJySTlmWkMyNDd3LWtCUFYyRDdNYkNIclQ4cXVEd1Q5U1hJbUVRNWJSQzJ6R1VaQXpTZzlSS3F2dGlTSQ?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261124T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Article 5 of the Washington Treaty: Its Origins, Meaning and Future",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3dpaThDRDBhQ0FDVmNOUkV2S1VXUWlGX3djdS1uUkFvZUo3ZUNoa3dFWGtqZm54MlZ1djVicEV5RTVLcGo3MkUtZm12a2hXRWtyUVVsYjhVVmhWMTBWVzh1aVU4XzBsSWljYmpOUloyT0NISzlNU2VhSDZRcGMwVFgweE5lVWRqdHdQdmpvY1dXN2EwUHhDSnRCNXFTeXE3N0E?oc=5",
+        "domain": "natodefensecollege",
+        "language": "",
+        "tone": 0,
+        "seendate": "20250707T232523Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "STEADFAST DUEL 2026 Concludes, Advancing NATO's Readiness and Future Warfighting Capabilities",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ORUFUTWFNY1BrRVZ3M1ZfOEk5eHBLX0pRTXg2OWFJZ2ZRNnBEekltWlAwZ2VHcS1nQ0Nzd01HYldWdFZ4X0taNVBfQnZGMDJRb2VLb0doX1BSeEJQSnllUA?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261019T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Arctic security",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DV3ZySHgzT09QRnlobDZZUnk3cGpNYVhveFJDSGFLYnlkWUVCMi1XQ0FLYXNSbWREbTF4WUd6QXAzMnhPenVvOUVJOUlUSFBiWng4eG1pM1ZQblhjLUN2aEZEUGR4d0d0ZWlpV3ZxNXBMNkFOM2poVk1UcHF6QQ?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261201T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "AIRCOM hosts first Allied Command Operations Management Board",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMGt5TXI5QVNhMkFEQVUwbDZfd3ZQSURPWGdpYnl5ZFQzTUdUT2JRMWRfc2JNMmJUNUc2R2w4cE5EZUsyNXdENXhZRWQyWVR5MkVTNWxfSFBSVDBpUG1VSkVRTGo2WEV1OERHMG94U3VTb2l2dnplZjhYRmpycU01ajVXa3ltcV92VXNRY00yWEx6RXotVGRJOHVYQ1ZiNjFR?oc=5",
+        "domain": "ac.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261029T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Logistics Directors address how to strengthen warfighting readiness",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYVBydnhDenZ1U2NkWm5SLXJhdGxuV2dYQm9rOFZFVFgyUFdIQzVRRG0xeEMxeVJOSVVtODFWbzVGV1FkRmNVU0JmSGxWWWZOSTVKNFV4TndkZnNYUXpPSFBGVlFwNGdwREJuelA1dk9QVzJaYlZ2dzZLZi1GUkdDODI2YV93cVRkX3hVVG5kQ01XRjl4bWM2R09tcE9XelpJb2RNUDk2Yml4RFZteWRQaUQ4V2ZfbUZ3ME54UHlScnFzV3VWY1VVcmJoZXpGbXMxRXM4?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261112T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO’s approach to space",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVMyOEhfYWV4RkdyTzJDdERtckN6NGxQQ2xYUEtITmhTdVhaanJYNFNZY3hGRmlpZnN6R0M4b2t3MENQdk9iSUpjV3BaYjBGcUtmVEJYOXcyVFR4U3pwRmp2X3g3WWc3Q24tNXhxMzA0XzBSTGE4eUl3aVRSZURBM1NmRzFaM3Vy?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261105T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "ALLIED LAND COMMAND",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRVlBSGpiWlFVdzlFSncyWVd1SHdMTjczSVEydDRsNDI1T294ektRMXQ4QThzQXJhendEamdRMnhsV2hSaE1ueWVwbXlTWE5nYnIwTE56YVAxeVFwdzVPcTh6SFRhelpVckZ4NWM4WGp0SE1QQllRd21ZX2QtWWowVWVhWlM?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261125T150229Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Arctic Strike 26",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcUZpY3QxSXdNdGhxcFF4SnNrcDlnYlNSNTBWczVZRU42U1V2eTNRaE11X2FtN3M1MmNxd0ZFZ1dVTHN2NFJ6UDJmcmtVci12MTVfdmIzUzJQclo3MkNyOHJyMWduWm1hREpZV0xaTGxGcUhnc25OUlVQemltSGtDYThUUGxpeEszNWEzX0VMSlVRZ3BqckhLLU9MS2Z3QV9Cb2ozVkc3YmxKSWV2Y0pKRC1ubVM3VEdJbEgyRGZRdlhIcVl4S0NnTWIyMkc?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261122T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The enhanced Forward Presence: innovating NATO’s deployment model for collective defence",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM0YtUlhNNzNHcm1tLWlwMlBCZ2xYeF9vTXRocWtkR1hKZUJVdEVlRDgtcVlIY3RJelZoTXFPeE1mN0R1V0NaYWVhNUVqOW42T2RUTTRSNjk3b3B0RlRiSUVILW9aZ3l5M3laSTFJWnE0b0VONGRJc2N6MXY3RkNoUXh5VXlYelhNbUZEMVM5TWY2UnJBam9uVlBJYjBEVnJEa3VpZUVGWF93VzI2SkZxeXJEQWsxWkpMY2E5TE1R?oc=5",
+        "domain": "natodefensecollege",
+        "language": "",
+        "tone": 0,
+        "seendate": "20250707T211243Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Strengthens Collective Readiness with Allies, Partners and Non-NATO Entities",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaHJOazQzdndiSDU0d1gxdVd5QzdwM2xCc1pSa0VPZFI3ZDR2MzF2eFZ3QkQ1UlpCT3B6LUprS3l2bVVNcWpXWkgyWFJRYXVzQUxJOGNCakRZNWZKaEVfYmhlTGtmSkx3VzhFcFZSTHpFRjQxbnFWUVVueDlucmZyX2RPWDJFNmdFS1RQeTJVNlZLUmJVaXAwU1dfMTBKZGR5Ukxmc2YzaUR4VEpMX1F6NHlwM3paWHRmaFBnOExXSXJsU2hk?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261016T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Eight Military Mobility Areas - One Connected Network",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVJ0RGxYUElLTGVXYVNPVzNzYTIwaFc0aVprSXNBdVRzUXlpWGpDYkxEdGI5RGlVUktDYV9ocWRwc01PNlp6dzVOZkM5RW9sdl83TWprdzNNUWZlcWJPMXhHSXhNLTBLZFo4dS01VF8wanM2YkctVVdNRXBvem8xVUc3ZXBwZnBoaXU5SHN4Q0xtbTR3cC1EQ2tMVXBoejYwd3dr?oc=5",
+        "domain": "jsec.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260922T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The debate about Article 5 and its credibility. What is it all about?",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYlk2ZnVqblloZFV2MmlxdVpDZ3JoWU1HbnhIdV9WRkV2R0g5VFBLSUI1Zm83c3pveFJVNXNnZnllWmhud21Ic01DOUVsMG1uMDJUelE1Zi1qVmR5dDlQRTlMcHFkTVFRSlpEdHVvbFRHbDBuMTlPX29MQ2ZPSU9MVnJ5dUJNeWFZaVhoSXY0cE05OGk1Q0x2YldEd2JSSEJHN3VtWg?oc=5",
+        "domain": "natodefensecollege",
+        "language": "",
+        "tone": 0,
+        "seendate": "20250707T195600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "32 Nations, One Shield: NATO Sparks 'Steadfast Duel 26' to Test Euro-Atlantic Readiness",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLTJVeWRnR05hcl85VnF3d3hsRkZ2MXZuT2hiSVRHVy1YdHFjdjAzc1NIYmR4OElfVm15emtZS3pIcmRRMDhCSktNd2ZYQ0JXMzRHMVVUX2Jtd2trRUFweFpNbndPZVVuM0p2dElibEZmeE95V19oaE05NXlyZWNRUkpWajFndGlUeGtGaFQ2a29lUGxGa0dkelF2cUlob0xuMmdVSFFQQlAtWE9SWlJxd25xWVJMdU4tdjZKQzJNMG5VUjdBRG5tTw?oc=5",
+        "domain": "jfcbs.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261005T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iceland welcomes General Nick Perry on his first visit as JFC Norfolk commander",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLUtMSm8tLXB0X050di1nWDhpdnVaa01LV095SUZPWkd5WXZkQW9DZUpoYTdsVDNxOGZseHBqX0FKbUtHRmc0SE8yNXhzbmJxRzRFUjRsSzcxbHJCSDd2WjByUkhnTWJ6Q0tjUzRpejVxZUtnYTYyMlZjTEcwTDNuUGlIYmxwSFlTbmh2d2hYSVdPUlBtMDV3bzBtalFoNXRON0N1M0laV0p0dTBCa3JfT0ttcWhLaXNfcnc4SzhPbm1SM3Fu?oc=5",
+        "domain": "natojfcnorfolk",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261106T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Innovation and technology",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkZkMDQtaW5oWVJfdmNaVnlndXgtMTdrWFRyZ0I4bG0zOG1QY0xiX21RcmFQemF6b2RLekM0NDMwS3NjbTViYXl4M2VzUkNKd2RqZ1MtVEdOeTZPckFKOEQtU1VOWFBQc3E1a2RzRVZURDZZQXNmZlJ6a1VxMDhuNlJnWjQ4WTNoRFZMSVV6WnBXMk9yWGhGMEtB?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261130T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO’s role in capability development",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMlFINERnU2wtMDJuQTJqSk11aVQ0QlZMUlBaSUo1cFByaFF4alpYcmJ3U2JXTkVaYVY0OGZ5dG9IT241dERqcUljei1tV3VTc0xkc1FMdHp4cE9BbFFzQTMxTDFaT2pCcnRCdDdaTVBhVnpnSFJxYVR5bXZJOGY4OWZmRm10ZEExUWFOVzE4NW15Mk9hQWhFQmJR?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261029T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Multinational capability delivery",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnJwVWJwa3g1dUZvX0w3cE54ZUgtY3JnaGlVUVJ1RzJsbTFTeldPOWpzWko3SmgwRWdMcTN0UnJtYUFWcVgwM1lFZnFMdmNTVnZfcGdPbGZjR1dfS0VYbTFWMS1ZbTVXdWFoUkFoUUZFV1V5RjhETTUwbDd5WTJvTTZvQ2NZa2l1LXBRajkxNkNNcWhhS2dyay1R?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261029T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Strengthening NATO’s eastern flank",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0lJaHFFWmtoOVNvV3NULWl6SG03alRxX2xrUlAxNkRCMUlQU1NkWEdpQjFhSWRFQ1hpckdfLWN6ci1waU1iVVQ5UVdXb1NwRHdCT0dpTTZaallpcFR3SVJudmluSjdkcXZobUpYTTlhSUtJXzZjSmppV2FkZHJBTnE0UmFaRGhOZ05xX0Z6TWxqLWdndXc?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260929T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO discusses deep precision strike capabilities for deterrence and defence",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkY3d3JHSkdOdVFDclczRjl5UWxuZ0twaHV5VU4yazIxYjgxdDNURDVOREVud2cyNnhWWGxGTnMwSk1zcDY1cTJ1Tm5rOXNkTXZiMlE2RC1wTl85ckpwYTd0QU9tVkctWW5XdlJyWUtkOVdycURFd2YzLXEtcUMxb3dFNDRXNjZueUdSWE9mNXlFcVhBekdKcGc2eEVqaXJpT25MMnZ2ZUFmRlp1T19KSGJQNzVnQWREMDVNbG9zTkpyeFF1YlV6RDM3T2ZEamhjM2xPY0lFY2w?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261110T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Exercise STEADFAST DUEL 2026 Begins: Strengthening NATO’s Multi-Domain Readiness with a Focus on NATO’s Northwest Region",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16aWdWVzNMc0h0QXc3RDZSd0hlaXE5Q3pfQUw2dlp1dzJzZm5fV2QwaDAyaWRGbV82bTlJV2xqc1RuRXIxV09KVjQyUUVkTkdJLUZZV0NLUVdMOVk?oc=5",
+        "domain": "jointwarfarecentre",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261006T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Integrated Air and Missile Defence",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc1hJRVRjNzB1bmlUVGdVNURFNG8wdnI1emlWd2hhaEhRVlFoOTh2aE5uYzlDS24wSVVvNFhTdHVac1VPdXRsNVM5c3BqWm1GcnZ1N3FrSnRMMWV3TzdOTWxZQk14UUlSb2NxTEhfbkdKX2x0dDhLUjZWVWNLN1BoREdfQnRjV1FvTDdfOUEzaDZhT2xzeENheWxNMHVLZw?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261029T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "JFC Naples commander meets Turkish military leaders to strengthen Allied readiness",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWE5jelhqWDgtVzBfdlo2MVVhUm9yUzl1T3ZfSVQxOU0wSDJwd2Nkd0h2dWZvLTVUd3h0OURGbFRPNWNRN2lLY0V4RGRaN1o4dXFhZEpWZVJxb1dZYWY0SUdOQVlvNVp2NDFFTmFKejdGYVVNcEduaHBucWFjdXBLcERza0ZMNEQ3T1dMMVY5UDdCclpfYURPRjVWVlVxUjllN2pLNTdXX1doUlBJc2M4ZXU1MXROYlJjVmk5MU90MG44bmI1Mncwbm9sUlg5SHdDUGRLVW0yREQ2NVgzNFJB?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260924T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Explaining Strategic Decisions in Multi-Agent Reinforcement Learning",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYzBVWG1iY2tnVmZJN0VGTnczV3ppbE00d2xwTHlZOWNhSWViV1V5WThuVkdMdXk2M0JGYWg4YjdGaW5GOUM1WmdBQXo2MkxLQ25FVHRrcG8tcm5XVkxKZXlKclVWQUNwOXRtbFd0RERUNkdudjNualZWN0dlTHZqaXlB?oc=5",
+        "domain": "natoscienceandtechnologyorganization",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261106T072452Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Principles of Nuclear Deterrence and Strategy",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0VrS3lTUlZIbVZBSFNwakVsVjhzUUNFX3d4bml6dERyUjNnb3hNMUtkMTI1TEJNNVU1eVd3NU1FakNvU3JfZUxqb3p0MGdGS1BTRTdDSEJUX3djNzdmMmROTGtocEwxTVZpYm5pbGZ4aGtzM2k5YkVnbVJWbEtVMGVwd2hGcE0?oc=5",
+        "domain": "natodefensecollege",
+        "language": "",
+        "tone": 0,
+        "seendate": "20250707T203525Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Ballistic missile defence",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjNjbGVORldmLTMyQ0Q4TmxWbE51Wm5FZkh4QjY2QVRHdm1uaXZ1LUJ6LV81U3otWi14cUhQTk5YdnBLU1BfUHJ2MlRGWUtmY3JSUm5pWHlWcjE2ZThYR1pMdkxqUjRhTW9ON19zSzFNcE1Pc1Jabk04Rm4zdW5KUGpzSnEtdmNqcjlv?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261029T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Increasing defence industrial production",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM212amVuVG9KU0tNM3FfN0tZWkw0QlJlMEtaVnExejBkYTM3SFVCdVhWR3VoM2ROUGpaYl9XSVFuei16UXhZMnVuXzROeVJ5eVRjN1U1ckpnTVltX2FtUXNpcHdBLTliWlhWMlVMWlZyVFgxUnRtS18ycXBkLTdaZ19JcFM3c3Y5MzltUXZPTWdQWWhpaG5wT3dSb1Z0VVpK?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261029T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO highlights space’s role in collective defence at Marshall Center",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXZad3RZSEpON0o4MnRtc0xMT1JVVjBoRHJkRFg1aUE3Y1BVZWk2RXI5LVZhWnZQN3RZRkFjc2I5a0VueGpudHFyRUtqbllYeWV6LXU0bTl2TXV3aUpyLUpXRkdNdlZlek5pcEFieUFxMlp6WDNfWm13ZHhWaGRhNHRrZTBEZDc5NXZBM3p1SUpTRUlGS2U3dlRyM1JPN3lwdnhZbFE0eVdrUnBYeU9UQ3RXR3k?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261104T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "JFC NAPLES | From Ship to Shore: Allied Forces Demonstrate Maritime Readiness off the coast of Albania",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEdSSE4wMFJMN3ZjVU1Uam1kRFJ4NFNweWZVMi10MHlJMlBfNTFaOFhjbVpLMlFTcDdib3ZCVVZtTHN3Tk9pMGNpLW5pMVF3STFBSGpFTUl5SGlkaFgxS3dJQ1J4NEZvZkt5ZG1xU1NyRVJBN2RFeDExNUo3VnpERUZGZUFtWGZnNWJIZHpHd1NpY2JyZmU1Sk8yaTZNVm5JMldnMFZsNEFES0htc2NTTGRsSldNbndkc0htX0xKd09qeTVsSllNYUdPWDB4TlE?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261020T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "STEADFAST DISCOVERY 26 (STDY 26): Allied Reaction Force strengthens readiness and Allied cooperation in the Baltic Region",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNT1RqQlRfZkotaTVBLTBXX1BDN0E3M3c4UVE0aVZNSmxMdE45SWtfd1dfcFNVNFlvTWlmbzNWYTk3bU5xcGxuM3J4M1NfUnhyY2s5Vm0tdXVFRW92WV9DTl9BaVdSNlgyUHhyNXZRNXo3bWNKYWJCemFzbmU1dGhFZHprSUFpdldMVmlHb0d6eGhRb1AyQlJnUkdDU01ya2x6UF96WGdQblFfMWhmZUp6SEIyVkgtb2hacTgyQ3FrZ091aDBPQzZ5V1UzZW50U1g2RmxZSHhNOGRpUnppZVV1QzY2X2VEdS1iaEU3bVVHMlhVYkQ4b3NneFpPQ1Roejd3?oc=5",
+        "domain": "nrdc-ita.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261117T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Air Defence",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BZXNGVG8yWlJyYWFMUHdQeUM1WXZlR0ROYjB2VGZZZmo5QVoweWJoQ2tHazh6LTcxOXI3S0UyM0VuNUZwMXlqMlQzZ1hVT3BHdkdpZ0tHY0l6eGRSdGI4OWRiQXBoRV9RbDFFMGhZa3RRX0ZqdjhzdXQzZDduYjA?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261008T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO JFC NORFOLK | Neptune Strike 26-4 demonstrates NATO multi-domain capabilities across the Alliance",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX0NWdG1sZFZrREFZa2NLRy1wOG1UZDl6VEY3cm84Q0FiNVY4UmMwTzFRMmczMnhPNDZVN1c4ZjNaVlRJRHhYQjd3clo4SmVRZUJITFZrX0FpWUZTT1h6d1h6WGtoM0dqZ1JUT21JSm1xNC1CZk5OSS1pRXNaUHhFdzI4dGs5MGdaeFlHdExvcE1YUFMwQmVmY1FQa2p2azBPWFpnZ3UwZnlhcENtQ3ZCSG1LNlVkazF2STd1eEFzSklLanlxTlE?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261019T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO holds annual nuclear exercise Steadfast Noon",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczdMdldOS3lsUkZrYXJBSWQ4ZXU1cHBPRzJOLUYyekJWRWcyTVV6QWhpNk53dzZOQ3pzYnJKUWhpUldwRVJGRVhKemFhTGFpZ2dGQjJVS25oUlllM0QxSFZqSGlndlhrY1NQQUpZRFVrb0U2RUtVMGpjNzFFV2p6N1lMdkZwbmZiSTN1LVlNYkZhaEIxdVJYeGVWNVA5RlZ6a3hVV2FJc0lEQUR3RXBBU1VFOEo?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261008T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Deputy Secretary General visits ACT in the United States for discussions about transformation and readiness",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbU9mMDc2YS1KODFXendXaGFYdjFuRU9nVW1PVVNHUHp1N1E4MXktLXBsSElCU3BPMUIxb3VIRWtOWVVfU0tQa2tJQ0hEN1RJeEZ2djB4WjNVLXNhYUpRUDlpS3czTmljNWpPYlJMNUdWOWFQckVoeGRFRjBCdjFSa0FzOU5seEV3QUNWS0JwS0Q0YjFTN1N0bVNoX09UTWp1TmNubUtDVHJaZ0RpbnV2NXFTaV9hS21qbnV1bHFvQ2RYRHZFRkRvbDctY21kOS12TUZaekJtYm5EWFdGVS1wSUlUOVA2NzEyVDgtblFrRWlNRFBQWlhWRXRnUXZsdGJ3enlxMXlLQ1A?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261113T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NCIA strengthens NATO interoperability during largest computer-assisted command post exercise",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTzc5Z3FfbUxzWXhfVjg0NEJGeUxoVnVYdFAyWTUzdF83RWR6ZDlHNVdTMVlsV0QwYlZWLS1aNXBRZFhrVlRLUV9Gd1dIc2VReF96dllkNFgwdzM1V2haZ2RnV2FuT1N5UHJXM01HSjFoSUNWMW5jZ2hPVHN4Z2tDSHhsNVFXeWFmSFU4Q3Z5Q1BuREdkNU0wMEw5bXBLTzdYYlVtTGNhTVF1RnV5MThPR3dwS09KUmJMWF9EZU1nOERXeVA4SUNOOVpfWWdlYnBOYjg0?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261015T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "AGENDA",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWFndVlzQmJGbVZOeE5jYmYyWmZPNGQ3akl5bEtVa0JSZ1ROblhLSDdfR3lSb0xMaVJuYWRQek5zdUZMSmZBM1prLUJkZUh6NGhHRlNZSVB5cUtqY3pzSDJIWTlPdUdzLWkyeEl3U1hlLXltTUNlckxwTzQteDhYRzBPR2ZWdw?oc=5",
+        "domain": "natoedge",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261119T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "News 2026",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSUxJQ0djQVJFeU1tMlh3UnM3VWVQVFpOckhuM1k4c0dYWUtUbWptY2c1cVVpY3ZzLTFGMEpkdFRPdFpabWNvMF9udVdqNkhuZm1NaWFfM1E4d1ZKenFQT0pkWmhkVFp1REZaWDZhX2dobERNeGV5bnBHWk1DcTZOd0dqclprNDB2Y0xFbUFFZmRfV1YzLU8tR1ZjSGpibmJHcTRtWHN3?oc=5",
+        "domain": "natosupportandprocurementagencynspa",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261111T194805Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Air Chiefs reinforce commitment to integrated Air Defence",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2U1RFJVV09NelRhTWpaekdLTHpmQlJtTW1qX0lnT1U1c1dtblM1bXI4NEpTLVFIMzRRV3FZR2w2TVVZbEI5bjE4b3Rsaks5R0lDZTY2N3lOT3dxUFJGMUx2RWRnc29QWFpiTXVRYkI5UUgtc2hPbllMR2pscTZyZFVpLXhKR2Y4V0FmNXhDVldYcTk4ZngtWmt0dFVDN3ZkaGg2V1k5ZEdqOGJU?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261104T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Historic first: NATO Deputy Secretary General visits JFC Norfolk, highlighting the Command's growing strategic importance",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRFZTcDR5YTdUNHNKc1kwOHYtamo1bFp1dTRWWUE4bG5TT0JiTGVHYi1qTkhlSjM0U1l0bGpmaldKVlo5X0g0MmprOWNuZE51UlYteU5WZ3ZRN2lYYTlmMGttMW9EUDE5SXl6c3Awa2lKcEZqbHFCbHZqOHQxODlUS0RqMEp4SkRMOUZybUhTNmFEOWd4OFE5R1FOWURYS2lHbXhuSEdUU0x2c3lFdjRYV2pRd1Y1WmhNTmViejE1Q2JPcTdXRHJvSUFHRjItSFRHX21Qc1RUSGlyRjRvVWZrXzhMaGVkOGtQaWxoWUZJVWt5YUti?oc=5",
+        "domain": "natojfcnorfolk",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261113T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "JFC Norfolk strengthens Allied interoperability during Steadfast Duel 2026",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaW9jU2lmbFYtNlVWamszSkdmTGJYMHRTaWQwbU9qMmVLMkpMeTJCNVlSUDk0QVRHOTk2ZmFYdGlyR3BtRl9yTC1sekFuUkF2T2JIVW02UVV1dHBsWVNJeWUtVFZOTTZacS12dTdrOUVqMnctSDB6cFZNWGVJdlBSenh5bHlMdTZMVkEtV1IwNkVZTFFRb2RpQTFub1lJdElvVHdmMTZGTnZKWlk4cjNDMWpkemp2QW1rVl9WQm9R?oc=5",
+        "domain": "natojfcnorfolk",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261016T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Vice Admiral Ollie Lewis assumes duties as Deputy Commander of NATO JFC Norfolk",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMEhvTVEzWWM2MlF2Wm5jWW16M25uZUY1X3ZRUDJPbkFpbUs2OE5CNmEzc05zdkZCVGc3TUZnZVNTaXUyM1FUdFdEWXZiVzVpamVlcmZQRlM2M3k1bGpJUWlnMk5hQTViQ1J5LWNwcUgtNDRFRjZiRE1kWE41NDhlbHFpSUFCekpkVWh0a3dqZmRqUHdfTjh5V1QxNzlkTFktNGI4NEhEM1duUjVLUUpTU0dTSkRyS2FXMURMNlUxZkhpWTh1?oc=5",
+        "domain": "natojfcnorfolk",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "STRIKFORNATO welcomes Rear Adm. Thomas T. Bodine as Chief of Staff",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZUdwcXR6N0RON0dYMmJlYVliQWVrSTRZeXViVEZNNjcyOVNSSjZSV1FRSFdDNm92UnpYcGQ1Unp1UGZ1cEZZSDYxQ2JFQXNpZUJHeHB6dVNkNGRMX3hyOFpkamVqYW1SZTFZZUs4TFVmcktzU2h1RUxWbXhjS3doYXcxOUhLcFYtTEdZdThjblBrLXRScVVaUDRUYjVkaFgxVUNxbzRjcm50cmlZTk0wV3RlMDZyQUFQ?oc=5",
+        "domain": "sfn.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261009T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Chair of the NATO Military Committee Visits STRIKFORNATO During the Fourth Iteration of Neptune Strike 2026",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYVdGdHlFUHJfTmNkTnJYX0ktNmRjWWx0WHI4QXVyUXBXMFE1aUNlNVFOWkFqVHFFY0d2UFF5aEEtUGlCN0Utbk0ycjFsbUxUaVNwQkhLbDNpb1ZzYU5NR0VUYW9wMHFBTF9OS3Y3ZkNrOTFtem5CXzRqejdSUkJta3RlSlJUeldBREkwWDM5SVZCTlNwVTJ3OUhuWWdxNm9uMmtvX1BSM0owc1BJVUxjYV9JNGgzbDNwTmh3UW54eW5tM0tPNHNwUVp3WXNrcHg0ME5NR3dYRzM0U3JHN1RZbEtUZzZjNHJfbXdVNmFCOUlQZw?oc=5",
+        "domain": "sfn.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261023T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "JFC Naples Hosts Southern Commanders’ Coordination Conference (SCCC)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWG96Y3NOb3RNT0hJbUJHTkprNFh1R09WRjZYbjFMRGk2UndiSnhtbG9DcTVxZnhJOEl4c0Z2R0hLaTNfazNVMVBQUEpTWU5yd0tjQTFUWm1RSkFncEQtVU5YMWRyWFhXRERzS1c5LUpSQUFqRG9SLU9HVlk2bkktbHI1YkN3MmZ3Y2dNZ3RB?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261211T142734Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NRDC Italy | ARF Commander Visits NATO's Joint Warfare Centre: Enhance operational scenarios and mission rehearsal to the modern threat and security challenges",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOcXFpc1p6WWt1VDc2ZURBNkVDZHZfUHdNLWthcGVaM3MxaGNUemdtY2dnbjdHTXFUS2h2aHdHdWtSMldzMUdwVW8ycE82d1dBb0VQTWN2bm1PT3oyRFI0eEkyaDJPNllFbDNOOGlJZmhlWlJ0b3RxT2l2R0w2UXBJUEpaeVdrdUFmTzBYVTNHaXYxOXlXTXMyWDF0NnFzQkItUmxUTTFMUDhfVzR4MDk0TVcxWnVaNXgxN1lOeWhJMFp6WUVVSFJ2QjlNZE9rN2E2emNKeEJsZmtlRUlGYUpMaU9iRmlGdmt1cFZHRkRabGtoTTU2c2IyNTFkMzJfeThPMFlKRGJ2ODR1SHZrY01fNy1rZEV1amFSenhZWFllT1VtUGc?oc=5",
+        "domain": "nrdc-ita.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261111T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "KFOR Completes Multinational Exercise “Drawn Sabre” at Camp Sparta",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSW84Mk1GejVqUmtzdzA4OEp3RUNLYjVVTjNrdEV1YU1kaW1yRDNuU2g3bjdYczdpeUdxZk9TdTBDY2FYRFBrenJxRWlFODlaSGpnNkw3MVhfemV4Xzh2eXMxYXlhRnpHRHhUYkVIY242bVoweTBwRlNEekh1UzhKNXo4czIyM2VBZG5jenI1bnhsQl9sUFVBRC1tczkwaUJydFZ1N2VpakM3RnFCS0VXTkNUR3VjallKRDVWeFpHTlp5eUJMWkE?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261117T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Welcome to The Three Swords, Issue 42",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51Q3E1LTlvNjZmOXFMZkZHb1VJcnFhUVRuZUZOSTNjV1FyQjdCTng0a3RYbUpzQjFSM2lLZ3kwcVFyNU02TGU5X0l5TU1yZ3dpWXdOTlVZU1VlMklCWjFz?oc=5",
+        "domain": "jointwarfarecentre",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T233130Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Innovation Continuum 2026 brings innovation into the operational environment",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2JrWEZsOWxXZ1FXOFFoTmRYMVZzUkxaZDRqajVsTkFSVC1fZTJCc1ptMHlqQ05pdzBxU2YwLVUxeG5ZMmJLNjlySzZtY2UxX0VibENCMS1BRjROREEzcy1sTWlTczZXQThKOU1KdXBUUnBYTzNjTmN0alJJVmdQOUdUZDVOMkU2NVFkZEpKM0ZIX0l4elpxTXVuU2hYN3ROUG9TVFh5SkQ5M3lValFnMWZkc0p6bFk?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261013T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "JFC Naples commander meets Greek leaders to advance Allied defence planning",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFZ0Z2l5a015RExOZE0yNEM1cFpjX1RlcjNDdWhoUjhTRHluNmRySkg2UFdyOXJid2ViSVAzOENueGxRTGttZXNNb3dudWRLTXdHWExGSENsYTJXTS1BUnZqdDk1R2s5U183dnJwbFB2S3BaYjc2QnA0LXl4b00xWldNVTBsN0N4eGtSWDFEOExxLS1Zd1NEYWYwZmZRMVl6TDV3QVFOeVlVSXVhY0dxR3pIcEs0anhpbXpLcEsyMm9iTE1FbmpUcF9Fd3l4QURRTGRrSHlR?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260925T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO-led training in Baltics bolsters new Air Defence framework",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPemZrMHl2M2xUUUdCV00wQTEyMWd3OEVvZVYxVEZPRFI4aGVKZlVhLTQ5TGhXcVFKY0hHOE01aXNlbWpXcEVrSVUtTjh3eWtPWHN0dktUNkgzMWV0TzU1akhfa3p6eGtUY0JwdFNqbVA5dGpyWnRwLVV6VzZSZVozenpRQmVpSWhKZkd3ZURvNHZ0OU93NVFkSVZQRnktMlk5NHYwcDBn?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261002T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "JFC Norfolk briefs 149th NATO Defense College Senior Course Delegation during visit to Norfolk",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUDZKb1NYNmdHYl9ERWNxb3BhU0xCenBVV0Z2eTA2UEl1MmxPMHpXN2U3SGtuWUtydGp4N3J6SzhfbmRFM3ZneE9OZk85TGZtaU1ob01naDhNY0hwRzFYbUtYUWZkTjktS3pWb0c0U1FmanpmQ0JMeVJsRXF1T19oMHBIc3JBb0tWR3hJdm4xNXVORFR5a2RfSExuUDZfNm5OaDJDZFNhZXFVcjZnZzlPZU1PXzd4NFVtdGhQX21JY1FDNl9OTmQwaHB3dDJsX2M4Rmc?oc=5",
+        "domain": "natojfcnorfolk",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261113T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "French 3rd Division Commander Visits ARF Headquarters",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUZYWHotTHZCbl90dU11NTlLZ2dWTzREc1MtSDBzanZ3TFJUcVNCZ21uOF9GRnA1c1o0bU4tZ3N5dXlXYjRYSDg2dkdaSkZXUFdOODNHWjgwUlo4MmhuZlJlMy1RX2lveThCb05xZVNEWmFqbVdHTFBQZ0FfYm1KaE5xWE45MVEyY2pCMXhvWGJ4b2lOb2RfTzRRRGlUV2Y3R3ZZcGVjTmhGTS1NaTRRWg?oc=5",
+        "domain": "nrdc-ita.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261019T162358Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "German Air Force takes over NATO Air Defence mission in Estonia",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHl3WDR6T0tkQmdSVFhPRlZsZzNucnFIeXN1bUZsMXVDLVNJZjRaUU1VZVhmdjh4dnZlclZJVVl3R0ZleXZtdDEzU0hibzEtZHpaUkFJbnNybFJudDJQWHlaTzEzTUZSVjFtdHRuYWFoUTdvLUpLeWtvdlYwRlkydHZvRDZCT0hidjZxTUQ5RE1jMkJDc25GNmVmWXR0TnF0cnZn?oc=5",
+        "domain": "ac.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261201T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "ARF COMMANDER BRIEFS NATO MILITARY AND POLITICAL AUTHORITIES",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQelNWYWJqZjE4cjR0SjI2UXh0c0lUWkVMdHdDdnhPcjRjZlRDNmFKX0FIMTRfb1p0TEJZeTlURXZlNEFhajRYZlFxZHB1bDI3OU9DU3BXdDY0MFhYemc0VzhlQ3NRaGN4R3pjeVdVN0I2bVRINU1saFZCOXV2NjUzX2RPbHB4V2g2eXVRaHJGSTQzVmRpaWdTcGdaZDRZdGJMU21qOW51XzdlcGVsbGhhZW5RQQ?oc=5",
+        "domain": "nrdc-ita.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261006T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO-Ukraine CBRN Enhancement System",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nMnpFUWR5dDRZUVZRQ25tTEc2TVBid2pDRkJDTHhsSUhMaWdCb2plTFFCM3FMcEQ2c2VZSWNMNFZhaFJWSUVuM0Q3dHhLNGVEOFpWRDZ3cVNudTh1LTREcUo1Sk9GUzZOM2lr?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260928T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NLLC26 Reinforces NATO’s Ability to Learn Faster and Adapt Better",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fU0IyZUdxTVhmdGszUWVqaVVWb1FLZjhnZEFoRGV3SWdmMTJOa3V4WXVZbU5NaHNOMVJiYzJ1Nl9Hcld1SmFwbVFWZDRDVFVRc1E?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261014T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Edge 26: Are we ready to fight tonight?",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1BEMlNaWWhNMmJxSTdhUHFmMW5SQ04tNXRreW56ZTAxUzNXblN5MHRMaHlHM1BTYXA5OGFTaVNrN1RtZnVnYTFYMmQ3c0VJMkcxYmwteTV3OW1Ma2tBaVo2R0NIcVJXeWJJbEx6R2phYnR6TVc2RFU4NnhwNzJNZWJEaVdDVEhMR2c?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261119T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "L’OTAN renforce son flanc oriental",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUtTZC03eFhWaVBRZTFFa3ItUmk1S2hhNk5jaTJTRjg0YW5paWNPSzBtaTZmcGpSSzluVXhkRnVIaDM4c2FOUUEzanZaTzVQZk5iWE9SRjI4cllVTjhlR2EybjE4Z3RYOTlwNGhaN3JUX1VJMFBWbGx0V25rN0dsdjJzbWI1alpfMWhQSDkwcWU2UmFmbVVhYkZZdlhBV0ZMczZxbWZIV19lY1lPTEE?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260930T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO commences final wave of Neptune Strike 2026",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTVRDV0REWFlOLUFfMll2LS1TbmNqOVRtLVk3YmdRMzB5NHBFTDI1Rk9TODBRWTJ2VXdOYnN2VTNpUFFhMWhZaGdROV9mVVgyc3BVbUxESHJaTVl3SWNiWGZ0bDJwLXh1WjFsaWNUaE5hZkxnNGZia0Y0anZMNlhKQkdGNmdjQVNZcHVCME91WmNsQmVNZjZ0MWpMRllZa0V4Nkk0R3Q3VTIyNmx5bDF5T2xB?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261018T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Edge 26: Deepening innovation, cooperation and trust between industry and NATO",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNemRvc05sekp5WHUySkdoQzlCQUV0V2hBbFpReEFUVFhScElfMkNqZGtPdHVHSi10SHpMZm01TXZieUx4M016aXlsa1Jkb1BDSW9xVDlYWGV2anZGeWxJalFIdV83bnBoOTg4dVZyQWZnazVpSWxHUVZDYkNEanlWTFRQMElBSEFreTNOaHhqcHpXek1GREY3N3lQc0xwY2FnVUVPalZrQW9EbFlvY1lVZ3Q2UUZ5eWV6ay1HdUZSWGNqTFp3?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260930T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NCR Chairman Attends the 2026 NATO Resilience Symposium in Rome",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54Q0pqcm92ZlJHLVNHNUUwd0lJN0txR1ROZlVtTGRPYUZHQ0tiZjVOZDhuN1dZU3hrX2ZmQlZLd3dyZmIxZFJmLUhISzZReVRlY1JvMGI4a193R0hOVkQ4bEdVSQ?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261124T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Major General Jens Arlt Assumes Command of NATO’s Joint Warfare Centre",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ldmFtLThUUUNJTHlwRXdEdmFnX0Vsc1hGWFdIOWpkMjJhOUVka1hnNG1tczh1V2tULW1nWlBXS0N0bk1VVU95WEVnd2FxU3hSNXdhN0hkRHI5VzdfQjFIMHgtLWlHY3ExcHhvbg?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261016T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Where Sustainment Meets Strategy: Building Ukraine's Future Force",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3dBU0N1V19FcmlnV0x6ckJFYzdZQTRzc2tSd0NmYXo1cVRhbnp6a2IzTFV5bFdwbXdCWTQtVGxsNTlZMzVyRWJOTWY3ZWRLbUxSTW9lVDlNSWUzaUJmaUNVTlVBekpReUNTRTRSRTRsLWM5c3hDTVh2ci1Rb2p4MENCbmp2VFpXbHU4anF1QThHQldtYlZhb1JtYmdDaWpRMi1KYVFmTUNhUQ?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260930T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Steadfast Duel 2026 tests NATO’s coordination of Airpower",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzMXd4QkpNWEN6YzMyOXZIa3V5R0lXcjlsX0REbDJ4NFB5aXdjOGRHOUg0QklhZFJybXNGZHpyWFcxc0hyc2VfMHE2eTQwa3Q0eW00RGxoZ09GZXhNRkRwTGFLVlhtTkVuVHZZWXdn?oc=5",
+        "domain": "ac.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261019T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "2nd Military 5G Conference registrations open",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTQ0WF9uaC1ZOGpwaVN0aVlBV3NldENnZjZGQjctWnRsaTdvU293Z2ZmcXkxbWctTC1LaHZiOVQ0ckQxWHU3dUJnMk82RG11b2Y5NTBwQTJ5US1EVUh5TkNSbjlWbDR5TDhyNU9wV05STnFpQ2k4UldRWkJEc0JzZEU5NUtzT2trS3otNVR3?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261022T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Relations with Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlhJTWVrR21ySE5Fc1VGNXo5aFRwY09CcDlyRGhocjFJSHN2LU16VE5PNXVBTGNjdl9MV1Z2Um1BMk1XSU8tTHp6SUhZenlIT3p3bnFfTWpOSGstV3R4N2tWUGpVaTB5QnctdDl1Wi1zMTAyQjhhcVdyT2U1dy1FVEdZalFncjRmVi05c3I4OA?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261008T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Germany receives first F-35 fighter jet",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWhiamctMEw3NlJhaGRXUk9Ia01ZUVJqYVBqcGZweHFURXFCaVIwMUk4aHBJOTVVM2JTZXBPQlNZX21Za3NRWDFTeDlNSDU3R0JpQ0pUSFpoZHFKd0lsVDJoM1F5RGRzeGlmVFJEWER1MXFmTUhvUG15ZlRiZGt4T0g0aw?oc=5",
+        "domain": "ac.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260924T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Deepening the NATO-Ukraine Partnership Through Education: 2026 International Week in Kyiv",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FWXBJblUtcF9EWXl4dy1DREI3Tjk3Q01FSUJialNfUjhTUXNOd0FxZFVoZENyQnROY2RtNnRrLXpxM2hBMFVNZmV4Q0RlUFIyTEE?oc=5",
+        "domain": "natodefensecollege",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261201T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Momentum Challenge Programme",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxT2VhWE1wM3hMVHFDX1Nodl90VGtKWk4xUnYwOF9UWEhkY3JJWXJWdGtJd3NuazNzeGlfU1NzVmIySm5CNEpJY3UySW90OXNDc3k4UWRJR1JNQW15U1FmdXVIOVNMWElXRVRkYg?oc=5",
+        "domain": "natodiana",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261203T200004Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "AIRCOM and LANDCOM advance air-land integration, support NATO Air Defence framework",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUp4V1REMUZzSktONlpYZzgwRnF1V1poOGYtT1NJeWUtOHhITEZSTjdVeDUwZGN2bS03QVdqR0NBMHBKb0M5TnlrV294TUh1MFRVd01lQ0w4bFFWYTVfdVpvRjRrMkp3TmQwS244alNrNXoxVlFtSmhmWi00SEFiYzh1M2IxNS1hYl9Vd1BIUnVqSDFBUkdWZWxQSnV6Nk9NajZGRkVfV0dwS1hKNkNQb0dlbkVYeE9XTVAxWk1iUjBZbGdqaWdkT0I0RVc?oc=5",
+        "domain": "lc.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20260923T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Comprehensive Operations Planning Course held at ARF Headquarters",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQU5kOURSa3NPcHNqNGMtYjBEQW9NUXEybFNZMy03T1I1clhpNUo1SksxeEF0Z1BrbW5USkhUUk5pY2FxX3hxV0stLU8ybm9qQWVZaThNVmhDVnRqek5mNWVXaXduZldVTG5tcHRLYlpsT09UV2ZrOE9EU2JQSEhzSnVoYzJoT3BHci1xN3ZSWEVsNFFzLTNWbHk2akpPLUFaNlRmVUF2Yzhib2tXOHVnUG1ieTdHMkdQY0JKNjhtNEY?oc=5",
+        "domain": "nrdc-ita.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261002T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Our role in NATO",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YQTNXYmFrNXB3WnRVRmc3ckMzUkZRQ3ZGcGxyMmpUQTd3MHMzajctYzMtbmRjWVpFUU9QckNPN0FuUWJ4V0JIZWVTSjQxZ1p1bmlLcm40NmU5YUptNGJxejlB?oc=5",
+        "domain": "arrc.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261012T154945Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Alliance Warfare Development Conference 2026: Turning Innovation into Operational Advantage",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR1p3eFlRQ0FJYzBhMFZBVElCMkZRV2NsZ0JiMGFYNGM3bTJ5X1BfZXh5aDFYWmdyWFl3VVA5UWZwZDJBOVNweng1V1ZKZEVlZW1WOTdB?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261211T180549Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "JFC Norfolk welcomes Supreme Allied Commander Europe General Grynkewich",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3dVTFA1VzhtckxBUVUwbGU3OURuMXFKSGZGcXh1dUhRWWNfNllYeks0QUkwQmtNUzhBSjF0Tl93WHA0dDlUbWRWYUFLZ3pJbEVrQzR4OE56X2VzbVJTTFBrckJxQ29vNkNxOXpEb2IzUmo0c1EtRUNpc2gwS3YtZTJNMVpBQ0VzOGJveExTc2s4c3FKVTJDMXp2WE1rYnJhOHBtS29DM25tQldoS3o0bjdlN2lreklt?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261123T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO upgrades Air Command and Control Training Facility in Italy",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2cwdzB2QmRLZkt3TlFfdGJsSXR1WE1pRnR3LXNyY0JRR1paeUo2UXFFSUtPUlJFeUpkaGpJcGFMWXlFc19oTDdMMXZuR1REQUM2WGk4RzlkLWFVdkRqVk5PX21JMVp4bkdMQ0FpZExnWUE0MkFsaURUS0w4WkdfSnZ3UThUU3VYNl9PUzBzdVZjLVdBdW9iNGxfMFVncVdzNmR1SW56NGd6a2xXWGFB?oc=5",
+        "domain": "shape.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261015T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Test Centre Network for Innovation",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VeDd3ZVJhWVlGTS1keTdoMElMRVg3UFFlYU14M3RfT0FtZTd3U2oxeG9FWEc1dnc0Q2F6S1RzYXFvbHR4SzkwNHpUVmlZZ3FXeG1JNzg2R3dVSWFuNTNQOEgyVmprMHFfOC12dW01WERiRjNpbHBF?oc=5",
+        "domain": "natodiana",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261205T031810Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Understanding NATO 3.0: First Field Study for Senior Course 149",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WZHgzUFhfSkZJUmZnTlhIS19TMDJ6NkFTSFlYVEtZa0NiVlp0UTllSnd5N1FqaTJJMmFTLXdGZEk5VHpCQVBZMDM4bw?oc=5",
+        "domain": "natodefensecollege",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261015T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Secretary General highlights strong NATO-EU cooperation during visit of Commissioner Kubilius",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ2prMUpoUmdOMWdabWZqMDU3YnAwSzNISkVaak1VTEUyT3Yxd0JLdG0zMG5ta0NER0V6QS1qSE9nWjA5cllPcGM3QUpHUGt4LWdvdzd6ZVNaSmRPM3VPRXctUUFYT2ROX184SEVkQUtQbEQ1OUhsSlZVXzlwZktRRGxRRHM4bFd6UG9qd2RPd3MyN1RQV3VNUEhuU0dicHdXc2Qwa3R5Q3RLa2hBQ0NpOEpBaHRaMTJ4VEE5bDEwVmlPZ2pDV1NNWUNNUFQ0YWg0TnpfZkxVcThoYU13SW0xMUxIV1VUMEI0ZHpQY25WYw?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261028T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO COMEDS 66th Plenary: Health is security",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDhnMm9jaXhsblNiY25ZMnMxTWVUS3piNFlSNTd2bEstNlJKYlNqa0xXYlpFc1pnWjdiVDZOZkFNREVIaTZNa3g4X2o1VnljLUFwZ2hFLVBZWE4tRy1rR1NfS1RZTl9QVWJWTzExUEV5TU03R2R5LVhtWWdrYkpfYXZCY1UyWGtMVzJzX0tjdllTa0dkRjZ0bkNnY1ZHblJybHNPUVh2YXYzSll4?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261119T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Major General Jens Arlt Takes Command of NATO’s Joint Warfare Centre",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBibHROQnpQSnk0M0hkV1lEb3JnMmpMYXZmbk5pYXJkVVljREdoV1h3aDNKblRJQi15bm1xbW5kVVJZeEs5TmhTOThsbXl4SzUzV2hHWFhpWGVmd0p5R1pYSDBSRGRsVUk?oc=5",
+        "domain": "jointwarfarecentre",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261016T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Journal of Science and Technology seeks submissions on High North",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXpiOXRwUHFsOHNTdGRCeEpRS1VBRnA2dnFZenpUakE1T181aVRUVlJReWIyT1E3WHRPdWxULTRyNE1naXhmVS1xaU9tYlVrcHVLRUdGX29TLXd0UkdLNGRkRlg4MEZocHNEb2h6SGVwczd1d1p2SEJqRmU1dGo3djF5cEN1ZW8xN2NUWkhpVnB5SV82Tnc?oc=5",
+        "domain": "natoscienceandtechnologyorganization",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261014T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NRDC-ITA: Change of Command of the Support Brigade Commander",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUJMWTVIb2hyUVlKYlRjV1QzNEQxN0JfVDR6U2NiLWtfRlFzZV9LaVJEQ2JnZmV6WlF6UDR2OE9lb0tPSkZNRVg4ZHJnV2RWNnF5QUZHbU1IdUJrbHR4dy02ay1qdDRSV0FXbEVJNUEyNTlMcUZxZW5zcVJtazVQME1zU042V3doaTFkN29ha0lJRmtVaTBfV3pVLUh0eUpMYWoySjFrVnJYeHN1eFFscw?oc=5",
+        "domain": "nrdc-ita.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261016T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NCIA supports Mission Network expansion during Steadfast Cobalt 26 Bravo",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmtTOWZmTS0tQ0J5Nnk1MGx1VzdJMHZseEwwSVVxdGhBVVVDNXczRDBjUEw1NU5VeWpzUGJEVHJmNmN1bEtLVjN6VkNjeFdSYjk1TFVNS1RpV2VuNDNHd0hIX0RteDN4d3dvSUY3ZnJaN25vRGRJRl9HODRKU2hrS1daMGZNY3EwclN1ZmtJMld4VzU1RUpaR1plNlNMd0kxNHZSZFpjakZBdk1maTlaWUZwQzA?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261005T070000Z",
+        "source": "GoogleNews"
+      }
+    ],
+    "exchange_rates": [
+      {
+        "currency": "USD",
+        "rate": 1
+      },
+      {
+        "currency": "AED",
+        "rate": 3.67
+      },
+      {
+        "currency": "AFN",
+        "rate": 66.74
+      },
+      {
+        "currency": "ALL",
+        "rate": 83.39
+      },
+      {
+        "currency": "AMD",
+        "rate": 358.7
+      },
+      {
+        "currency": "ANG",
+        "rate": 1.79
+      },
+      {
+        "currency": "AOA",
+        "rate": 925.51
+      },
+      {
+        "currency": "ARS",
+        "rate": 1617.68
+      },
+      {
+        "currency": "AUD",
+        "rate": 1.55
+      },
+      {
+        "currency": "AWG",
+        "rate": 1.79
+      },
+      {
+        "currency": "AZN",
+        "rate": 1.7
+      },
+      {
+        "currency": "BAM",
+        "rate": 1.83
+      },
+      {
+        "currency": "BBD",
+        "rate": 2
+      },
+      {
+        "currency": "BDT",
+        "rate": 124.61
+      },
+      {
+        "currency": "BGN",
+        "rate": 1.83
+      },
+      {
+        "currency": "BHD",
+        "rate": 0.376
+      },
+      {
+        "currency": "BIF",
+        "rate": 3011.72
+      },
+      {
+        "currency": "BMD",
+        "rate": 1
+      },
+      {
+        "currency": "BND",
+        "rate": 1.3
+      },
+      {
+        "currency": "BOB",
+        "rate": 11.8
+      }
+    ],
     "news_articles": [
       {
         "title": "Civil Unrest Index",
@@ -490,990 +1476,6 @@
         "seendate": "20261217T140137Z",
         "source": "GoogleNews"
       }
-    ],
-    "nato_articles": [
-      {
-        "title": "NATO’s nuclear deterrence policy and forces",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3YtYmp5RTdGQ2wwSEpXd0lWalRYQjl1M2JpOGVBaElnQW9YYTRaNWFldXlOTk9kalI5VEJhdVYxXzNPdllDRlVVNjhkakdaX2tfMVpkTTJZRVQxRk5ydzRGSURScWhDaEFEMXhGWjhNTmQwbVBCSDh2MFVmYlllMXZ2UjNkUHplZ01oQjluWW54Q2VqNUoxNGxLdzJURE1SQVE?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260925T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NSPA awards COMLOG a contract for Patriot GEM-T interceptors for NATO allies",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNlliVnUyZG9OVlpKN29aZzA3VVN4SXUyNTRsaW5oTTBNdnJZeTJDZl96WjRDX25UY1EzQ0ZRLWZfQ1ZHQjNxamI4bDVDVW5aLWJtZEtJOFFWdGVMdVVsOXhlRlcxci1BVFh1ZjBLeGcxUUVvTEJ4ak93TFFxeFBlN0dOcnNEVkZ3T0xNdGlJSHItd1NYX2NzVGRMVW1vRE9NeW5JVURTQnJReG03dkJzSQ?oc=5",
-        "domain": "natosupportandprocurementagencynspa",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T130117Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Defence Innovation Accelerator announces 2027 cohort to help deliver Allied capability needs",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUEgyNUhhdlpVRFpPX2dRQkVFM0FDRmVsSExESnNDMlJ3SzBIZkx2TFdrWWJtTUVtUjNrRGtCMUpFWTdyLXdoNGhWc2Q0YjY0cEd5RkFCSk5IdW5kckVZVlY3RW9IVjJZelJSS0N4cHVqV2pZRHNGakp6ZVJlUU0yeldlMXBCM0tpU2E2VVRROUh0eXNUOEk1SjVOQ1J1Y0lDc0Jkc0dPMlktY1dhM1VERU9qRHRiVHNEV195RTBBaGhVQTRrbURsaGtMajN2UXJZdTZXR2RwVl82SkljTUVmekZqWHVuVmZhb3hRdjZhRjQ5SURN?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261210T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO DIANA announces 2027 innovator cohort as DIANA evolves to meet changing Allied capability needs",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTlI4YnltaVdESGVFMWJWM3p5eVJfZl9GcFctUDVUNXdNOXJtSnloZk5lMTMyeENTRDNSb1g3b19zR0s0WllnU2hKUWlzcXRZTTNURjM2QWlDdVJzdzBvOFFvM3J4YjVnQlliME5wU0J1aWtKTV9sXzVSc01aWmJPMXZfV0xxZDVUZG9leGxqOUVnSnU4YklBcld0ME1YZU52VEE1VVZvb0xzUUxpUUpmTVU0QWZSal8wbW1ZbXN1VnBMemU4NGc?oc=5",
-        "domain": "natodiana",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261210T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Research Security Policy",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGFZV1VrV2tYWjNBd2x5WmtYVDdmQmRESldoN3BlWnVwRXl3NWpqZ3FSeF9Ta3hXMHU4eFpUbjVKc3g3Z2kzYzc2Zk81UEl4eldQcHZ1QlZzRzV0Qmw4clBuOUNNclFjWWhjZHRhWEl4WXU2RnJONWJnTHctLTB6WDNJODJ0MkcxQ0Q2TjBkWU1tekE5Q2tiM0dKdTlfb1NDdGRlbFAyOTItM0UzM3JjWjUzeVBBbXhL?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261204T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Secretary General to meet the President of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUHJmWFdlSDFCU202cG1adGJGRF9Zb2E2ZWxyQm9JUTMyajRfRkhmUHZ1aFZqcWtvRHRTX29zVXNoVmhzLVlSOWRHX2k1dlJKU0pSekFYNDRZdkpnZWRjeXJGRldueFl1NnV2RlhWY0VmcGdiN3NnZFd6blNyQmx3NmtQb2RNcEFyLTNjeTBoSk1XOEZteWc2bk9scDlpUElmTzRrUUlIREtBbVBkODg4ZnFXRF9IMjJPT3RaS1FVaklyOEh2TVdxV2ZR?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T012607Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Croatia to host the next meeting of NATO Ministers of Foreign Affairs",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORl83UzZseEsxaW9mMVRiMFN2TzNNT0tkWlB6VzZ0cVdQX1ZsTWdUTGNWdkNFWjVrSEo1Zm5PMkdLODg0anhXNGI5OFFmOV85LWNPRjNhWHMzNzBJbFVZOVZsUVFWTTRrQ29zWkYtdHFUaWdnN0RoNFpETEVRT1F5bDBJbTVCUG9uc0F4ZTVoZlAtbUtxX2pjaVV3c2VfWnhRV3J1allQTXRCMTJDcWZad21TbEhadkR3cjRBeGJod1pWdUEzZmRJRkJHYlYtRTQ?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261216T090450Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO and EU discuss Russia’s hostile actions",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTV8yNGVnRzdnLXBneFJpM2dsUkNrcE9uSlRVaWpfZVVQeWxnVlNiMTkxYUlTYnAzTVdtVExPTFhlN3FhZEZ1RnVHRXdicUR2VTNqeVpDaGhOSV9ORjlaa016eHNjbmJUNmhVa0ZNTmVqd28xeF9remF5aG1aa0hZME1lM2NNVURmejBxNXVRTTJzU0VfbE5sbFpZRVc0RlJ6OFZwZ1ZXMlIzZGlv?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T174450Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Secretary General visits Hungary",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVOMU1CbjlfZ3VIT19va3ZMeEJFZ2FLMTNwMmZoSEZ0emVIZV9LSTQ1UkFCd2V3RFpaQVRlYTZBVlRlekR0VzNXMF9Sd0pIbkRkM285OVpTUXRld2QybXZSRlVVeF9NSDRzUFVHeFlleVBZLUZMazcydHpPYW1PUDYxWmpsVlo3cG5WaGlIRDhYR0Y1cjNLU1hYaW90YTAxRkZzSA?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T125513Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Italian Air Force trains special forces and 5th-generation jets for NATO Agile Combat Employment",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGFqMU9IYXE3TXhvZG9WZ21MMjctemlvWnYtbERUc0l6c3hlWFBaMlpCTGcyUjVJZVFka2MyX1M5OUlEZm9FQXFUQ2plWE45dE5OS05hYTNzLUV2WHYwOTlGRS1YUndEcEJMZHp0cmltR24yLVM1WUVncTFnWjB2MmEteWstcWY1cnBNbEFWNnd1bFJsZnNZQWdFQ1lBNDZHd0xSYnVHSVZFTEhTUkpyYTBRVjRBX2JycThEb2s1MFFKRWJRUzlF?oc=5",
-        "domain": "ac.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T111136Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO’s TRACIA 26 tests brigade-level readiness in Bulgaria",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUC11ZXRELW1BRVRsanVDQUc1cFNuY1JfZmRWRlhGWWJZQ28xSmw0OUJ3MkFVUVpNYjBoVEJPQTByVkU0dlBGNHRia3dfN1ItTk0xM0xLaEtYTktsRGRkWHo2cUk1QVVMV1g2NEd4TXRvcmZyTXBXM1FmVGVwU1V4dlQxd3hoU19KX2JRaGRLcjFRZF9sNHo3MzNWczdydDFRdzU2cGRpbUc1UUlqX3pCWmpXX19mNzNnTDZPdw?oc=5",
-        "domain": "jfcnaples.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261204T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "From Battlefield to NATO Readiness: NSATU brings Ukraine's Logistics Lessons to the Alliance",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZDlsdTlkOXhlQnBoNHRqajJ4Y21PWGtFdXItZ2p5QjltNDg2cHNVcW55bjVnLVZRODJaNFRITzh4aG9mc2JyNWlmUDhoQjBScHFwSE85a2tCcVRxa0hPTjBUQjV2RktmRWdwUVRKRXc4TV9kQjdJdlA1LUJFN2c3b3Q3cEM2TEVRYVJSbG5zaDd4OFQ0NjJsUG5nZnEyOXM2eEttUkkwbUpiRlBNcldObGtHcFdvckJvQndCSFB3R296TzRpY2c1bDgtTXN0Zw?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261126T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO concludes exercise CYBER COALITION: Ready to Defend, Ready to Fight",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zc0lleFVkeVh5UFM4TzA5NUFTUnFmZGg0NHdiczNmaVo4NGxUX0pqejJhMDdiVzJuNFZqMVhnTlYyRWNXR3Frakg0M1l4N0Q0N05qQlp0WUp2bmFicnJRT1d0OTdTVm9oN2VaZjV2Snl2U2dn?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261204T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Strengthens Collective Resilience to Support Deterrence and Defence",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55NVNmM0ctdlREVHY4ell6dGZ1U1k2TTdHeThJMkxtdmNrNFpEY0xJR1FjdDhwS280bG96a1h4TUM1S2tVVzBCVzFRd1NxMUc5UzJhYm5tRWhmdmlfaC1mazNONkN0Ti1feDlz?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261127T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Allies strengthen medical support for NATO’s collective defence",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSUlPNnBsb0FWZENvekMtWjUzbjF4WXNteDNpVVhNdG5MNkxlTXZ6LTFUY2JCSjdTNkpSaWxmTVRZSVVyTVNLTk9IbXZRYVdDcEZHcHhwNnF1Z0R0NV9oYjdKY0IxUmdRNlNVbjNPeG8tSWIwMlZWVm03QmtGSGVrUkhWaHdxTkplU2FUTERXd2xQcmZfMXFpQkZPamwtb2JzSXNaVFc0NlFVZURJcThTVldWVkJnWTViRzZQNTVjNXNCdWJIV3c?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261119T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Allies demonstrate strengthened deterrence and defence during Polish-led Dragon 2024 exercise",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaUxJNlpJTk1LT3BLTV9CWUxQRGxCRVZVX3FzRS0zLWh1eDEwaDZrZjBhLXNhaTFJS29tMGppZ194ZmtsT1MyZXl2V1dHT2RTN2NLWVRjbm93NXhZRVBkdkgyM25tZll0ek1GczJoclZDN0NhTjdCVkxXdzZTR3Y0dmRRSU0zVThxNTEzZmo4U2FvR2x3bTljeWRfalE5RmNRQXJOa1Boa2ljMk9mVVdZam0wNWVpWG1sNHVIb3VFbXNFcFZtSUdiaC1lWDAwdXJPS25TTXd1OFhwWThRTGs1cUs2LVpMb1BmTkUwcDdNZWN3X1VW?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261128T012410Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Allied Air Command | Allies train on counter drone threats in Baltic Air Defence mission",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVg2UTlWT3hzRjNOQlFBbVVRTUNOb2dTZ0xLYjJKMmZqUTQ1NmJVNlp2ZU1jWFF5MGdSU3FjRU1NdDNza05HSHhYR2F1WEd4RmJoR1p0YlR1dHNCOGtEWmJxX2VFeURlZS1jTE1lWkFQd3EycnFrdWJySTlmWkMyNDd3LWtCUFYyRDdNYkNIclQ4cXVEd1Q5U1hJbUVRNWJSQzJ6R1VaQXpTZzlSS3F2dGlTSQ?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Article 5 of the Washington Treaty: Its Origins, Meaning and Future",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ3dpaThDRDBhQ0FDVmNOUkV2S1VXUWlGX3djdS1uUkFvZUo3ZUNoa3dFWGtqZm54MlZ1djVicEV5RTVLcGo3MkUtZm12a2hXRWtyUVVsYjhVVmhWMTBWVzh1aVU4XzBsSWljYmpOUloyT0NISzlNU2VhSDZRcGMwVFgweE5lVWRqdHdQdmpvY1dXN2EwUHhDSnRCNXFTeXE3N0E?oc=5",
-        "domain": "natodefensecollege",
-        "language": "",
-        "tone": 0,
-        "seendate": "20250707T232523Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "STEADFAST DUEL 2026 Concludes, Advancing NATO's Readiness and Future Warfighting Capabilities",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ORUFUTWFNY1BrRVZ3M1ZfOEk5eHBLX0pRTXg2OWFJZ2ZRNnBEekltWlAwZ2VHcS1nQ0Nzd01HYldWdFZ4X0taNVBfQnZGMDJRb2VLb0doX1BSeEJQSnllUA?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261019T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Arctic security",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DV3ZySHgzT09QRnlobDZZUnk3cGpNYVhveFJDSGFLYnlkWUVCMi1XQ0FLYXNSbWREbTF4WUd6QXAzMnhPenVvOUVJOUlUSFBiWng4eG1pM1ZQblhjLUN2aEZEUGR4d0d0ZWlpV3ZxNXBMNkFOM2poVk1UcHF6QQ?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "AIRCOM hosts first Allied Command Operations Management Board",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMGt5TXI5QVNhMkFEQVUwbDZfd3ZQSURPWGdpYnl5ZFQzTUdUT2JRMWRfc2JNMmJUNUc2R2w4cE5EZUsyNXdENXhZRWQyWVR5MkVTNWxfSFBSVDBpUG1VSkVRTGo2WEV1OERHMG94U3VTb2l2dnplZjhYRmpycU01ajVXa3ltcV92VXNRY00yWEx6RXotVGRJOHVYQ1ZiNjFR?oc=5",
-        "domain": "ac.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261029T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Logistics Directors address how to strengthen warfighting readiness",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYVBydnhDenZ1U2NkWm5SLXJhdGxuV2dYQm9rOFZFVFgyUFdIQzVRRG0xeEMxeVJOSVVtODFWbzVGV1FkRmNVU0JmSGxWWWZOSTVKNFV4TndkZnNYUXpPSFBGVlFwNGdwREJuelA1dk9QVzJaYlZ2dzZLZi1GUkdDODI2YV93cVRkX3hVVG5kQ01XRjl4bWM2R09tcE9XelpJb2RNUDk2Yml4RFZteWRQaUQ4V2ZfbUZ3ME54UHlScnFzV3VWY1VVcmJoZXpGbXMxRXM4?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261112T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO’s approach to space",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVMyOEhfYWV4RkdyTzJDdERtckN6NGxQQ2xYUEtITmhTdVhaanJYNFNZY3hGRmlpZnN6R0M4b2t3MENQdk9iSUpjV3BaYjBGcUtmVEJYOXcyVFR4U3pwRmp2X3g3WWc3Q24tNXhxMzA0XzBSTGE4eUl3aVRSZURBM1NmRzFaM3Vy?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261105T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Arctic Strike 26",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcUZpY3QxSXdNdGhxcFF4SnNrcDlnYlNSNTBWczVZRU42U1V2eTNRaE11X2FtN3M1MmNxd0ZFZ1dVTHN2NFJ6UDJmcmtVci12MTVfdmIzUzJQclo3MkNyOHJyMWduWm1hREpZV0xaTGxGcUhnc25OUlVQemltSGtDYThUUGxpeEszNWEzX0VMSlVRZ3BqckhLLU9MS2Z3QV9Cb2ozVkc3YmxKSWV2Y0pKRC1ubVM3VEdJbEgyRGZRdlhIcVl4S0NnTWIyMkc?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261122T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The enhanced Forward Presence: innovating NATO’s deployment model for collective defence",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM0YtUlhNNzNHcm1tLWlwMlBCZ2xYeF9vTXRocWtkR1hKZUJVdEVlRDgtcVlIY3RJelZoTXFPeE1mN0R1V0NaYWVhNUVqOW42T2RUTTRSNjk3b3B0RlRiSUVILW9aZ3l5M3laSTFJWnE0b0VONGRJc2N6MXY3RkNoUXh5VXlYelhNbUZEMVM5TWY2UnJBam9uVlBJYjBEVnJEa3VpZUVGWF93VzI2SkZxeXJEQWsxWkpMY2E5TE1R?oc=5",
-        "domain": "natodefensecollege",
-        "language": "",
-        "tone": 0,
-        "seendate": "20250707T211243Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Strengthens Collective Readiness with Allies, Partners and Non-NATO Entities",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaHJOazQzdndiSDU0d1gxdVd5QzdwM2xCc1pSa0VPZFI3ZDR2MzF2eFZ3QkQ1UlpCT3B6LUprS3l2bVVNcWpXWkgyWFJRYXVzQUxJOGNCakRZNWZKaEVfYmhlTGtmSkx3VzhFcFZSTHpFRjQxbnFWUVVueDlucmZyX2RPWDJFNmdFS1RQeTJVNlZLUmJVaXAwU1dfMTBKZGR5Ukxmc2YzaUR4VEpMX1F6NHlwM3paWHRmaFBnOExXSXJsU2hk?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261016T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Eight Military Mobility Areas - One Connected Network",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVJ0RGxYUElLTGVXYVNPVzNzYTIwaFc0aVprSXNBdVRzUXlpWGpDYkxEdGI5RGlVUktDYV9ocWRwc01PNlp6dzVOZkM5RW9sdl83TWprdzNNUWZlcWJPMXhHSXhNLTBLZFo4dS01VF8wanM2YkctVVdNRXBvem8xVUc3ZXBwZnBoaXU5SHN4Q0xtbTR3cC1EQ2tMVXBoejYwd3dr?oc=5",
-        "domain": "jsec.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260922T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The debate about Article 5 and its credibility. What is it all about?",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYlk2ZnVqblloZFV2MmlxdVpDZ3JoWU1HbnhIdV9WRkV2R0g5VFBLSUI1Zm83c3pveFJVNXNnZnllWmhud21Ic01DOUVsMG1uMDJUelE1Zi1qVmR5dDlQRTlMcHFkTVFRSlpEdHVvbFRHbDBuMTlPX29MQ2ZPSU9MVnJ5dUJNeWFZaVhoSXY0cE05OGk1Q0x2YldEd2JSSEJHN3VtWg?oc=5",
-        "domain": "natodefensecollege",
-        "language": "",
-        "tone": 0,
-        "seendate": "20250707T195600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "32 Nations, One Shield: NATO Sparks 'Steadfast Duel 26' to Test Euro-Atlantic Readiness",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLTJVeWRnR05hcl85VnF3d3hsRkZ2MXZuT2hiSVRHVy1YdHFjdjAzc1NIYmR4OElfVm15emtZS3pIcmRRMDhCSktNd2ZYQ0JXMzRHMVVUX2Jtd2trRUFweFpNbndPZVVuM0p2dElibEZmeE95V19oaE05NXlyZWNRUkpWajFndGlUeGtGaFQ2a29lUGxGa0dkelF2cUlob0xuMmdVSFFQQlAtWE9SWlJxd25xWVJMdU4tdjZKQzJNMG5VUjdBRG5tTw?oc=5",
-        "domain": "jfcbs.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261005T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iceland welcomes General Nick Perry on his first visit as JFC Norfolk commander",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLUtMSm8tLXB0X050di1nWDhpdnVaa01LV095SUZPWkd5WXZkQW9DZUpoYTdsVDNxOGZseHBqX0FKbUtHRmc0SE8yNXhzbmJxRzRFUjRsSzcxbHJCSDd2WjByUkhnTWJ6Q0tjUzRpejVxZUtnYTYyMlZjTEcwTDNuUGlIYmxwSFlTbmh2d2hYSVdPUlBtMDV3bzBtalFoNXRON0N1M0laV0p0dTBCa3JfT0ttcWhLaXNfcnc4SzhPbm1SM3Fu?oc=5",
-        "domain": "natojfcnorfolk",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261106T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Innovation and technology",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkZkMDQtaW5oWVJfdmNaVnlndXgtMTdrWFRyZ0I4bG0zOG1QY0xiX21RcmFQemF6b2RLekM0NDMwS3NjbTViYXl4M2VzUkNKd2RqZ1MtVEdOeTZPckFKOEQtU1VOWFBQc3E1a2RzRVZURDZZQXNmZlJ6a1VxMDhuNlJnWjQ4WTNoRFZMSVV6WnBXMk9yWGhGMEtB?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261130T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO’s role in capability development",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMlFINERnU2wtMDJuQTJqSk11aVQ0QlZMUlBaSUo1cFByaFF4alpYcmJ3U2JXTkVaYVY0OGZ5dG9IT241dERqcUljei1tV3VTc0xkc1FMdHp4cE9BbFFzQTMxTDFaT2pCcnRCdDdaTVBhVnpnSFJxYVR5bXZJOGY4OWZmRm10ZEExUWFOVzE4NW15Mk9hQWhFQmJR?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261029T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Multinational capability delivery",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnJwVWJwa3g1dUZvX0w3cE54ZUgtY3JnaGlVUVJ1RzJsbTFTeldPOWpzWko3SmgwRWdMcTN0UnJtYUFWcVgwM1lFZnFMdmNTVnZfcGdPbGZjR1dfS0VYbTFWMS1ZbTVXdWFoUkFoUUZFV1V5RjhETTUwbDd5WTJvTTZvQ2NZa2l1LXBRajkxNkNNcWhhS2dyay1R?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261029T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Strengthening NATO’s eastern flank",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0lJaHFFWmtoOVNvV3NULWl6SG03alRxX2xrUlAxNkRCMUlQU1NkWEdpQjFhSWRFQ1hpckdfLWN6ci1waU1iVVQ5UVdXb1NwRHdCT0dpTTZaallpcFR3SVJudmluSjdkcXZobUpYTTlhSUtJXzZjSmppV2FkZHJBTnE0UmFaRGhOZ05xX0Z6TWxqLWdndXc?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260929T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO discusses deep precision strike capabilities for deterrence and defence",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYkY3d3JHSkdOdVFDclczRjl5UWxuZ0twaHV5VU4yazIxYjgxdDNURDVOREVud2cyNnhWWGxGTnMwSk1zcDY1cTJ1Tm5rOXNkTXZiMlE2RC1wTl85ckpwYTd0QU9tVkctWW5XdlJyWUtkOVdycURFd2YzLXEtcUMxb3dFNDRXNjZueUdSWE9mNXlFcVhBekdKcGc2eEVqaXJpT25MMnZ2ZUFmRlp1T19KSGJQNzVnQWREMDVNbG9zTkpyeFF1YlV6RDM3T2ZEamhjM2xPY0lFY2w?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261110T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Exercise STEADFAST DUEL 2026 Begins: Strengthening NATO’s Multi-Domain Readiness with a Focus on NATO’s Northwest Region",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16aWdWVzNMc0h0QXc3RDZSd0hlaXE5Q3pfQUw2dlp1dzJzZm5fV2QwaDAyaWRGbV82bTlJV2xqc1RuRXIxV09KVjQyUUVkTkdJLUZZV0NLUVdMOVk?oc=5",
-        "domain": "jointwarfarecentre",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261006T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Integrated Air and Missile Defence",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc1hJRVRjNzB1bmlUVGdVNURFNG8wdnI1emlWd2hhaEhRVlFoOTh2aE5uYzlDS24wSVVvNFhTdHVac1VPdXRsNVM5c3BqWm1GcnZ1N3FrSnRMMWV3TzdOTWxZQk14UUlSb2NxTEhfbkdKX2x0dDhLUjZWVWNLN1BoREdfQnRjV1FvTDdfOUEzaDZhT2xzeENheWxNMHVLZw?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261029T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "JFC Naples commander meets Turkish military leaders to strengthen Allied readiness",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWE5jelhqWDgtVzBfdlo2MVVhUm9yUzl1T3ZfSVQxOU0wSDJwd2Nkd0h2dWZvLTVUd3h0OURGbFRPNWNRN2lLY0V4RGRaN1o4dXFhZEpWZVJxb1dZYWY0SUdOQVlvNVp2NDFFTmFKejdGYVVNcEduaHBucWFjdXBLcERza0ZMNEQ3T1dMMVY5UDdCclpfYURPRjVWVlVxUjllN2pLNTdXX1doUlBJc2M4ZXU1MXROYlJjVmk5MU90MG44bmI1Mncwbm9sUlg5SHdDUGRLVW0yREQ2NVgzNFJB?oc=5",
-        "domain": "jfcnaples.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260924T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Explaining Strategic Decisions in Multi-Agent Reinforcement Learning",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYzBVWG1iY2tnVmZJN0VGTnczV3ppbE00d2xwTHlZOWNhSWViV1V5WThuVkdMdXk2M0JGYWg4YjdGaW5GOUM1WmdBQXo2MkxLQ25FVHRrcG8tcm5XVkxKZXlKclVWQUNwOXRtbFd0RERUNkdudjNualZWN0dlTHZqaXlB?oc=5",
-        "domain": "natoscienceandtechnologyorganization",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261106T072452Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Principles of Nuclear Deterrence and Strategy",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0VrS3lTUlZIbVZBSFNwakVsVjhzUUNFX3d4bml6dERyUjNnb3hNMUtkMTI1TEJNNVU1eVd3NU1FakNvU3JfZUxqb3p0MGdGS1BTRTdDSEJUX3djNzdmMmROTGtocEwxTVZpYm5pbGZ4aGtzM2k5YkVnbVJWbEtVMGVwd2hGcE0?oc=5",
-        "domain": "natodefensecollege",
-        "language": "",
-        "tone": 0,
-        "seendate": "20250707T203525Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Ballistic missile defence",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjNjbGVORldmLTMyQ0Q4TmxWbE51Wm5FZkh4QjY2QVRHdm1uaXZ1LUJ6LV81U3otWi14cUhQTk5YdnBLU1BfUHJ2MlRGWUtmY3JSUm5pWHlWcjE2ZThYR1pMdkxqUjRhTW9ON19zSzFNcE1Pc1Jabk04Rm4zdW5KUGpzSnEtdmNqcjlv?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261029T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Increasing defence industrial production",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM212amVuVG9KU0tNM3FfN0tZWkw0QlJlMEtaVnExejBkYTM3SFVCdVhWR3VoM2ROUGpaYl9XSVFuei16UXhZMnVuXzROeVJ5eVRjN1U1ckpnTVltX2FtUXNpcHdBLTliWlhWMlVMWlZyVFgxUnRtS18ycXBkLTdaZ19JcFM3c3Y5MzltUXZPTWdQWWhpaG5wT3dSb1Z0VVpK?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261029T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO highlights space’s role in collective defence at Marshall Center",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQXZad3RZSEpON0o4MnRtc0xMT1JVVjBoRHJkRFg1aUE3Y1BVZWk2RXI5LVZhWnZQN3RZRkFjc2I5a0VueGpudHFyRUtqbllYeWV6LXU0bTl2TXV3aUpyLUpXRkdNdlZlek5pcEFieUFxMlp6WDNfWm13ZHhWaGRhNHRrZTBEZDc5NXZBM3p1SUpTRUlGS2U3dlRyM1JPN3lwdnhZbFE0eVdrUnBYeU9UQ3RXR3k?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261104T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "JFC NAPLES | From Ship to Shore: Allied Forces Demonstrate Maritime Readiness off the coast of Albania",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMEdSSE4wMFJMN3ZjVU1Uam1kRFJ4NFNweWZVMi10MHlJMlBfNTFaOFhjbVpLMlFTcDdib3ZCVVZtTHN3Tk9pMGNpLW5pMVF3STFBSGpFTUl5SGlkaFgxS3dJQ1J4NEZvZkt5ZG1xU1NyRVJBN2RFeDExNUo3VnpERUZGZUFtWGZnNWJIZHpHd1NpY2JyZmU1Sk8yaTZNVm5JMldnMFZsNEFES0htc2NTTGRsSldNbndkc0htX0xKd09qeTVsSllNYUdPWDB4TlE?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261020T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "STEADFAST DISCOVERY 26 (STDY 26): Allied Reaction Force strengthens readiness and Allied cooperation in the Baltic Region",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNT1RqQlRfZkotaTVBLTBXX1BDN0E3M3c4UVE0aVZNSmxMdE45SWtfd1dfcFNVNFlvTWlmbzNWYTk3bU5xcGxuM3J4M1NfUnhyY2s5Vm0tdXVFRW92WV9DTl9BaVdSNlgyUHhyNXZRNXo3bWNKYWJCemFzbmU1dGhFZHprSUFpdldMVmlHb0d6eGhRb1AyQlJnUkdDU01ya2x6UF96WGdQblFfMWhmZUp6SEIyVkgtb2hacTgyQ3FrZ091aDBPQzZ5V1UzZW50U1g2RmxZSHhNOGRpUnppZVV1QzY2X2VEdS1iaEU3bVVHMlhVYkQ4b3NneFpPQ1Roejd3?oc=5",
-        "domain": "nrdc-ita.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261117T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Air Defence",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BZXNGVG8yWlJyYWFMUHdQeUM1WXZlR0ROYjB2VGZZZmo5QVoweWJoQ2tHazh6LTcxOXI3S0UyM0VuNUZwMXlqMlQzZ1hVT3BHdkdpZ0tHY0l6eGRSdGI4OWRiQXBoRV9RbDFFMGhZa3RRX0ZqdjhzdXQzZDduYjA?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261008T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO JFC NORFOLK | Neptune Strike 26-4 demonstrates NATO multi-domain capabilities across the Alliance",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX0NWdG1sZFZrREFZa2NLRy1wOG1UZDl6VEY3cm84Q0FiNVY4UmMwTzFRMmczMnhPNDZVN1c4ZjNaVlRJRHhYQjd3clo4SmVRZUJITFZrX0FpWUZTT1h6d1h6WGtoM0dqZ1JUT21JSm1xNC1CZk5OSS1pRXNaUHhFdzI4dGs5MGdaeFlHdExvcE1YUFMwQmVmY1FQa2p2azBPWFpnZ3UwZnlhcENtQ3ZCSG1LNlVkazF2STd1eEFzSklLanlxTlE?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261019T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Deputy Secretary General visits ACT in the United States for discussions about transformation and readiness",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPbU9mMDc2YS1KODFXendXaGFYdjFuRU9nVW1PVVNHUHp1N1E4MXktLXBsSElCU3BPMUIxb3VIRWtOWVVfU0tQa2tJQ0hEN1RJeEZ2djB4WjNVLXNhYUpRUDlpS3czTmljNWpPYlJMNUdWOWFQckVoeGRFRjBCdjFSa0FzOU5seEV3QUNWS0JwS0Q0YjFTN1N0bVNoX09UTWp1TmNubUtDVHJaZ0RpbnV2NXFTaV9hS21qbnV1bHFvQ2RYRHZFRkRvbDctY21kOS12TUZaekJtYm5EWFdGVS1wSUlUOVA2NzEyVDgtblFrRWlNRFBQWlhWRXRnUXZsdGJ3enlxMXlLQ1A?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261113T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NCIA strengthens NATO interoperability during largest computer-assisted command post exercise",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTzc5Z3FfbUxzWXhfVjg0NEJGeUxoVnVYdFAyWTUzdF83RWR6ZDlHNVdTMVlsV0QwYlZWLS1aNXBRZFhrVlRLUV9Gd1dIc2VReF96dllkNFgwdzM1V2haZ2RnV2FuT1N5UHJXM01HSjFoSUNWMW5jZ2hPVHN4Z2tDSHhsNVFXeWFmSFU4Q3Z5Q1BuREdkNU0wMEw5bXBLTzdYYlVtTGNhTVF1RnV5MThPR3dwS09KUmJMWF9EZU1nOERXeVA4SUNOOVpfWWdlYnBOYjg0?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261015T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO holds annual nuclear exercise Steadfast Noon",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQczdMdldOS3lsUkZrYXJBSWQ4ZXU1cHBPRzJOLUYyekJWRWcyTVV6QWhpNk53dzZOQ3pzYnJKUWhpUldwRVJGRVhKemFhTGFpZ2dGQjJVS25oUlllM0QxSFZqSGlndlhrY1NQQUpZRFVrb0U2RUtVMGpjNzFFV2p6N1lMdkZwbmZiSTN1LVlNYkZhaEIxdVJYeGVWNVA5RlZ6a3hVV2FJc0lEQUR3RXBBU1VFOEo?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261008T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "News 2026",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSUxJQ0djQVJFeU1tMlh3UnM3VWVQVFpOckhuM1k4c0dYWUtUbWptY2c1cVVpY3ZzLTFGMEpkdFRPdFpabWNvMF9udVdqNkhuZm1NaWFfM1E4d1ZKenFQT0pkWmhkVFp1REZaWDZhX2dobERNeGV5bnBHWk1DcTZOd0dqclprNDB2Y0xFbUFFZmRfV1YzLU8tR1ZjSGpibmJHcTRtWHN3?oc=5",
-        "domain": "natosupportandprocurementagencynspa",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261111T194805Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Air Chiefs reinforce commitment to integrated Air Defence",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd2U1RFJVV09NelRhTWpaekdLTHpmQlJtTW1qX0lnT1U1c1dtblM1bXI4NEpTLVFIMzRRV3FZR2w2TVVZbEI5bjE4b3Rsaks5R0lDZTY2N3lOT3dxUFJGMUx2RWRnc29QWFpiTXVRYkI5UUgtc2hPbllMR2pscTZyZFVpLXhKR2Y4V0FmNXhDVldYcTk4ZngtWmt0dFVDN3ZkaGg2V1k5ZEdqOGJU?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261104T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "ALLIED LAND COMMAND",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRVlBSGpiWlFVdzlFSncyWVd1SHdMTjczSVEydDRsNDI1T294ektRMXQ4QThzQXJhendEamdRMnhsV2hSaE1ueWVwbXlTWE5nYnIwTE56YVAxeVFwdzVPcTh6SFRhelpVckZ4NWM4WGp0SE1QQllRd21ZX2QtWWowVWVhWlM?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261125T150229Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Historic first: NATO Deputy Secretary General visits JFC Norfolk, highlighting the Command's growing strategic importance",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRFZTcDR5YTdUNHNKc1kwOHYtamo1bFp1dTRWWUE4bG5TT0JiTGVHYi1qTkhlSjM0U1l0bGpmaldKVlo5X0g0MmprOWNuZE51UlYteU5WZ3ZRN2lYYTlmMGttMW9EUDE5SXl6c3Awa2lKcEZqbHFCbHZqOHQxODlUS0RqMEp4SkRMOUZybUhTNmFEOWd4OFE5R1FOWURYS2lHbXhuSEdUU0x2c3lFdjRYV2pRd1Y1WmhNTmViejE1Q2JPcTdXRHJvSUFHRjItSFRHX21Qc1RUSGlyRjRvVWZrXzhMaGVkOGtQaWxoWUZJVWt5YUti?oc=5",
-        "domain": "natojfcnorfolk",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261113T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "JFC Norfolk strengthens Allied interoperability during Steadfast Duel 2026",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaW9jU2lmbFYtNlVWamszSkdmTGJYMHRTaWQwbU9qMmVLMkpMeTJCNVlSUDk0QVRHOTk2ZmFYdGlyR3BtRl9yTC1sekFuUkF2T2JIVW02UVV1dHBsWVNJeWUtVFZOTTZacS12dTdrOUVqMnctSDB6cFZNWGVJdlBSenh5bHlMdTZMVkEtV1IwNkVZTFFRb2RpQTFub1lJdElvVHdmMTZGTnZKWlk4cjNDMWpkemp2QW1rVl9WQm9R?oc=5",
-        "domain": "natojfcnorfolk",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261016T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Edge | NATO’s Premier Capability Delivery Platform | 17–19 November 2026 - NATO Edge 26",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTE1uX3RVbEJRTWFBd1RWSDdsT1Vld1UzWVc5cE1fTVg2U25aLVZzUXhZcjVQR21ZU0JoWWpTb2xiZkNuel9Yc3RsRzZ4MDJDZWE2OFc0WFdDS3Y4S0xEdnVTVy1tVUZrSkFjT2g5U1hEWm43V1FBa25oU2daWGlFa090cw?oc=5",
-        "domain": "natoedge",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261119T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Vice Admiral Ollie Lewis assumes duties as Deputy Commander of NATO JFC Norfolk",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMEhvTVEzWWM2MlF2Wm5jWW16M25uZUY1X3ZRUDJPbkFpbUs2OE5CNmEzc05zdkZCVGc3TUZnZVNTaXUyM1FUdFdEWXZiVzVpamVlcmZQRlM2M3k1bGpJUWlnMk5hQTViQ1J5LWNwcUgtNDRFRjZiRE1kWE41NDhlbHFpSUFCekpkVWh0a3dqZmRqUHdfTjh5V1QxNzlkTFktNGI4NEhEM1duUjVLUUpTU0dTSkRyS2FXMURMNlUxZkhpWTh1?oc=5",
-        "domain": "natojfcnorfolk",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "STRIKFORNATO welcomes Rear Adm. Thomas T. Bodine as Chief of Staff",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZUdwcXR6N0RON0dYMmJlYVliQWVrSTRZeXViVEZNNjcyOVNSSjZSV1FRSFdDNm92UnpYcGQ1Unp1UGZ1cEZZSDYxQ2JFQXNpZUJHeHB6dVNkNGRMX3hyOFpkamVqYW1SZTFZZUs4TFVmcktzU2h1RUxWbXhjS3doYXcxOUhLcFYtTEdZdThjblBrLXRScVVaUDRUYjVkaFgxVUNxbzRjcm50cmlZTk0wV3RlMDZyQUFQ?oc=5",
-        "domain": "sfn.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261009T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Résilience, préparation du secteur civil et article 3 | OTAN Sujet",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVDZTYjkxOVRfbGd1dEJBamN6cHI1dmxlY3Jyd2NpUVd5cTJ3N1RNckRjN1lhbjdsSXBINmpIUWZnNV9HTFVPbllrTmhRelhKX1VRbUh3MDNiemItUDNUX1ZDNnpLWDBWcURpdEk3b0ppQ2N0bUxFRl9HeU5SMWkyRm1RTFg3Y05jeGRVRzNabmFEMndaTVMycVhsQWp0X21lNzVN?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261008T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Chair of the NATO Military Committee Visits STRIKFORNATO During the Fourth Iteration of Neptune Strike 2026",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYVdGdHlFUHJfTmNkTnJYX0ktNmRjWWx0WHI4QXVyUXBXMFE1aUNlNVFOWkFqVHFFY0d2UFF5aEEtUGlCN0Utbk0ycjFsbUxUaVNwQkhLbDNpb1ZzYU5NR0VUYW9wMHFBTF9OS3Y3ZkNrOTFtem5CXzRqejdSUkJta3RlSlJUeldBREkwWDM5SVZCTlNwVTJ3OUhuWWdxNm9uMmtvX1BSM0owc1BJVUxjYV9JNGgzbDNwTmh3UW54eW5tM0tPNHNwUVp3WXNrcHg0ME5NR3dYRzM0U3JHN1RZbEtUZzZjNHJfbXdVNmFCOUlQZw?oc=5",
-        "domain": "sfn.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261023T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NRDC Italy | ARF Commander Visits NATO's Joint Warfare Centre: Enhance operational scenarios and mission rehearsal to the modern threat and security challenges",
-        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOcXFpc1p6WWt1VDc2ZURBNkVDZHZfUHdNLWthcGVaM3MxaGNUemdtY2dnbjdHTXFUS2h2aHdHdWtSMldzMUdwVW8ycE82d1dBb0VQTWN2bm1PT3oyRFI0eEkyaDJPNllFbDNOOGlJZmhlWlJ0b3RxT2l2R0w2UXBJUEpaeVdrdUFmTzBYVTNHaXYxOXlXTXMyWDF0NnFzQkItUmxUTTFMUDhfVzR4MDk0TVcxWnVaNXgxN1lOeWhJMFp6WUVVSFJ2QjlNZE9rN2E2emNKeEJsZmtlRUlGYUpMaU9iRmlGdmt1cFZHRkRabGtoTTU2c2IyNTFkMzJfeThPMFlKRGJ2ODR1SHZrY01fNy1rZEV1amFSenhZWFllT1VtUGc?oc=5",
-        "domain": "nrdc-ita.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261111T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "KFOR Completes Multinational Exercise “Drawn Sabre” at Camp Sparta",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSW84Mk1GejVqUmtzdzA4OEp3RUNLYjVVTjNrdEV1YU1kaW1yRDNuU2g3bjdYczdpeUdxZk9TdTBDY2FYRFBrenJxRWlFODlaSGpnNkw3MVhfemV4Xzh2eXMxYXlhRnpHRHhUYkVIY242bVoweTBwRlNEekh1UzhKNXo4czIyM2VBZG5jenI1bnhsQl9sUFVBRC1tczkwaUJydFZ1N2VpakM3RnFCS0VXTkNUR3VjallKRDVWeFpHTlp5eUJMWkE?oc=5",
-        "domain": "jfcnaples.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261117T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Innovation Continuum 2026 brings innovation into the operational environment",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2JrWEZsOWxXZ1FXOFFoTmRYMVZzUkxaZDRqajVsTkFSVC1fZTJCc1ptMHlqQ05pdzBxU2YwLVUxeG5ZMmJLNjlySzZtY2UxX0VibENCMS1BRjROREEzcy1sTWlTczZXQThKOU1KdXBUUnBYTzNjTmN0alJJVmdQOUdUZDVOMkU2NVFkZEpKM0ZIX0l4elpxTXVuU2hYN3ROUG9TVFh5SkQ5M3lValFnMWZkc0p6bFk?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261013T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "JFC Naples commander meets Greek leaders to advance Allied defence planning",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFZ0Z2l5a015RExOZE0yNEM1cFpjX1RlcjNDdWhoUjhTRHluNmRySkg2UFdyOXJid2ViSVAzOENueGxRTGttZXNNb3dudWRLTXdHWExGSENsYTJXTS1BUnZqdDk1R2s5U183dnJwbFB2S3BaYjc2QnA0LXl4b00xWldNVTBsN0N4eGtSWDFEOExxLS1Zd1NEYWYwZmZRMVl6TDV3QVFOeVlVSXVhY0dxR3pIcEs0anhpbXpLcEsyMm9iTE1FbmpUcF9Fd3l4QURRTGRrSHlR?oc=5",
-        "domain": "jfcnaples.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260925T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO-led training in Baltics bolsters new Air Defence framework",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPemZrMHl2M2xUUUdCV00wQTEyMWd3OEVvZVYxVEZPRFI4aGVKZlVhLTQ5TGhXcVFKY0hHOE01aXNlbWpXcEVrSVUtTjh3eWtPWHN0dktUNkgzMWV0TzU1akhfa3p6eGtUY0JwdFNqbVA5dGpyWnRwLVV6VzZSZVozenpRQmVpSWhKZkd3ZURvNHZ0OU93NVFkSVZQRnktMlk5NHYwcDBn?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261002T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "JFC Norfolk briefs 149th NATO Defense College Senior Course Delegation during visit to Norfolk",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUDZKb1NYNmdHYl9ERWNxb3BhU0xCenBVV0Z2eTA2UEl1MmxPMHpXN2U3SGtuWUtydGp4N3J6SzhfbmRFM3ZneE9OZk85TGZtaU1ob01naDhNY0hwRzFYbUtYUWZkTjktS3pWb0c0U1FmanpmQ0JMeVJsRXF1T19oMHBIc3JBb0tWR3hJdm4xNXVORFR5a2RfSExuUDZfNm5OaDJDZFNhZXFVcjZnZzlPZU1PXzd4NFVtdGhQX21JY1FDNl9OTmQwaHB3dDJsX2M4Rmc?oc=5",
-        "domain": "natojfcnorfolk",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261113T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "French 3rd Division Commander Visits ARF Headquarters",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZUZYWHotTHZCbl90dU11NTlLZ2dWTzREc1MtSDBzanZ3TFJUcVNCZ21uOF9GRnA1c1o0bU4tZ3N5dXlXYjRYSDg2dkdaSkZXUFdOODNHWjgwUlo4MmhuZlJlMy1RX2lveThCb05xZVNEWmFqbVdHTFBQZ0FfYm1KaE5xWE45MVEyY2pCMXhvWGJ4b2lOb2RfTzRRRGlUV2Y3R3ZZcGVjTmhGTS1NaTRRWg?oc=5",
-        "domain": "nrdc-ita.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261019T162358Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "German Air Force takes over NATO Air Defence mission in Estonia",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHl3WDR6T0tkQmdSVFhPRlZsZzNucnFIeXN1bUZsMXVDLVNJZjRaUU1VZVhmdjh4dnZlclZJVVl3R0ZleXZtdDEzU0hibzEtZHpaUkFJbnNybFJudDJQWHlaTzEzTUZSVjFtdHRuYWFoUTdvLUpLeWtvdlYwRlkydHZvRDZCT0hidjZxTUQ5RE1jMkJDc25GNmVmWXR0TnF0cnZn?oc=5",
-        "domain": "ac.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "ARF COMMANDER BRIEFS NATO MILITARY AND POLITICAL AUTHORITIES",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQelNWYWJqZjE4cjR0SjI2UXh0c0lUWkVMdHdDdnhPcjRjZlRDNmFKX0FIMTRfb1p0TEJZeTlURXZlNEFhajRYZlFxZHB1bDI3OU9DU3BXdDY0MFhYemc0VzhlQ3NRaGN4R3pjeVdVN0I2bVRINU1saFZCOXV2NjUzX2RPbHB4V2g2eXVRaHJGSTQzVmRpaWdTcGdaZDRZdGJMU21qOW51XzdlcGVsbGhhZW5RQQ?oc=5",
-        "domain": "nrdc-ita.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261006T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO-Ukraine CBRN Enhancement System",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nMnpFUWR5dDRZUVZRQ25tTEc2TVBid2pDRkJDTHhsSUhMaWdCb2plTFFCM3FMcEQ2c2VZSWNMNFZhaFJWSUVuM0Q3dHhLNGVEOFpWRDZ3cVNudTh1LTREcUo1Sk9GUzZOM2lr?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260928T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NLLC26 Reinforces NATO’s Ability to Learn Faster and Adapt Better",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fU0IyZUdxTVhmdGszUWVqaVVWb1FLZjhnZEFoRGV3SWdmMTJOa3V4WXVZbU5NaHNOMVJiYzJ1Nl9Hcld1SmFwbVFWZDRDVFVRc1E?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261014T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Edge 26: Are we ready to fight tonight?",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1BEMlNaWWhNMmJxSTdhUHFmMW5SQ04tNXRreW56ZTAxUzNXblN5MHRMaHlHM1BTYXA5OGFTaVNrN1RtZnVnYTFYMmQ3c0VJMkcxYmwteTV3OW1Ma2tBaVo2R0NIcVJXeWJJbEx6R2phYnR6TVc2RFU4NnhwNzJNZWJEaVdDVEhMR2c?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261119T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "L’OTAN renforce son flanc oriental",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUtTZC03eFhWaVBRZTFFa3ItUmk1S2hhNk5jaTJTRjg0YW5paWNPSzBtaTZmcGpSSzluVXhkRnVIaDM4c2FOUUEzanZaTzVQZk5iWE9SRjI4cllVTjhlR2EybjE4Z3RYOTlwNGhaN3JUX1VJMFBWbGx0V25rN0dsdjJzbWI1alpfMWhQSDkwcWU2UmFmbVVhYkZZdlhBV0ZMczZxbWZIV19lY1lPTEE?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260930T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO commences final wave of Neptune Strike 2026",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTVRDV0REWFlOLUFfMll2LS1TbmNqOVRtLVk3YmdRMzB5NHBFTDI1Rk9TODBRWTJ2VXdOYnN2VTNpUFFhMWhZaGdROV9mVVgyc3BVbUxESHJaTVl3SWNiWGZ0bDJwLXh1WjFsaWNUaE5hZkxnNGZia0Y0anZMNlhKQkdGNmdjQVNZcHVCME91WmNsQmVNZjZ0MWpMRllZa0V4Nkk0R3Q3VTIyNmx5bDF5T2xB?oc=5",
-        "domain": "jfcnaples.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261018T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Edge 26: Deepening innovation, cooperation and trust between industry and NATO",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNemRvc05sekp5WHUySkdoQzlCQUV0V2hBbFpReEFUVFhScElfMkNqZGtPdHVHSi10SHpMZm01TXZieUx4M016aXlsa1Jkb1BDSW9xVDlYWGV2anZGeWxJalFIdV83bnBoOTg4dVZyQWZnazVpSWxHUVZDYkNEanlWTFRQMElBSEFreTNOaHhqcHpXek1GREY3N3lQc0xwY2FnVUVPalZrQW9EbFlvY1lVZ3Q2UUZ5eWV6ay1HdUZSWGNqTFp3?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260930T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NCR Chairman Attends the 2026 NATO Resilience Symposium in Rome",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54Q0pqcm92ZlJHLVNHNUUwd0lJN0txR1ROZlVtTGRPYUZHQ0tiZjVOZDhuN1dZU3hrX2ZmQlZLd3dyZmIxZFJmLUhISzZReVRlY1JvMGI4a193R0hOVkQ4bEdVSQ?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261124T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Major General Jens Arlt Assumes Command of NATO’s Joint Warfare Centre",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ldmFtLThUUUNJTHlwRXdEdmFnX0Vsc1hGWFdIOWpkMjJhOUVka1hnNG1tczh1V2tULW1nWlBXS0N0bk1VVU95WEVnd2FxU3hSNXdhN0hkRHI5VzdfQjFIMHgtLWlHY3ExcHhvbg?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261016T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Where Sustainment Meets Strategy: Building Ukraine's Future Force",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR3dBU0N1V19FcmlnV0x6ckJFYzdZQTRzc2tSd0NmYXo1cVRhbnp6a2IzTFV5bFdwbXdCWTQtVGxsNTlZMzVyRWJOTWY3ZWRLbUxSTW9lVDlNSWUzaUJmaUNVTlVBekpReUNTRTRSRTRsLWM5c3hDTVh2ci1Rb2p4MENCbmp2VFpXbHU4anF1QThHQldtYlZhb1JtYmdDaWpRMi1KYVFmTUNhUQ?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260930T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Steadfast Duel 2026 tests NATO’s coordination of Airpower",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzMXd4QkpNWEN6YzMyOXZIa3V5R0lXcjlsX0REbDJ4NFB5aXdjOGRHOUg0QklhZFJybXNGZHpyWFcxc0hyc2VfMHE2eTQwa3Q0eW00RGxoZ09GZXhNRkRwTGFLVlhtTkVuVHZZWXdn?oc=5",
-        "domain": "ac.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261019T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "2nd Military 5G Conference registrations open",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOTQ0WF9uaC1ZOGpwaVN0aVlBV3NldENnZjZGQjctWnRsaTdvU293Z2ZmcXkxbWctTC1LaHZiOVQ0ckQxWHU3dUJnMk82RG11b2Y5NTBwQTJ5US1EVUh5TkNSbjlWbDR5TDhyNU9wV05STnFpQ2k4UldRWkJEc0JzZEU5NUtzT2trS3otNVR3?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261022T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Relations with Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlhJTWVrR21ySE5Fc1VGNXo5aFRwY09CcDlyRGhocjFJSHN2LU16VE5PNXVBTGNjdl9MV1Z2Um1BMk1XSU8tTHp6SUhZenlIT3p3bnFfTWpOSGstV3R4N2tWUGpVaTB5QnctdDl1Wi1zMTAyQjhhcVdyT2U1dy1FVEdZalFncjRmVi05c3I4OA?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261008T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Germany receives first F-35 fighter jet",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWhiamctMEw3NlJhaGRXUk9Ia01ZUVJqYVBqcGZweHFURXFCaVIwMUk4aHBJOTVVM2JTZXBPQlNZX21Za3NRWDFTeDlNSDU3R0JpQ0pUSFpoZHFKd0lsVDJoM1F5RGRzeGlmVFJEWER1MXFmTUhvUG15ZlRiZGt4T0g0aw?oc=5",
-        "domain": "ac.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260924T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Deepening the NATO-Ukraine Partnership Through Education: 2026 International Week in Kyiv",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FWXBJblUtcF9EWXl4dy1DREI3Tjk3Q01FSUJialNfUjhTUXNOd0FxZFVoZENyQnROY2RtNnRrLXpxM2hBMFVNZmV4Q0RlUFIyTEE?oc=5",
-        "domain": "natodefensecollege",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261201T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "AIRCOM and LANDCOM advance air-land integration, support NATO Air Defence framework",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUp4V1REMUZzSktONlpYZzgwRnF1V1poOGYtT1NJeWUtOHhITEZSTjdVeDUwZGN2bS03QVdqR0NBMHBKb0M5TnlrV294TUh1MFRVd01lQ0w4bFFWYTVfdVpvRjRrMkp3TmQwS244alNrNXoxVlFtSmhmWi00SEFiYzh1M2IxNS1hYl9Vd1BIUnVqSDFBUkdWZWxQSnV6Nk9NajZGRkVfV0dwS1hKNkNQb0dlbkVYeE9XTVAxWk1iUjBZbGdqaWdkT0I0RVc?oc=5",
-        "domain": "lc.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260923T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Comprehensive Operations Planning Course held at ARF Headquarters",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQU5kOURSa3NPcHNqNGMtYjBEQW9NUXEybFNZMy03T1I1clhpNUo1SksxeEF0Z1BrbW5USkhUUk5pY2FxX3hxV0stLU8ybm9qQWVZaThNVmhDVnRqek5mNWVXaXduZldVTG5tcHRLYlpsT09UV2ZrOE9EU2JQSEhzSnVoYzJoT3BHci1xN3ZSWEVsNFFzLTNWbHk2akpPLUFaNlRmVUF2Yzhib2tXOHVnUG1ieTdHMkdQY0JKNjhtNEY?oc=5",
-        "domain": "nrdc-ita.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261002T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Our role in NATO",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YQTNXYmFrNXB3WnRVRmc3ckMzUkZRQ3ZGcGxyMmpUQTd3MHMzajctYzMtbmRjWVpFUU9QckNPN0FuUWJ4V0JIZWVTSjQxZ1p1bmlLcm40NmU5YUptNGJxejlB?oc=5",
-        "domain": "arrc.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261012T154945Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "JFC Norfolk welcomes Supreme Allied Commander Europe General Grynkewich",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS3dVTFA1VzhtckxBUVUwbGU3OURuMXFKSGZGcXh1dUhRWWNfNllYeks0QUkwQmtNUzhBSjF0Tl93WHA0dDlUbWRWYUFLZ3pJbEVrQzR4OE56X2VzbVJTTFBrckJxQ29vNkNxOXpEb2IzUmo0c1EtRUNpc2gwS3YtZTJNMVpBQ0VzOGJveExTc2s4c3FKVTJDMXp2WE1rYnJhOHBtS29DM25tQldoS3o0bjdlN2lreklt?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261123T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Lotje Boswinkel",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tUWU0MVh2Q1hScmJqLVljZk82ZHNES0E2VG13YkItSGZsZDRtS1hBYkFPMFlRRUdhNmo0N3JRbDFKRlNGTHFUMmdtZ3RzWHI0RHNsa3F1d2t4MzdqclhHWnR5dlV2V0YyTjJjcXllbw?oc=5",
-        "domain": "natodefensecollege",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T083315Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO upgrades Air Command and Control Training Facility in Italy",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2cwdzB2QmRLZkt3TlFfdGJsSXR1WE1pRnR3LXNyY0JRR1paeUo2UXFFSUtPUlJFeUpkaGpJcGFMWXlFc19oTDdMMXZuR1REQUM2WGk4RzlkLWFVdkRqVk5PX21JMVp4bkdMQ0FpZExnWUE0MkFsaURUS0w4WkdfSnZ3UThUU3VYNl9PUzBzdVZjLVdBdW9iNGxfMFVncVdzNmR1SW56NGd6a2xXWGFB?oc=5",
-        "domain": "shape.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261015T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Test Centre Network for Innovation",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VeDd3ZVJhWVlGTS1keTdoMElMRVg3UFFlYU14M3RfT0FtZTd3U2oxeG9FWEc1dnc0Q2F6S1RzYXFvbHR4SzkwNHpUVmlZZ3FXeG1JNzg2R3dVSWFuNTNQOEgyVmprMHFfOC12dW01WERiRjNpbHBF?oc=5",
-        "domain": "natodiana",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261205T031810Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Understanding NATO 3.0: First Field Study for Senior Course 149",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WZHgzUFhfSkZJUmZnTlhIS19TMDJ6NkFTSFlYVEtZa0NiVlp0UTllSnd5N1FqaTJJMmFTLXdGZEk5VHpCQVBZMDM4bw?oc=5",
-        "domain": "natodefensecollege",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261015T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Secretary General highlights strong NATO-EU cooperation during visit of Commissioner Kubilius",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ2prMUpoUmdOMWdabWZqMDU3YnAwSzNISkVaak1VTEUyT3Yxd0JLdG0zMG5ta0NER0V6QS1qSE9nWjA5cllPcGM3QUpHUGt4LWdvdzd6ZVNaSmRPM3VPRXctUUFYT2ROX184SEVkQUtQbEQ1OUhsSlZVXzlwZktRRGxRRHM4bFd6UG9qd2RPd3MyN1RQV3VNUEhuU0dicHdXc2Qwa3R5Q3RLa2hBQ0NpOEpBaHRaMTJ4VEE5bDEwVmlPZ2pDV1NNWUNNUFQ0YWg0TnpfZkxVcThoYU13SW0xMUxIV1VUMEI0ZHpQY25WYw?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261028T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO COMEDS 66th Plenary: Health is security",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDhnMm9jaXhsblNiY25ZMnMxTWVUS3piNFlSNTd2bEstNlJKYlNqa0xXYlpFc1pnWjdiVDZOZkFNREVIaTZNa3g4X2o1VnljLUFwZ2hFLVBZWE4tRy1rR1NfS1RZTl9QVWJWTzExUEV5TU03R2R5LVhtWWdrYkpfYXZCY1UyWGtMVzJzX0tjdllTa0dkRjZ0bkNnY1ZHblJybHNPUVh2YXYzSll4?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261119T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Major General Jens Arlt Takes Command of NATO’s Joint Warfare Centre",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBibHROQnpQSnk0M0hkV1lEb3JnMmpMYXZmbk5pYXJkVVljREdoV1h3aDNKblRJQi15bm1xbW5kVVJZeEs5TmhTOThsbXl4SzUzV2hHWFhpWGVmd0p5R1pYSDBSRGRsVUk?oc=5",
-        "domain": "jointwarfarecentre",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261016T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Journal of Science and Technology seeks submissions on High North",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXpiOXRwUHFsOHNTdGRCeEpRS1VBRnA2dnFZenpUakE1T181aVRUVlJReWIyT1E3WHRPdWxULTRyNE1naXhmVS1xaU9tYlVrcHVLRUdGX29TLXd0UkdLNGRkRlg4MEZocHNEb2h6SGVwczd1d1p2SEJqRmU1dGo3djF5cEN1ZW8xN2NUWkhpVnB5SV82Tnc?oc=5",
-        "domain": "natoscienceandtechnologyorganization",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261014T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NRDC-ITA: Change of Command of the Support Brigade Commander",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSUJMWTVIb2hyUVlKYlRjV1QzNEQxN0JfVDR6U2NiLWtfRlFzZV9LaVJEQ2JnZmV6WlF6UDR2OE9lb0tPSkZNRVg4ZHJnV2RWNnF5QUZHbU1IdUJrbHR4dy02ay1qdDRSV0FXbEVJNUEyNTlMcUZxZW5zcVJtazVQME1zU042V3doaTFkN29ha0lJRmtVaTBfV3pVLUh0eUpMYWoySjFrVnJYeHN1eFFscw?oc=5",
-        "domain": "nrdc-ita.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261016T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NCIA supports Mission Network expansion during Steadfast Cobalt 26 Bravo",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmtTOWZmTS0tQ0J5Nnk1MGx1VzdJMHZseEwwSVVxdGhBVVVDNXczRDBjUEw1NU5VeWpzUGJEVHJmNmN1bEtLVjN6VkNjeFdSYjk1TFVNS1RpV2VuNDNHd0hIX0RteDN4d3dvSUY3ZnJaN25vRGRJRl9HODRKU2hrS1daMGZNY3EwclN1ZmtJMld4VzU1RUpaR1plNlNMd0kxNHZSZFpjakZBdk1maTlaWUZwQzA?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261005T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO staying ahead in the electromagnetic battlespace during Exercise Dynamic Guard",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbEFJT005SnNYcUxhQzFxQmtmQU85UWQwYm1IcTJQWGVkaHRxYno1RXUxVVZIWElOeEtCQ0dVRDdlZllUb1BNRGJEUVpOeTB3U3VwVU0zUnVJOXNhSGlVTE8zeHJTdnFLbjgxRm9pWlVCSjdSanNlVG5vVW1WbzljTUtTcWI5eGVEV3VmVkVtTXBWcEpsUi13UUxRSlRLRFA2TUpOZVJCMkZsU3pmbmE1Y3VWelFPOHhZeHpfUlZGNVdIREM5azQ5MTQtVQ?oc=5",
-        "domain": "mc.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260928T070000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Alexander Sorg",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDdHpvbTNVOTdHV1NJbHdzalZOU0xQTWNFMlFzZ01RYnd4VFRSU0RvS25LMjJIOGhIMXcyT0hRLTVYeU1tZEs5Z0Vya1dlUXd5U2JiWlBDWWMtRHcwX2dSV201VlQ2LW02SmZlNmFn?oc=5",
-        "domain": "natodefensecollege",
-        "language": "",
-        "tone": 0,
-        "seendate": "20250923T055436Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "La défense antimissile balistique | OTAN Sujet",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0JtTXd6a0lNVWprRWJtT0lJME1HZzVDZG1uMWlYRFhIRExwVEZmcHIwWFlUN19qbHFqY1Zyel8tOWxsLV9JYTZtaUhLZF9PSzF4UDk2QWoyN2VBRjV1d1dTTmtkVGtCMEY1WVl2VjA2eVVyNmhneU5BUEV4Q2FxQUlYMDBhZ2YyUWI4?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261110T080000Z",
-        "source": "GoogleNews"
-      }
-    ],
-    "exchange_rates": [
-      {
-        "currency": "USD",
-        "rate": 1
-      },
-      {
-        "currency": "AED",
-        "rate": 3.67
-      },
-      {
-        "currency": "AFN",
-        "rate": 66.74
-      },
-      {
-        "currency": "ALL",
-        "rate": 83.39
-      },
-      {
-        "currency": "AMD",
-        "rate": 358.7
-      },
-      {
-        "currency": "ANG",
-        "rate": 1.79
-      },
-      {
-        "currency": "AOA",
-        "rate": 925.51
-      },
-      {
-        "currency": "ARS",
-        "rate": 1617.68
-      },
-      {
-        "currency": "AUD",
-        "rate": 1.55
-      },
-      {
-        "currency": "AWG",
-        "rate": 1.79
-      },
-      {
-        "currency": "AZN",
-        "rate": 1.7
-      },
-      {
-        "currency": "BAM",
-        "rate": 1.83
-      },
-      {
-        "currency": "BBD",
-        "rate": 2
-      },
-      {
-        "currency": "BDT",
-        "rate": 124.61
-      },
-      {
-        "currency": "BGN",
-        "rate": 1.83
-      },
-      {
-        "currency": "BHD",
-        "rate": 0.376
-      },
-      {
-        "currency": "BIF",
-        "rate": 3011.72
-      },
-      {
-        "currency": "BMD",
-        "rate": 1
-      },
-      {
-        "currency": "BND",
-        "rate": 1.3
-      },
-      {
-        "currency": "BOB",
-        "rate": 11.8
-      }
     ]
   },
   "entities": [],
@@ -1617,7 +1619,7 @@
   "timeseries": [],
   "llm_summary": "",
   "early_warning": {
-    "issued_at": "2026-12-18T12:47:45.402064+00:00",
+    "issued_at": "2026-12-18T22:00:09.939492+00:00",
     "horizon": "0-14 days",
     "classification": "precursor-anomaly-watch-not-event-probability",
     "score": 0.0,
@@ -1678,7 +1680,7 @@
         "current_window_articles": 8,
         "current_weighted_term_rate": 0.0,
         "baseline_weeks": 12,
-        "anomaly_z": -1.16,
+        "anomaly_z": -1.35,
         "evidence": [],
         "query_scope": "Google News RSS results restricted to site:nato.int; 90-day window"
       },
@@ -1717,16 +1719,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-06T18:23:30.831343+00:00",
-        "score": 1.2,
-        "level": "ROUTINE",
-        "components": {
-          "narrative_pressure": 0.0,
-          "nato_posture_shift": 4.1,
-          "cross_market_dislocation": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-07T06:02:32.818289+00:00",
         "score": 1.1,
@@ -3509,6 +3501,16 @@
       },
       {
         "timestamp": "2026-12-18T12:47:45.402064+00:00",
+        "score": 0.0,
+        "level": "ROUTINE",
+        "components": {
+          "narrative_pressure": 0.0,
+          "nato_posture_shift": 0.0,
+          "cross_market_dislocation": 0.0
+        }
+      },
+      {
+        "timestamp": "2026-12-18T22:00:09.939492+00:00",
         "score": 0.0,
         "level": "ROUTINE",
         "components": {
