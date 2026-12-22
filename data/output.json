@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "conflict-early-warning",
-    "generated": "2026-12-22T00:37:08.984196+00:00",
+    "generated": "2026-12-22T14:03:13.800686+00:00",
     "mode": "live",
     "sources": [
       "news_articles",
@@ -10,9 +10,9 @@
     ],
     "source_notes": [],
     "source_collected_at": {
-      "news_articles": "2026-12-22T00:37:08.573687+00:00",
-      "nato_articles": "2026-12-22T00:37:08.573700+00:00",
-      "exchange_rates": "2026-12-22T00:37:08.573703+00:00"
+      "news_articles": "2026-12-22T14:03:13.534595+00:00",
+      "nato_articles": "2026-12-22T14:03:13.534609+00:00",
+      "exchange_rates": "2026-12-22T14:03:13.534611+00:00"
     },
     "version": "2.0.0"
   },
@@ -24,7 +24,7 @@
     },
     {
       "label": "News Domains",
-      "value": "37",
+      "value": "43",
       "delta": "deduplicated"
     },
     {
@@ -41,39 +41,57 @@
   "live_data": {
     "news_articles": [
       {
-        "title": "U.S. forces launch strike in Iraq against Iran-backed militia, official says",
+        "title": "Revolutionary Guards, Iraq militia commander killed in Iraq attack, regional officials and Iranian media say",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTXVOLVdDd0R5OEpCNmRLaUctaElzdUc2RkZ1Y2UxaERyNXRNZDFHWXhKZTBVOEtqRTRqVHpSbjF3SThSMG1tX21UU1p5emtTeHNUeGZLQzh2U0hVU3Z2WktBM1YxYXkyZnRBYUMwbGdLeEVVUldQbEZWMmY0akJVclVqZENET29rTEktSkxoWlc0b0h2VTBkUzYwaW5LRXRQTmdJMElDc0RiR1laS1lfd0ZWMmc3VFR3MjdRNmtWMHA5cE9i?oc=5",
+        "domain": "al-monitor",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T121222Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U.S. forces launch strike in Iraq against Iranian-backed militia, official says",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakNRU2wzTnlsSFhFcmtXU1pMaTNsUy1GZmJsVmwxY0pHVUNzLWpPVUZoWFNpWEFveFMybzlRU3VyNUtxR1JxYUZvNWRrYTVKVkhNWDU2dlU0U2NGUmQ4NkJWSUdNQVpuRlRxRVY0Qm5nYlJFbE9SVkJ0LWRuX2UwRVlHZWZLQms0M2I2eE05ejBOOUpQbnYwNlFyYU5aajI5X1NubE1pdmU4aGEyVzVXWlZ0VTV3anZQQzJV?oc=5",
         "domain": "thewashingtonpost",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T234217Z",
+        "seendate": "20261222T030908Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Zaidi’s Order for Iran-Backed Militia Brigades To Disband Will Only Be as Strong as Its Enforcement",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnhPNlUwak10MThNRnBGZkM2WTJ5V0RqTkt5QTdqdUdBa0VaTHFzRE1BU20xbHVVREVpNS10VWZiYjZVQnkxVWR2VTlyYXViTFlNcE91eU5QMTlxRms3QjNZM2puWjNUWU9NNzBfRVBXN1Y3OGtQNDJFUjUwUGtDallPYnY5ZDh0aTBnYnNfV2VUV2E1VGZiRmpqaWh2RWY2SV9tOUxKalJzRXRESGNFZnRuTWk3RGhRZ2VMa0p0QXNYb2lEUUdJ?oc=5",
-        "domain": "thefoundationfordefenseofdemocracies",
+        "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VOMDJRcEhxUWc1YXBLWjlBUWRTZ1l4YWpVYnVXX2gwWXRUWWVrdnNvWURfQzFXZl9pZkJ1QkFTelozQ1l6RllpX1RKTjNhalFsb191Y0ZpdWdHNmlXQzZVRXd4c3dndWtEWmk3STN0bm5oR3luMElyRUNWZkdackhSZGVxMlNZYTgxak0wOVQyTWM5WmNkdnJTbWZLbWxNLVhZTTBOVmRfeHRRN3BSM3QtRkFabW9oVTFn?oc=5",
+        "domain": "nbcnews",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T152053Z",
+        "seendate": "20261222T091000Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Conflict Is Fueling Congo’s Ebola Crisis, WHO Chief Warns",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWm52cUlBZmwxSGRqcjFKWHktY0JoV2tJaTdiODA4UU1jS3dGM2k3SVh0SUp4d3pDRmR0NktPTlA3UlJubmpCYzhyLVU5dEtJUHUwUzBWLVRqSk9WOWJsb2hzOFpnWHlvSXdWaUI2dHhwOGtLMzVoT0F2Y25IRElrclhORW5EN2s?oc=5",
-        "domain": "worldpoliticsreview",
+        "title": "Revolutionary Guards, Iraq militia commander killed in Iraq attack, regional officials and Iranian media say",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzd2Mm8zS0wwdEhxVFl6bGVTMzdfLWRfWUtDbERSWWlKdmVRclhaUzU0UDdkWmt6V1V2SUJMZzhRTmZicW9yVU9SZ0t0LUxoZThVa3IyTzRXTjZiZGpocnJkNWs3Zlc0WGpRcDA3dUN1ZkNsN05hdmRCUFRWakFVZlM1bDBaVkY4WEg1RXl3UHc1TzNSR2VKYXkxOG9pMEYzY0RTMEx5a3pOWVFKaVk1aTFBdTZuZFhBVVJEaWdGdUUwd1lTNnpN?oc=5",
+        "domain": "middleeasteye",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T195157Z",
+        "seendate": "20261222T122800Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHVHWXFZTkRmcTBZUUg5b0JvY05abVBub1NuS0pqLWs4dno3ejBPanNPSWxmd004X1BRdkJJbFNFaTRWXzBVWEFZTXFYdk9OS0pfTlNlb1VEOGNUc0xCbUFVZXU5Slp2NllQYWw5QXN2bi01cEpNNkR4RUxxNmhCQUpEX19hRnNwd0VxQWRBV0YyRXRqXzJQay1sTGJiWDJaZWhISTY0MWNVWW5Z0gGyAUFVX3lxTFBnOHFJV3V1ZU40d1hJQ2lWSUFqRTU5UnV2SURTVkpQeEc1YnFQc0FJcEVXT2RZQjRLb2IzeFVHNkcyYTdKZ1Fhd3l3QWc4MmVvc09EOHZfY1NVVGxWZnU1eDk4WlUyNmZHTmQxYTlBQ0tBMlJQaXI4ckZWckE4Y0djRHRBdVg4RDlQOUVXV0RiN3J1NW1aUmU3MVNEOE9PbzE0cG5Sem9LLUtqNEIyYWxadHc?oc=5",
-        "domain": "aljazeera",
+        "title": "Civil Unrest Index",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYllPaW96dVlnaHgyeENpN014ZkVjQjdzc3MxUmM2MlJPTWdIS3p0X3NSdGI2Wk5jUDRqOVZ1cjhBQ0Q0NGpqUlhEYzBCX2MxY3U4TEVTZWNhOHc?oc=5",
+        "domain": "acled",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T233801Z",
+        "seendate": "20261214T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Wyoming triples its record for conflict black bear deaths",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMGpVNDJhZ2dWVmxramstSHdCWFZPcDV0bnFJSVZROEExTFJGeHdJMTJZTUZDT0FPTkZqaUhwUTJXdzB0ZmJHbTBqcEE1a2tkb0RweW5qemZ6bC1LQ2dpNjRGcVQyby1CcjF5bnNIbEdfamJyVUZTUnhadG5VbDFJeEdXZURUMlFZZTRINkFDazVTYl93NkpsMTM3THJjUmVtQWhLbExaRWlhV2NKSjkyQmw5eHZBN3ZENEJaOGN6a0NsWHVOMmtKanNEd1BjVWNUUUM2dEFJdDBmRVUwUHk1R2YzRW9obkt2VENuV25R?oc=5",
+        "domain": "wyomingnews.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T120000Z",
         "source": "GoogleNews"
       },
       {
@@ -86,12 +104,39 @@
         "source": "GoogleNews"
       },
       {
-        "title": "ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzRIX2hReURZRVFIUnI4dWU0S3FRSGhwWXRYM0NNUEY1M3FYUkxSSUMzbDZ2T1M5Q3lhd2RIZ0JDUTdiN2RwOU40T0ZEa0loM3F5N0hDMFdDSnREaE1HamhTazFIRkdDYU1zVDNONUhSTW1KR2pWSVdIbzVVQk1UYURDXzVscnJlS3l6V0FrN29oSUgyRFVDNGd4cFRDZ015SFRPNzUzWTFPUXc2T0wzWDhEWmJJSTA?oc=5",
-        "domain": "icrc",
+        "title": "US strike in Iraq kills senior Iranian-backed militia commander, 2 Iranians",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYlRkYkRFd2Q4clhEVXpxZW9ndjFFV0oyZGM4RUZEOHFqNzNxUXhIbFlvekpqNG9EbFc1ZDdzWGVSakRfdmY3LURVcFo4ekxfal9IdW4ta0xXLWVQeFh3enhFeXlaTzh3QWp0WWdyVkhtQnVwV0lmSU1WeEM0bFNGa180OUkzRUozRktLOXdJbTg4azkzbjNDWUVVcTZaaWRTa0ZydTR3b2lUeXRSMkFROFRjclo?oc=5",
+        "domain": "israelhayom",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T112837Z",
+        "seendate": "20261221T191610Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iranians protest as the US conflict in the region continues",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNG9vMlNBRkZONnFnei1IRlhDVjNYMDNZbnZhUmpSVF9BczhxSWZ1YjVBNThPNEdtN25veEQ3cTc5RU5uckZOOVd4NDBfNC1PWTJVNVBpZ3FWNFV2VUZvU3RKVkp2Z0VwRHpGMkhCR01MbXRoSlVGV19ic1dCSXVIMUloZ1lJaFEyUmo0ZzhacjZoLXFJcnVpaXkxSXdJRXFzNE9vUjlBU3VEUGUxV0JfbGlCVl9ZOXFNMFg2eVI0Yl9oa0xHcWwwaU50MFJRTnJYWWNveEh3dkw?oc=5",
+        "domain": "wfaa",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T130423Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Conflict Is Fueling Congo’s Ebola Crisis, WHO Chief Warns",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWm52cUlBZmwxSGRqcjFKWHktY0JoV2tJaTdiODA4UU1jS3dGM2k3SVh0SUp4d3pDRmR0NktPTlA3UlJubmpCYzhyLVU5dEtJUHUwUzBWLVRqSk9WOWJsb2hzOFpnWHlvSXdWaUI2dHhwOGtLMzVoT0F2Y25IRElrclhORW5EN2s?oc=5",
+        "domain": "worldpoliticsreview",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T195157Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Zaidi’s Order for Iran-Backed Militia Brigades To Disband Will Only Be as Strong as Its Enforcement",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnhPNlUwak10MThNRnBGZkM2WTJ5V0RqTkt5QTdqdUdBa0VaTHFzRE1BU20xbHVVREVpNS10VWZiYjZVQnkxVWR2VTlyYXViTFlNcE91eU5QMTlxRms3QjNZM2puWjNUWU9NNzBfRVBXN1Y3OGtQNDJFUjUwUGtDallPYnY5ZDh0aTBnYnNfV2VUV2E1VGZiRmpqaWh2RWY2SV9tOUxKalJzRXRESGNFZnRuTWk3RGhRZ2VMa0p0QXNYb2lEUUdJ?oc=5",
+        "domain": "thefoundationfordefenseofdemocracies",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T152053Z",
         "source": "GoogleNews"
       },
       {
@@ -104,84 +149,39 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US strike in Iraq kills senior Iranian-backed militia commander, 2 Iranians",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYlRkYkRFd2Q4clhEVXpxZW9ndjFFV0oyZGM4RUZEOHFqNzNxUXhIbFlvekpqNG9EbFc1ZDdzWGVSakRfdmY3LURVcFo4ekxfal9IdW4ta0xXLWVQeFh3enhFeXlaTzh3QWp0WWdyVkhtQnVwV0lmSU1WeEM0bFNGa180OUkzRUozRktLOXdJbTg4azkzbjNDWUVVcTZaaWRTa0ZydTR3b2lUeXRSMkFROFRjclo?oc=5",
-        "domain": "israelhayom",
+        "title": "UN Security Council concerned about spreading conflict in Sudan",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZjVVMHV5alloMkUxbE1lYlE5SEtYNmJpMGxlM25zODV5OEFiNlRtMWZqcnl0NG5SVXpvVUtkS1hhZEFyb2pMTDNlUVJyNEs2WHNzLUl0ekhBVkV4dG1US3hyQVJabVVXaTlQZkRsSHFBOWVrelhBektzZ3R5UkFFSEU4bmRHY3k0alJadEVQeEhOTlBHZ29fY19pUDFxd1BRSjNjN9IBqgFBVV95cUxOMUV3Z2lvWDlEZFF4YkJ0THJ2d2pYRGQ3TUJXTHFYaTV0UXFvVlhkT1JORHU0MVlOZzFuamdyVURKXzBXSUR4U25MeUM3N1dCUzBDRll0Z0FBelVldmNWVnpaUjcwdUFLeFhSTTlmeTFhMHpVOGdNR3VhZ1ZCMDlJN09nQWZ5M2JDQS1oZ2VtQk9OSWdGelJYR2JqV3JJUWo2QXliYXRrX2tydw?oc=5",
+        "domain": "africanews",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T191610Z",
+        "seendate": "20261222T054557Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Lakers conflict with Charter Communications, Spectrum takes another twist",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1ZiTmdXOHBsNGV4SGYyNS1FVlJOZ1VJVW5tTjRvZ2VqSWc1YWdXbnN5ZFRsZHVRa3VDSGROamlmOEZjVmhoUnI0TUVZVTU2U1JiOS00a1FOWDBuMW1ydFo3MVdWbUV3ZzNjU0Rocnc5ZXlZR3Zha3ZFdFNkVklaTFMtT3FKQWVONENrVHllek1nUWY5QnBvV3cwS0gzQjUwWElsZ1lvOXBidGJHeVFVaFlR?oc=5",
-        "domain": "yahoosports",
+        "title": "Supporters of Kataib Hezbollah Militia Gather in Baghdad to Condemn US and Israel",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFdkVWEwWFp1NVJ4dXBRUmk0dHJKU0FzNHJjZUJUemEtLUYtQmlpQmxRaG9XZDNLNFVodTJZb1JZOEU0UWpJRXExZVN2QW5YaWxBNWZ1WDBsZGFEQVZkb0pFOGx6WkM5c2t1UFNnWmFRcFNoOVI5QUVTNmMxb1BpUHBKeG8wZzM1RkNxOHlGTERucGV4djRiYXNDaWVLalBKTi00UTJQWTZIdUtXbHc1Tl9R?oc=5",
+        "domain": "military.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T201256Z",
+        "seendate": "20261222T134516Z",
         "source": "GoogleNews"
       },
       {
-        "title": "The Lebanese Dilemma: Pressure for Disarmament Risks Fueling Domestic Conflict",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZnBEbXRPRHgtaGlwMjZmcEw0SjFfVDhHMzd6dlpzQy1NV2QyNFBQak1TVHNRRldqQkV6QnRKTmRLUGNNak9kQzl4VzRtaHVOM3J0VlFrOUVSMTdGMWR6SVd1TGRjbHpyMERZaXplMnRsUDJVelpvbTcySDhRU2FoLTB0UUYyRjNZanRDTlNkZW5YRlZTNVQ5WlpUNk54V0ZPUGxfcEZzUGJXeWhubFRmZQ?oc=5",
-        "domain": "middleeastcouncilonglobalaffairs",
+        "title": "Lebanon Civil Unrest 2026 - DREF Operation (MDRLB021)",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPazNCZktCRUQ0TTZDc09tN0dZMEM3Mjh5Ml91cjFTazVxelFKeTczMWpqMDRSYS12dVY4WXJudXhhZjBOMUQ2X0w0RVJ4SkVCOE9mUUFIUVdVVzVxYkczNVkza2ZKSC1POFN1czY1SW1qOUxsWWRuVVFYc041Z2RWYW00aVV6Y3pXUURTbWVGVQ?oc=5",
+        "domain": "reliefweb",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T103928Z",
+        "seendate": "20261222T014427Z",
         "source": "GoogleNews"
       },
       {
-        "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFQLWdfYnNaSUVXRU9WYUF0YnpNbkF2NWVwX0t6dUNfSXJJazFCQmVsY0RSSGlidlpJZlhMcDRGNE1XWEwyUVYxZXJ2NkVmVFlLWEpYYTBjZjRxQ1duRXY5M3hnNHY5SEw3VTl2REtvaXdaVkZZdzJ6cWFrbUR3dGRlaDJtUDFYaU9wYjJUbm51MXA2UFR5LTZwekJCeFM0RGQyaUlCbnBrQkZpZDlHSXlJWQ?oc=5",
-        "domain": "al-monitor",
+        "title": "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMjRKOG54eC0zWFZfanlzOWFpVkFlQThyVWhqX3BsbmNXclNEWHZBSnFzMV9XaWpjN2Y0OVpyNUZRN1plM1dBNDBKS2pzU29UV1R2RG5BeWRscFNwbGdlZDhxZlc5YlpESFN0MUFoajhGUWFoaktlUWJQTnpYVWpHT1AxQnBmT1hGUmJmRVlDWFpTS25JM2V4cUw1d3A2Qms?oc=5",
+        "domain": "artnews.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T181055Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Civil Unrest Index",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYllPaW96dVlnaHgyeENpN014ZkVjQjdzc3MxUmM2MlJPTWdIS3p0X3NSdGI2Wk5jUDRqOVZ1cjhBQ0Q0NGpqUlhEYzBCX2MxY3U4TEVTZWNhOHc?oc=5",
-        "domain": "acled",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T001457Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran’s Regime Faces Mounting Social Unrest, Mass Job Losses and Fiscal Disarray",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamdiUHlYUmVnWGVSQnN4bXJaNU9lOTZ4Z1JTa0VtYjg1a2U5b3htMFRxX1cyLUoxU28zQ2ZvZkJoZk1la2RZUG5HZ0RYdlE5b3RHTEJJaUZhdVI5MHNSTWdLV2ZfUldCQ21CRDAzRVZPZmVOU2pxdmN5YWktSko0bjJuSFl1TV9sQzhINkFreHJFWTY1dmJUXzZIQlNuT1o5dU5VWU54el9kR3djUjMzTDlRQ1dFcER3RWU5VGRqa1BFZGs?oc=5",
-        "domain": "nationalcouncilofresistanceofiran-ncri",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T191514Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Israel unrest, Border Patrol charge & Ukraine peace push: Armstrong Williams weighs in",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR2QwdVJHbkxjQWE0TzBxRzByQlN0S1dDZWNIb2ppUzdNWXVDekpYazhuWlNWRkprQ0x2X0lLaU1pbzVuOXNxODUwdW9sSUtlc2JKOTdISU9OSjgxRnlLQUp6MWgxWVRfZGN1c1BnUlBuWWNFcU5SeThpZmlUUHJaUVEtUi15MEN5ZFphUnpqQnhUSjd5TDdzYVJuY1FUUTNDd2dOaExDazNTZG82alo3c1V1RTZ5WWU1Mk15NjdTT3dWX0FJeU9UNzlFWGh4NUpHYzgtdHdxM19MaWEwV21tc2tKVXZZM2RXdEw5YUpTRQ?oc=5",
-        "domain": "wbma",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T170210Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The Outer War: How Sudan’s Conflict Became a Regional System",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUR5RGJCZGs1NDByWlJGSEoyZVIzWGt6RlFZdndPMGV0QWRBVTJ3OTlCYndWd3piSHpZcHZ0RWNDZnd2ZFlGUDloTjFUS3U4anRZa1dIUjJ2aGV5aF9adEdES0pyeHA5U05pRHI0NVJxRWNBU3h2ak9qQlMycGc0Q2E2cnFmdmV5ZndnTlJ1aVFVM0h1anNRLXAzRQ?oc=5",
-        "domain": "geopoliticalmonitor",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T153849Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZjdKelE2MVM1UjhuNmM0ZVc5LXNNSFFhTXZGbW45SmJjellJTmtUQlNtQWtZcmpPZzA4NmZjU3pNbE4zX1MtcXdpUV9WMkVnN1hmaEppRVhUOTdUbXVXUEhNTVNxcGdhelVXWFV4NHdMTGpnNmFNN3pkdGJtczRFbnpaUDBNMjJOaXoyNWdrWDdwMTVFRTdwZFBwbmpKRmVXblFnaUFn0gGrAUFVX3lxTE9qZWVFWWJWSHItMC1WQjZ0RDE2eHZSWUgzakNRdkgzZzBqTl9DRDlKWDg4Q0U0YW5kU2hGcnlzcF91dF9TY0hteGNQTUlTdkEtNzFEUGtrdURXSmVBb20wX1JtZ1FHU0tBYl9ERHZ4Zzh6ejlaV080YlpVT0EyWkhEMW1iVW1KcnpJYzJ1NzNBMGN4TFVqaU9tdUJMU1ZKeHdEblJES01Fd0RIUQ?oc=5",
-        "domain": "aljazeera",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T235041Z",
+        "seendate": "20261222T100000Z",
         "source": "GoogleNews"
       },
       {
@@ -203,33 +203,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMzVHQ3NfemVMeGxLcjZaYlh1VTBERkdpak9aSjFGenVVT2FTcEhKVzJMWFhOYnk4SHQ4VENNVzZSdEVxbGZNMlVTOVJJbWwtSXV5OFU3NjRmMU9jOU4zM0NBWldVb3VOOWVRWVFHanJQZERMLVB0ejVzRHNSWnZRQjJGSUNFS1dsRks0cTZ0Q1FJTUJtdEhJVkkxY3JxMmd4YmtSa1Z30gGrAUFVX3lxTE9DTlA2dFhOTzNWWlM4TGFTT0xib3NlWnQ1TFZTZTJDS1ZFU3lPSEp3RHRLNlNJMUtkZk0zZkx4RHN0azlleHJtcmNhZFNWUUVNQkFWUHBCNy1SR285aGgzc1ZQWFNpOTNKNW5aWExURkNNYkZMdmFMQTl6UzVJWnNvTXpEWW8xUmU0Q1pwZlBGNUdPaUQyR29xcVdnQnNoZldPV0xTdTdZcDFXOA?oc=5",
-        "domain": "aljazeera",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T235513Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Netanyahu accused of fueling protests against Israel’s new government",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU0M4d0FlMC1kckt3RldkRzhTeklXekQ3a093UzVPZDdOU192aFdvblhTNkwzNEtEVFNSM1NDdXdQd1pySnVzV0xjYkZYeXR5T0t1cW9yTTdGbElxd252R1FDajdDcERmV0pFZTJwU2JOcHdVREVQX2xSTTlNOU5wX1Jpc0g2aUFxTjFrWTNSbUJlR1UzTlU3NzV4MElvNnJENi16TzdPQlZ0VFVPRW9XbFoybw?oc=5",
-        "domain": "npr",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T094412Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Qatar’s New Quadrennial Finds Hope Amid Conflict",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZjhjMXVjcFBHMDVtQ0s5UmtZNnl5NDhRSEl3NkdWY0YyRnBMbm4tNHkzSFRoeGN6MGFRNUlQMkFLRDBGR0hTN25hLXBFeC1IUUFBdEhvNzdJMklhMHFpZ2ppdXdTaUxWcXdUVDdn0gF2QVVfeXFMTW1rZXZ4bHh4TERqbHBITFl6YVpDTkNKb201VzJwQ256cWw4N2VwS0pGUkp2ZFVuc2JkZUxtTkJkWG9xcExlWVNhVkh2cFFMX2ptRURmTkloMC1uVk5sVklmVW4zR3FCdTFwRmpDaEJudzdnVzE4QQ?oc=5",
-        "domain": "artnetnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T182004Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Myanmar: 2026 Conflict Index results",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CSTREWGNyY0N5V21OXzBaeG9HaUtFZVdUSGhzRUo1MHpZRFVUNW8yTndFbTRTUFhseC1JTm5DeUR1bmFNWnNHbklacUFJdHNzM3NZVmFHTmV0SjdpVXpWNkhsYU4xbW1EM096NVF6TkdULWRpQU43Vg?oc=5",
         "domain": "acled",
@@ -239,84 +212,75 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Labor unrest in Cambridge isn’t random",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2aEVWcTMwVV8zaVdxVzcxemRWSTFIa1hGZUk4dXNkYkw2SE5QTGg5UGZMM19xQXI4SnVZYm52aHZzT2F5X2F5VDFnbDJVMV9rMWdnbHh6OER5SmFJYjB0a1dhZGc3S3pCU0pDMnZkLWh2X3Vq?oc=5",
-        "domain": "cambridgeday",
+        "title": "Lakers conflict with Spectrum SportsNet takes another $1 billion twist",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1ZiTmdXOHBsNGV4SGYyNS1FVlJOZ1VJVW5tTjRvZ2VqSWc1YWdXbnN5ZFRsZHVRa3VDSGROamlmOEZjVmhoUnI0TUVZVTU2U1JiOS00a1FOWDBuMW1ydFo3MVdWbUV3ZzNjU0Rocnc5ZXlZR3Zha3ZFdFNkVklaTFMtT3FKQWVONENrVHllek1nUWY5QnBvV3cwS0gzQjUwWElsZ1lvOXBidGJHeVFVaFlR?oc=5",
+        "domain": "yahoosports",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T120000Z",
+        "seendate": "20261221T201256Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Israel’s new government faces unrest ahead of Trump-Eisenkot meeting",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52YWJJMEgtR29sWU54QWxBYnBDS2VfaVAyYjJta0pEdWJWQm5nSHd2S3d3MnByaGE5SnIyYXV3NGRUMWFFX0lFdGFheGctR0tuUTBOXzgwaUFrNGs?oc=5",
-        "domain": "foxbusiness",
+        "title": "Israel unrest, Border Patrol charge & Ukraine peace push: Armstrong Williams weighs in",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZ2VMa2xtYXpIQS1Lc3ZzR2JXc0NnWjlOTllFSDVfb3NzdmcwU3J1djdHNkJoMm5fc0cxa0NtLXpVSm9vc2l6bEpkaGlSVENrd0tSYk05WDFWWXB1cmRrR0gxY2w4ZDJucmRpMkMtWnEwcTVrTkNXMGdDVmwxeldkM1c0U2pHSWhwYWtZaDRWcUlENk13WmFoRnZQWnY2TmtJRWN4Sm5vVEhsRUw5aHR0bW10a08wMTVraGZUNFZWRlVrUmZycXFCTVNBRVQyRnIzemo1Q1V4RHlRZDJBU0FjMkJ5VUVDZzgydTREVDhtVDBTY3hiV1l3UmhZYlNndEN6VlVWaTFpTTg?oc=5",
+        "domain": "wpde",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T234312Z",
+        "seendate": "20261222T051500Z",
         "source": "GoogleNews"
       },
       {
-        "title": "'This regional conflict is a dead end,' French president says in Lebanon",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUtKNGN2NWpDYUNQV0RUX2JrcnM0WFBOd1dCQ3pNNW11Mk9EYkZ0RmNsNmdFNlVLcjFsMWdhNmF5dWNvMm1TLVJ0NHNQcHIzTEwtR1dOMmRpSTJZN0FIZVAzY09OVHBjZUxzanIzZ29ObHdsY1oyQnhmUTZUNjhoWW15MDl6Q01yRVkwU2hxdldXV1VZLXBSeUJFU3NZREs0UmdYSG81Y3N6dlJUaGc?oc=5",
-        "domain": "anadoluajans",
+        "title": "Most Gulf bourses in red as investors grow wary of maritime risks, Saudi-Houthi conflict",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNU84akVoM1V0NVJTa29Vc0lqYk5MUV9YMUs2X2F0dDhnbU81aHhockZWZ25UWjAtR1VOTy11bUd6RERDczJkLU9jYU1xaVJkLWltSll0aDd6TnJZNWdHcjlJUU5XcHM2RUJiQUhwdjBJVUZqTFlwcklycFE1RzFEUVJ4T1JzbXBPTXpIZXZIZ3hxRlZkWS1uNF9tSjh1Rnh2YV9BZ0wxaW8yUlhhX3dpWDRWTk1JM2lfVTJ3S1h5aDRZZ2xRRVVfTXAzbXA?oc=5",
+        "domain": "reuters",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T202645Z",
+        "seendate": "20261222T081032Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Education expert: World is failing to protect children in conflicts",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOejg2dTBvYkptT1ZUODJXRmFDYTdzZEVaUlVPWGhwZ0paaEtQbExmNDQ0a1FWVXRJSDZ3ZnVwQ1NaZXpIQkQ3Smh3WWYzZnVUNUZkdnpUMko1bnRlMUdmWEZOMGgxMGZ1cnJkRzRmUXJKV3lPbjJLYWFZSGtqcS1xYWpFeDlpMEQ0UHkwNVh2NDhNaGRTU0NEbm1yekp2bjBQa1ZKMEJDQ2tnSkxOOFVuRjByRVNWc0x5?oc=5",
-        "domain": "euronews.com",
+        "title": "Paterson School Board Moves Forward With Church Street Property Sale After Conflict-of-Interest Concerns Caused Delays",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMW5GYTVEcFhVX3l2clo5NVpGZUhIODB2X1JVclpYdEJzVlZBYzFoY1Y3a0ZPQzRQVHhwUC1MZWcwc2tlR0c2RjU5OE1mTUZwd2pfZ1dwbm15UHNQXzZrZ0RwMHBwZnVZQ2RFbHpFVUlBNTJrWmt3QjJ6eG5PaENVWU03bjJsejJoLTZGbTg5RlJKLU1ndHVLc0tGT3NMT3hIbG1ROXczc1hsOVhpQUQ4dWl3SWNzMTFWWnlnWWFOaUxtUmxUU1c5QTRsaXo0S3I5ZXhZczFMRGtwUG1jTmVveFpJVkhwWkpsaXBTcXBPenVSNkFMd3ZsWi1NTGZzOTVWZ1lFLWJvYmw3Szg5UDJ5Sy0tMA?oc=5",
+        "domain": "tapinto",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T134417Z",
+        "seendate": "20261222T112234Z",
         "source": "GoogleNews"
       },
       {
-        "title": "As Conflict Persists, Buyers Rethink Gulf Approach",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRpWk5uVmZUUEFwRUhOd2RuTzAtbVYwcVJWc29NWXdsb21PVjJxWmpjM0tyNXdNRkZZelg1NkJyNHdLT2FHOGMwYW1Fa0g1S1RhcVV4bUw2NEg1X0V2RGlvaWRhbXY4bEJFOHhLTlZrZzhEUW1hb2lxb2E4el9rVTEtSVltM09mZm1WbVR4UUtoNFpTMW9Td3dvaHQwdw?oc=5",
-        "domain": "btnbusinesstravelnews",
+        "title": "ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzRIX2hReURZRVFIUnI4dWU0S3FRSGhwWXRYM0NNUEY1M3FYUkxSSUMzbDZ2T1M5Q3lhd2RIZ0JDUTdiN2RwOU40T0ZEa0loM3F5N0hDMFdDSnREaE1HamhTazFIRkdDYU1zVDNONUhSTW1KR2pWSVdIbzVVQk1UYURDXzVscnJlS3l6V0FrN29oSUgyRFVDNGd4cFRDZ015SFRPNzUzWTFPUXc2T0wzWDhEWmJJSTA?oc=5",
+        "domain": "icrc",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T193313Z",
+        "seendate": "20261221T112837Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Iraqi PM orders 'immediate investigation' into drone strike that killed militia commander, 3 Iranians",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPME94dXNwQlYza3gwX0xIUHpJb2hiN1FEaUhMOGZueDQzLU85NUtqc3JnbjVOaXVMdTVOWUhtbEljS2gwcG5sYjNZYnFHejlVTjA2aWQ4RXUzdGs1MXVudEp5TzNiX0hOTzB5QXh5WjdjVzFFSzVjcjF5cG1UbU83alFOdTd6Q0ZoeGRId0syZUN0YmNGV0NTalZ2N0dhTFZjbG51dWZVc2pCbE5kWTlrbV9QN1hocTJkZjJRUzVoeHBuakFTNWlUXzNMM0p6eHFEU3pjMmVWU05jbFph?oc=5",
-        "domain": "thetimesofisrael",
+        "title": "Moscow says obtains evidence on Europe's preparations for full-scale conflict",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xdlhjWUFCdW8xeUtMdVlIa19FTDVXY2luR1h6bENnaW9ROVRnUzFaYWl5b0FZQ1MtOTR0eXhaalZyVEszZW9WZThYYjZWRE81blBpRWVoTE8?oc=5",
+        "domain": "chinadailyhk",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T204643Z",
+        "seendate": "20261222T052846Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Liberman, Golan call wave of anti-government violence ‘Netanyahu intifada,’ say ex-PM wants bloodshed",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWU9NQkRkV21pNkFYdEJvak5JTmFkYmE0UG9xelc1UXhuVnZxMEttVHdsY3Q2M01MWHB5SWoxUjZVbi13OGFIN1Y0YVFMREhCdi1CNUd0OUtiaEdmdlVabFFYMmpoTDh4Vi1lRFN3SkZ6MnJiaXhQMVBJVkRjVURlSW1xOTNiQnRoQlAzUUlqdEpZbHU3ZVp0Qk5aV3pKWTJCTFFlT3FyTlRMcW9SS0NF0gG0AUFVX3lxTFB4ZjRCMlFRQnBhaU4zU25jVjVyd3ppTFpnbDB6akdlSXgyY1VkWkhyS1o3TXFDWWVyV1k4S2hielZ5ZVduUGk5RDYza3FFSjRxb2hyTU5zYmtrY2wwNFd4emt2SWZnQVZqUUxoV0ZRbE9uZW9uOF9NdGF3UmtVRkI3MTRsVXVOeFJneGd6U19aY3RuczRJc2FEZHB2d2dRTDUzZFJfbDYzWFVaMlhRTEFXeFNNVw?oc=5",
-        "domain": "thetimesofisrael",
+        "title": "Iran’s Regime Faces Mounting Social Unrest, Mass Job Losses and Fiscal Disarray",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamdiUHlYUmVnWGVSQnN4bXJaNU9lOTZ4Z1JTa0VtYjg1a2U5b3htMFRxX1cyLUoxU28zQ2ZvZkJoZk1la2RZUG5HZ0RYdlE5b3RHTEJJaUZhdVI5MHNSTWdLV2ZfUldCQ21CRDAzRVZPZmVOU2pxdmN5YWktSko0bjJuSFl1TV9sQzhINkFreHJFWTY1dmJUXzZIQlNuT1o5dU5VWU54el9kR3djUjMzTDlRQ1dFcER3RWU5VGRqa1BFZGs?oc=5",
+        "domain": "nationalcouncilofresistanceofiran-ncri",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T172800Z",
+        "seendate": "20261221T191514Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Unrest in Lebanon not likely to turn into all-out civil war, expert says",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yQkQ1TEw3VHc5SkJPdmNYSFVaZzJtSUJYWkwzZ3VJdkRyT2JwWEVYbWdvWmNiMlEydTNYczZHeW14QUlOeGE0MkVlUFRJTWVwaFZWQXFUdHp1ZUsw?oc=5",
-        "domain": "thejerusalempost",
+        "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0tyakRFZFJtM2ZoZmE1X2w2Wkhra0pRczFKcERLcVMwbE9oWWhCY1Z3UXdHamlITjlmN2hVM0N0RS1vTk5lVkU2SmdVdHd6c0dITEhDZjJqaG5iU3VrQ2V2Sl9zcDBqVDRsQkhMNU1yWkJZbGtxYWtQYzVUNndrVTRDVlU0XzJsR2k3Wk1jVGhuOWUzTWhFdnNtRTJEbEXSAZ8BQVVfeXFMT21GSUwtSFYtZzYxSHpsMlR2NDJuZ2dJOFNUc19qY2lkVlFENG9YbTZheTdvNjQwek1OQ2F3WlJscHl3cUtCX0NGc3c4VzUtb3ByZ2xPZ3RQSXh4Q2xyN0RNRUsyam5McXVGbVF0akJldk0yeHcwd3oyS3ZjMmloTjRiSkx1OU91Z3k2clNzLTdJVl9lb1VueWl6VjVxVldB?oc=5",
+        "domain": "dw.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T160659Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Ambazonia’s independence dreams may be fading, but Cameroon’s Anglophone conflict is far from over",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWmtxQTlZeThxaWNqYXdmNTdfdzMxVGFMaUxuZHh1OFBQOW9RX3BGbEZ5eWNxby05bW5TblgyeVNlQzlsWVdnZ0ZXVzIzMlJWZjFCQUVZalFDakY4cFU4RjZPczYtc05UOXRFeGRkaVlTbjZ5emJIN01XZ2V0ZkN1cU1oMTgzRk9zZWNKVkE1b0JNYmZoUlNUZ2JJRTVkeWJzU01FOXBodnI0Vno5Z2VBOU1kaWFhS2g5SkJIZE5ROUtUOEc0X2IwcXd3?oc=5",
-        "domain": "theconversation",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T135831Z",
+        "seendate": "20261222T083702Z",
         "source": "GoogleNews"
       },
       {
@@ -329,48 +293,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Fashion logistics 2026: Chokepoints, wage unrest and the push closer to home",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUGZERjdxSHlDQXNfYmVyWFdGajF2MlFkWXNwdmtDQ0J0R0dULXN2NHBfSDdpd2UyajJXMmxfdXlhTWpZSi1pTWJJLW1HaXdCTUF0Rkt2cDUzQXBTV3ZnUnZYOFhmOG9KdERIU1doeHBUb3RzbnJ2cXYxaDZ4RjM4UDQ2NjEybHlMUDMxaHBDQXpoS2lkN2s2S3pWMUpwbW9tTFFNREJRZ3h2X3Y0RURGMnF2dHM3TWlMWmxpdTNVaEdqRjZFTTNB?oc=5",
-        "domain": "fashionunited",
+        "title": "The Lebanese Dilemma: Pressure for Disarmament Risks Fueling Domestic Conflict",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZnBEbXRPRHgtaGlwMjZmcEw0SjFfVDhHMzd6dlpzQy1NV2QyNFBQak1TVHNRRldqQkV6QnRKTmRLUGNNak9kQzl4VzRtaHVOM3J0VlFrOUVSMTdGMWR6SVd1TGRjbHpyMERZaXplMnRsUDJVelpvbTcySDhRU2FoLTB0UUYyRjNZanRDTlNkZW5YRlZTNVQ5WlpUNk54V0ZPUGxfcEZzUGJXeWhubFRmZQ?oc=5",
+        "domain": "middleeastcouncilonglobalaffairs",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T172747Z",
+        "seendate": "20261221T103928Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Paris luxury hotels offer discounts as unrest deters tourists",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2FNSXJRX3VvZm90NEphZTlQaGFsZEZsQWlxQzN4ODdESkNfV1R5cVFnSUNjUHhDcG5FOWVWWU02TTZBMVJxSGpVZVFFZjlqWm1wcjB4WVVkY0lTc25oWHI5WVZ2UWk4dGNqWlRLazFPcFFtQjFXd2lHUVFQU2FPOVhSSDJtdGtybkRVaHVta205bnljdTY2WGRzelhaN09iempDUmVaLUFMS09ZanFpbTIxNkFrS3hMU3NB?oc=5",
-        "domain": "reuters",
+        "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZjdKelE2MVM1UjhuNmM0ZVc5LXNNSFFhTXZGbW45SmJjellJTmtUQlNtQWtZcmpPZzA4NmZjU3pNbE4zX1MtcXdpUV9WMkVnN1hmaEppRVhUOTdUbXVXUEhNTVNxcGdhelVXWFV4NHdMTGpnNmFNN3pkdGJtczRFbnpaUDBNMjJOaXoyNWdrWDdwMTVFRTdwZFBwbmpKRmVXblFnaUFn0gGrAUFVX3lxTE9qZWVFWWJWSHItMC1WQjZ0RDE2eHZSWUgzakNRdkgzZzBqTl9DRDlKWDg4Q0U0YW5kU2hGcnlzcF91dF9TY0hteGNQTUlTdkEtNzFEUGtrdURXSmVBb20wX1JtZ1FHU0tBYl9ERHZ4Zzh6ejlaV080YlpVT0EyWkhEMW1iVW1KcnpJYzJ1NzNBMGN4TFVqaU9tdUJMU1ZKeHdEblJES01Fd0RIUQ?oc=5",
+        "domain": "aljazeera",
         "language": "",
         "tone": 0,
-        "seendate": "20261218T125143Z",
+        "seendate": "20261221T235041Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Report: Two Iranians and militia commander killed in US strike in Iraq",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56LTdfT1UwMEFEVTlIYlZ3QUFieFhraHJvRGlhb3pjOHBTRnJWWVhmaEM0bWwtRW1FOXFPLW9RLUhTRlUtakFDWnBweHk5WTBkd053am5Qd3BQZw?oc=5",
-        "domain": "israelnationalnews",
+        "title": "Four Conflict-Zone Cases Show Gaps in Cancer Care",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ra1ZWVE9WUVFfVlREbGJ4eHIwdXpaM1hyZXlueGNOelJ1b2dCTUdmNVpfWFY5LXdJM1NjaVJNQjN5TjVBNWZoWVpHZ1c2VTBLcHB0R3h6VFQtUFpKX0RpbXZuM0dtWWdLa3VLNHRibjU2YWtialdtMkt2T0VncWM?oc=5",
+        "domain": "bioengineer.org",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T164300Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UN food agency scales up efforts to prevent famine in South Sudan",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0tyakRFZFJtM2ZoZmE1X2w2Wkhra0pRczFKcERLcVMwbE9oWWhCY1Z3UXdHamlITjlmN2hVM0N0RS1vTk5lVkU2SmdVdHd6c0dITEhDZjJqaG5iU3VrQ2V2Sl9zcDBqVDRsQkhMNU1yWkJZbGtxYWtQYzVUNndrVTRDVlU0XzJsR2k3Wk1jVGhuOWUzTWhFdnNtRTJEbEXSAZ8BQVVfeXFMT21GSUwtSFYtZzYxSHpsMlR2NDJuZ2dJOFNUc19qY2lkVlFENG9YbTZheTdvNjQwek1OQ2F3WlJscHl3cUtCX0NGc3c4VzUtb3ByZ2xPZ3RQSXh4Q2xyN0RNRUsyam5McXVGbVF0akJldk0yeHcwd3oyS3ZjMmloTjRiSkx1OU91Z3k2clNzLTdJVl9lb1VueWl6VjVxVldB?oc=5",
-        "domain": "dw.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T213710Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "U.S. Reissues Level 3 Travel Warning Due to ‘Terrorism, Armed Conflict’",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDBnVndwdWhMRk8wekswa3kxNGNya1FVRDZONWNpdndOLWRLMkxZTjZUbzJjaE8yZEw0Q3daeEZ6QTZzZVJVT2FhQjEwOFlQSzFzNDdzWXY0VFdQeUhYLUNuQVdob09LWk45NGd0dW4wR00zVHBmcVVaMms5ZFoxOFAtQVRSNllrWnIybVN1VUFYbk1QcEU4bUl6Q0Vqb3MxSW5RdQ?oc=5",
-        "domain": "mensjournal",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T212839Z",
+        "seendate": "20261222T071633Z",
         "source": "GoogleNews"
       },
       {
@@ -383,93 +329,57 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Today in History: January 2, militia occupies wildlife refuge in Oregon",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDg4d1cxY0ZTWG14TWJ5TXVmYjl2V2RlMmxSa24wWmpsVF9ZNGRFUTBOX1pUOVpJd1NWbVExSVUzVUVGTXFTU1BkTWk3TlQ3S2o1MmVpaXBoanpPbXhLUVRweHNHVENqd1ZfcVZiYXFxMVNfcjRXdUMySVN2QU4wUC0yVkg0ZUg1OXo1cFh2X0Q3dnZUWmk0N2hwUQ?oc=5",
-        "domain": "news-times",
+        "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFQLWdfYnNaSUVXRU9WYUF0YnpNbkF2NWVwX0t6dUNfSXJJazFCQmVsY0RSSGlidlpJZlhMcDRGNE1XWEwyUVYxZXJ2NkVmVFlLWEpYYTBjZjRxQ1duRXY5M3hnNHY5SEw3VTl2REtvaXdaVkZZdzJ6cWFrbUR3dGRlaDJtUDFYaU9wYjJUbm51MXA2UFR5LTZwekJCeFM0RGQyaUlCbnBrQkZpZDlHSXlJWQ?oc=5",
+        "domain": "al-monitor",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T210901Z",
+        "seendate": "20261221T181055Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Iran's economic crisis could destabilize regime, trigger renewed conflict, expert warns",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FTDVRa211ZldzQk9JUmxtUDVlZHE0bGNJOEM0dlpybTFhajdhYWM4Y1V2dWVOeTRLTGR0dUh0OURxNWREZ0RULUNDZloyR3FEb1JuOUROYnNfcmVLenE5TjJKdnRqcXJmR3c?oc=5",
-        "domain": "thejerusalempost",
+        "title": "Iran Army Chief: Iran Overcame Critical Phase of Conflict",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSkJpbE9SaDktdU0waG9uNkw4WjZQa0Q4WDVmQWtkSlVNNVd2QkpSNkNZeDQxdkNXQTFtZjRvT3BrNkRJUUxaTm9ZV09BUFI4M1J1ZkpLcko4Wl9yOGhuNWdXM1dIRHpkYnQ2VS1rSnR4QUcza0tnUkFYaGljelhoeVBR?oc=5",
+        "domain": "wananewsagency",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T202231Z",
+        "seendate": "20261222T092823Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Iran warns US troops will face greater risks if conflict resumes",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTV80c3dIWWY2d0Q3OXRub29uMFhEVmhjQ2tnb0FtUDRrb0dYZXRuR1hFSVFONjE1MHhPaFVMYUtRcnN2YzNxNWJ5TlVPU1hLd2NpdkpsWFdrTlMyYUI2OURVWVh0WVFXbXJjOUNnRjA0VG9IN21fcktmUXBhdjFzOW5rREx1a0lESmROMHF3S3FFSnhWZUdQZTVxdzhSLS11ZlpDdWQxUktyM2NNajdNNUlQQVVpaFk?oc=5",
-        "domain": "anadoluajans",
+        "title": "The Outer War: How Sudan’s Conflict Became a Regional System",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUR5RGJCZGs1NDByWlJGSEoyZVIzWGt6RlFZdndPMGV0QWRBVTJ3OTlCYndWd3piSHpZcHZ0RWNDZnd2ZFlGUDloTjFUS3U4anRZa1dIUjJ2aGV5aF9adEdES0pyeHA5U05pRHI0NVJxRWNBU3h2ak9qQlMycGc0Q2E2cnFmdmV5ZndnTlJ1aVFVM0h1anNRLXAzRQ?oc=5",
+        "domain": "geopoliticalmonitor",
         "language": "",
         "tone": 0,
-        "seendate": "20261219T155535Z",
+        "seendate": "20261221T153849Z",
         "source": "GoogleNews"
       },
       {
-        "title": "US strikes Iranian targets in Iraq, reports say; militia commander and two Iranians said killed",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PRnB5UWdkNkZGZS1PN1lfak5TdVBYaU4yeDVmb1JlRzN0ZURRUFpvZmpsM20xMExYaVp0N2s1YmRrWlFKVTRLUXpXUTQ0b2QwLXRmNXhn?oc=5",
-        "domain": "ynetnews",
+        "title": "Israel’s new government faces unrest ahead of Trump-Eisenkot meeting",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52YWJJMEgtR29sWU54QWxBYnBDS2VfaVAyYjJta0pEdWJWQm5nSHd2S3d3MnByaGE5SnIyYXV3NGRUMWFFX0lFdGFheGctR0tuUTBOXzgwaUFrNGs?oc=5",
+        "domain": "foxbusiness",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T175722Z",
+        "seendate": "20261221T234312Z",
         "source": "GoogleNews"
       },
       {
-        "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY2lDMGxrNDV2NWtUY25kN1lQNUNIcExpV3M0RWhWM25jZ1pmRjZ2TUQ2NndLZ2txZUEyN003ZS15S2hidXhoSmZHTTZIQ1BwMnBYTjQ4Ul8weF9JdUFxVDgxTjIxRHRLNEdXT3lweW1xTjh2QjZwYVhFQWFPRDNFUnpPaUl5VHpGa283ZEFjd3RJVjRQMEpCdzJ2UXl4eVMwOGx4Q3R6Uks0dG4yeDFHWtIBtgFBVV95cUxOQWdiYUFUUFRqekFJakY1dGFxRTlla0sxTVVRbDRqdjFvSjFSZE5hS19MU1VzcnJYS0g2VThMWS00R3FOaG83WFFqZ3BhZC1rVlNYRUltazgwX0JCZXJ5dU9KanJHR3N6OXA5QVcyX01CdkJqay1TY01BWjlVWWhTZGd3LVN6amRBT293ZklVTUFMT082bFZabmhxNUJ4bnNyTmRYZ25hR2ZJbVVuOVBrczdlb3h3dw?oc=5",
-        "domain": "aljazeera",
+        "title": "U.S. Reissues Level 3 Travel Warning Due to ‘Terrorism, Armed Conflict’",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDBnVndwdWhMRk8wekswa3kxNGNya1FVRDZONWNpdndOLWRLMkxZTjZUbzJjaE8yZEw0Q3daeEZ6QTZzZVJVT2FhQjEwOFlQSzFzNDdzWXY0VFdQeUhYLUNuQVdob09LWk45NGd0dW4wR00zVHBmcVVaMms5ZFoxOFAtQVRSNllrWnIybVN1VUFYbk1QcEU4bUl6Q0Vqb3MxSW5RdQ?oc=5",
+        "domain": "mensjournal",
         "language": "",
         "tone": 0,
-        "seendate": "20261218T155233Z",
+        "seendate": "20261221T212839Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Rubio: US No Closer to Ending Conflict with Iran",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTlTb0xTbzV5VWhSYTc3bUZaU3FHdmt2d1pvNTN4enZDMVkzelJKVUFaUEplRUhuUFpxMUNleEVGbEpkRW5PdmMtLWhMczFLdzRhXzZVOEEtS3o1M3F0LXZxOGkxMHA5d01LT3J6S0N0SmhYbFhUdi1SOUYtcHhsR2RpSXNnY3M?oc=5",
-        "domain": "asharqal-awsatenglish",
+        "title": "How a Dubai vertical farm held steady through the US-Iran conflict",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcUQwcGdadGFFM21sYXVNQ2NrbktxZ1FqVWVCMkNOSWVQMjRRNG9zVkRrVGVrdXFiQUk2ajVNZW5kaUhyX291UUpKaFZha0p2bnlkem9ncThac01LNEdRa29pWGpKTHlka2ZtMTgyVm9qZWd2X0d6M1pxc0RfOVJIaFhHVUYzb05HUm1QTUF6ak55ZUhKSGZ6WFd6X0w5RlJNMld3dGFqLTJDZUNOc2FicA?oc=5",
+        "domain": "floraldaily",
         "language": "",
         "tone": 0,
-        "seendate": "20261221T081130Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Who’s in the wrong? 🤔",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUzhiTG5zV0c5R2dXcFM1WUcwTWtmSGYwYWhQd1dLZ0wwTGd2a3p3OGhmYlk4TDdPLXRIaHZpWEdmUVBONm9Rc2xTdENCRTBWUV9IZkkyNkx3UDc4Ymx1T2N6UjE5Zm8zaVoyaGttWnJvaU8wcWFtenNhbDUzZDk0YmhTUWlCZEhvMUo2TkxLWQ?oc=5",
-        "domain": "facebook",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T185328Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Hezbollah is setting Beirut ablaze, but it's a sign of weakness",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WSDMxVzlhWGQ3WUtlOTNmbW4wNi1Xa1Bia0cyQ1p6RUhlcjZFQkt0TUtmMXhjcWZXMU1ROXRhWXc3T2RZdDZKaWs2UHdiYVE3VDJpLVNpS29EOFRvczh0VXMzWm1mbnZDTjV0eWw2Vjg?oc=5",
-        "domain": "ynetnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T121422Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US forces behind Iraq strike that killed Iran-backed militia commander: Official",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTFJOOUhkNUU4UkdfRV8yM0VMQ1A1NGJDTjB1RnNNMVp5Y29MR2ZUVjRDWC1BYWl6eEp1MU1xTzM3OXNrYUZTcTdrbjhxeEV5NndmVUlUYjhZb3NfcDh1NkpMQkpfQmdpdWZ0OFJydnJkb0FqRGY3akV4UFJ0R01kWFVjY2oxc0gxTWFPaFQxUzZaNEEwQlVtS3VIVnU4cm96NTNhVkQ5aGpGQ2Q1SE9wRmNrRkR1M1Z2WUs2X1RxZ0Z4MDdqQTVnbUJlaHTSAdIBQVVfeXFMTmlxR2JMamgwUUJwaVU4aU1nazhyekphUFhMMW04NTVCM1MxNlFBSGFmdVhzSXFLVjNBMWwtWE5mSDRlZDk1VVEwaEgwR3R4d2Jzc2VVOEFOSDJPek9EOV9BMkVVV2tkMkxPSllidElRSzhTWjFZOV9pUmpuSXVDTjBCYVA5MU1IdDN6OFJ6WXlPcTNwRkhJeXFFcmcyc1pIcFVZUHFtekxkM3dKUHNFb2FjZ2JOWWhSYXVmU2ZIX0FST3JXdEhsQktwdFBNQXRuOHhB?oc=5",
-        "domain": "alarabiyaenglish",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261221T170700Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-        "domain": "reuters",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261219T101500Z",
+        "seendate": "20261222T134241Z",
         "source": "GoogleNews"
       },
       {
@@ -482,12 +392,102 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS01RSWR3cjBpM3FoSGhzUjNVUndwMzlFN2RGanVBUVl1WUtCODdLdmJ5NkVnUGt6RVpPZzhvQk5xNHFXZVl4VkpBSU5pWkJkdnI5UVVEZlc4LURBY2xKM19YT1MwSGxFZVlyMjJHdHNJN2hBc3RhYkdvZ2ZDZkxKYWVielFJdXNONE9VVExpVFR1Y1lkU0N5ZnJtQ2ZxeHlGQzNoQ0o0ek9vR1Fhc1Ew0gG0AUFVX3lxTE51alNvVGdQZmppUW5YNkR4LWVBWUcwZU9abjdGNnlKVHVtNXlKcVJKM0pyM1QwVENtY1dQODBYcl82SnpJWTQzN1NZUlM4UWJaZ0tPWXVISG5yTGFGY2VWR1lvb0steWZxZDJTeWhJUzZJWlp4eXdqdzJSN2xGY1M4WlFNTWNIYUhkY0drY1BSWnZoeHFvOE1MQ2NnWnlhVVlyNWMycjc5S3VtUVdlYUY0bWlqUA?oc=5",
+        "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlRkSUM1a0YyU2hUS2xJNUlsbHFodzlRM2k3SEZ6QkJYR1hGWWRJS29hdlN4cTJoS09STzJhQmQxY2Z4QlhtUUloN2dVZElFWkRJVkpzOE5WRUlQUnRWa2tIeWJoT0ZLQmlOVi1OSmRrbldnaFV4aER1OVdJUVgta3RYZW1PaUhES3ZHak1hUjlLaXVDblNNZkVHNS1uODFzUEIzcUEtajDSAa4BQVVfeXFMTXFET2hUNUNMcDNCSnpvWWJWQ1ZkWkYtUXVJbkw1Nm0xdmpLdWtQUTBhZE9pcGpiNWFMNTgzanZ1RFUtdDhTTjdXYUpzS2hveV9UWXp6RHNmamd2dVJXREhoMWlNNjBCMUVpOGRGcmpDOFJjVVpzOUpLTHBEWWswOFlvS0NtXzBsdllabXpzTDJaR0pQc01Hcld3RHFxWXZCanVscjVtY3Job1lTV0NR?oc=5",
         "domain": "aljazeera",
         "language": "",
         "tone": 0,
-        "seendate": "20261218T210926Z",
+        "seendate": "20261222T022014Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "'This regional conflict is a dead end,' French president says in Lebanon",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbUtKNGN2NWpDYUNQV0RUX2JrcnM0WFBOd1dCQ3pNNW11Mk9EYkZ0RmNsNmdFNlVLcjFsMWdhNmF5dWNvMm1TLVJ0NHNQcHIzTEwtR1dOMmRpSTJZN0FIZVAzY09OVHBjZUxzanIzZ29ObHdsY1oyQnhmUTZUNjhoWW15MDl6Q01yRVkwU2hxdldXV1VZLXBSeUJFU3NZREs0UmdYSG81Y3N6dlJUaGc?oc=5",
+        "domain": "anadoluajans",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T202645Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U.S. strikes Iranian-backed militia in Iraq: Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbnBtdnRLX2VEdVdwSlBVaU43TnBtck5YVGZ2WGMxNXVRMHNkdG9CMkVVU0hoX2gyQTRMcTNJSEIyRi1Pc0pwLVVGU2dYczllSGdmaklMM1NPeENXaldzWHZaemxmWW5mTHQ0UjllSVp0b25aQzVPdFRWNHBVczdzenozNUdPT2txZzEtWkRQUlFSbzZqOVVvd1lGd3hjcmZSUFE5a2dhcGxub00zTlZF?oc=5",
+        "domain": "news.google.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T090400Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "As Conflict Persists, Buyers Rethink Gulf Approach",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRpWk5uVmZUUEFwRUhOd2RuTzAtbVYwcVJWc29NWXdsb21PVjJxWmpjM0tyNXdNRkZZelg1NkJyNHdLT2FHOGMwYW1Fa0g1S1RhcVV4bUw2NEg1X0V2RGlvaWRhbXY4bEJFOHhLTlZrZzhEUW1hb2lxb2E4el9rVTEtSVltM09mZm1WbVR4UUtoNFpTMW9Td3dvaHQwdw?oc=5",
+        "domain": "btnbusinesstravelnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T193313Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iranian militia condemns US attack on vehicle in southern Iraq",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zMWR1UW1LbENqSkRjUTlzak9zV3dWbGV4dE1QRGtFS3VDYWNQNUNvV2E0dmY5djhrSzVjbndrXzM2a3BwalFUQWRMWV9RSWNETUlfYVVlbkZtSFJn?oc=5",
+        "domain": "thejerusalempost",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T012524Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Qatar’s New Quadrennial Finds Hope Amid Conflict",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZjhjMXVjcFBHMDVtQ0s5UmtZNnl5NDhRSEl3NkdWY0YyRnBMbm4tNHkzSFRoeGN6MGFRNUlQMkFLRDBGR0hTN25hLXBFeC1IUUFBdEhvNzdJMklhMHFpZ2ppdXdTaUxWcXdUVDdn0gF2QVVfeXFMTW1rZXZ4bHh4TERqbHBITFl6YVpDTkNKb201VzJwQ256cWw4N2VwS0pGUkp2ZFVuc2JkZUxtTkJkWG9xcExlWVNhVkh2cFFMX2ptRURmTkloMC1uVk5sVklmVW4zR3FCdTFwRmpDaEJudzdnVzE4QQ?oc=5",
+        "domain": "artnetnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T182004Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Is Saudi Arabia losing its appeal as a regional business hub amid escalating conflict?",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXA0S2FoeXpYaGw3cXFPVG4zNDZ3OUxEZnd2S25nMWZPRGhZQWUtQ0JtTzFYMERCczRYOTNOaXFhOHVCcmd6d01XcE95QS1ObnBiZ2lOSGpZUVNpN09hWnlxQ0hVOXJ4dTRsd3FrV0U5azJldl9SOVlzTm1fNE1Ga1pULXZnWFZiT05PcGllNm41cVpzdm9XbC02dmVGaDE4NGJ3WEVOcw?oc=5",
+        "domain": "cnbc",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T062926Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The world is failing to protect children in conflict zones, warns education expert",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOejg2dTBvYkptT1ZUODJXRmFDYTdzZEVaUlVPWGhwZ0paaEtQbExmNDQ0a1FWVXRJSDZ3ZnVwQ1NaZXpIQkQ3Smh3WWYzZnVUNUZkdnpUMko1bnRlMUdmWEZOMGgxMGZ1cnJkRzRmUXJKV3lPbjJLYWFZSGtqcS1xYWpFeDlpMEQ0UHkwNVh2NDhNaGRTU0NEbm1yekp2bjBQa1ZKMEJDQ2tnSkxOOFVuRjByRVNWc0x5?oc=5",
+        "domain": "euronews.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T134417Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMzVHQ3NfemVMeGxLcjZaYlh1VTBERkdpak9aSjFGenVVT2FTcEhKVzJMWFhOYnk4SHQ4VENNVzZSdEVxbGZNMlVTOVJJbWwtSXV5OFU3NjRmMU9jOU4zM0NBWldVb3VOOWVRWVFHanJQZERMLVB0ejVzRHNSWnZRQjJGSUNFS1dsRks0cTZ0Q1FJTUJtdEhJVkkxY3JxMmd4YmtSa1Z30gGrAUFVX3lxTE9DTlA2dFhOTzNWWlM4TGFTT0xib3NlWnQ1TFZTZTJDS1ZFU3lPSEp3RHRLNlNJMUtkZk0zZkx4RHN0azlleHJtcmNhZFNWUUVNQkFWUHBCNy1SR285aGgzc1ZQWFNpOTNKNW5aWExURkNNYkZMdmFMQTl6UzVJWnNvTXpEWW8xUmU0Q1pwZlBGNUdPaUQyR29xcVdnQnNoZldPV0xTdTdZcDFXOA?oc=5",
+        "domain": "aljazeera",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T235513Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Labor unrest in Cambridge isn’t random",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2aEVWcTMwVV8zaVdxVzcxemRWSTFIa1hGZUk4dXNkYkw2SE5QTGg5UGZMM19xQXI4SnVZYm52aHZzT2F5X2F5VDFnbDJVMV9rMWdnbHh6OER5SmFJYjB0a1dhZGc3S3pCU0pDMnZkLWh2X3Vq?oc=5",
+        "domain": "cambridgeday",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T120000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Liberman, Golan call wave of anti-government violence ‘Netanyahu intifada,’ say ex-PM wants bloodshed",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWU9NQkRkV21pNkFYdEJvak5JTmFkYmE0UG9xelc1UXhuVnZxMEttVHdsY3Q2M01MWHB5SWoxUjZVbi13OGFIN1Y0YVFMREhCdi1CNUd0OUtiaEdmdlVabFFYMmpoTDh4Vi1lRFN3SkZ6MnJiaXhQMVBJVkRjVURlSW1xOTNiQnRoQlAzUUlqdEpZbHU3ZVp0Qk5aV3pKWTJCTFFlT3FyTlRMcW9SS0NF0gG0AUFVX3lxTFB4ZjRCMlFRQnBhaU4zU25jVjVyd3ppTFpnbDB6akdlSXgyY1VkWkhyS1o3TXFDWWVyV1k4S2hielZ5ZVduUGk5RDYza3FFSjRxb2hyTU5zYmtrY2wwNFd4emt2SWZnQVZqUUxoV0ZRbE9uZW9uOF9NdGF3UmtVRkI3MTRsVXVOeFJneGd6U19aY3RuczRJc2FEZHB2d2dRTDUzZFJfbDYzWFVaMlhRTEFXeFNNVw?oc=5",
+        "domain": "thetimesofisrael",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261221T172800Z",
         "source": "GoogleNews"
       }
     ],
@@ -499,6 +499,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20251113T214528Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Secretary General to meet the President of Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUHJmWFdlSDFCU202cG1adGJGRF9Zb2E2ZWxyQm9JUTMyajRfRkhmUHZ1aFZqcWtvRHRTX29zVXNoVmhzLVlSOWRHX2k1dlJKU0pSekFYNDRZdkpnZWRjeXJGRldueFl1NnV2RlhWY0VmcGdiN3NnZFd6blNyQmx3NmtQb2RNcEFyLTNjeTBoSk1XOEZteWc2bk9scDlpUElmTzRrUUlIREtBbVBkODg4ZnFXRF9IMjJPT3RaS1FVaklyOEh2TVdxV2ZR?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261217T012607Z",
         "source": "GoogleNews"
       },
       {
@@ -520,15 +529,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "NATO Secretary General to meet the President of Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUHJmWFdlSDFCU202cG1adGJGRF9Zb2E2ZWxyQm9JUTMyajRfRkhmUHZ1aFZqcWtvRHRTX29zVXNoVmhzLVlSOWRHX2k1dlJKU0pSekFYNDRZdkpnZWRjeXJGRldueFl1NnV2RlhWY0VmcGdiN3NnZFd6blNyQmx3NmtQb2RNcEFyLTNjeTBoSk1XOEZteWc2bk9scDlpUElmTzRrUUlIREtBbVBkODg4ZnFXRF9IMjJPT3RaS1FVaklyOEh2TVdxV2ZR?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261217T012607Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "NATO and EU discuss Russia’s hostile actions",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTV8yNGVnRzdnLXBneFJpM2dsUkNrcE9uSlRVaWpfZVVQeWxnVlNiMTkxYUlTYnAzTVdtVExPTFhlN3FhZEZ1RnVHRXdicUR2VTNqeVpDaGhOSV9ORjlaa016eHNjbmJUNmhVa0ZNTmVqd28xeF9remF5aG1aa0hZME1lM2NNVURmejBxNXVRTTJzU0VfbE5sbFpZRVc0RlJ6OFZwZ1ZXMlIzZGlv?oc=5",
         "domain": "northatlantictreatyorganizationnato",
@@ -538,21 +538,21 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Croatia to host the next meeting of NATO Ministers of Foreign Affairs",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORl83UzZseEsxaW9mMVRiMFN2TzNNT0tkWlB6VzZ0cVdQX1ZsTWdUTGNWdkNFWjVrSEo1Zm5PMkdLODg0anhXNGI5OFFmOV85LWNPRjNhWHMzNzBJbFVZOVZsUVFWTTRrQ29zWkYtdHFUaWdnN0RoNFpETEVRT1F5bDBJbTVCUG9uc0F4ZTVoZlAtbUtxX2pjaVV3c2VfWnhRV3J1allQTXRCMTJDcWZad21TbEhadkR3cjRBeGJod1pWdUEzZmRJRkJHYlYtRTQ?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261216T090450Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Italian Air Force trains special forces and 5th-generation jets for NATO Agile Combat Employment",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGFqMU9IYXE3TXhvZG9WZ21MMjctemlvWnYtbERUc0l6c3hlWFBaMlpCTGcyUjVJZVFka2MyX1M5OUlEZm9FQXFUQ2plWE45dE5OS05hYTNzLUV2WHYwOTlGRS1YUndEcEJMZHp0cmltR24yLVM1WUVncTFnWjB2MmEteWstcWY1cnBNbEFWNnd1bFJsZnNZQWdFQ1lBNDZHd0xSYnVHSVZFTEhTUkpyYTBRVjRBX2JycThEb2s1MFFKRWJRUzlF?oc=5",
         "domain": "ac.nato.int",
         "language": "",
         "tone": 0,
         "seendate": "20261215T111136Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "NATO Secretary General visits Hungary",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXVOMU1CbjlfZ3VIT19va3ZMeEJFZ2FLMTNwMmZoSEZ0emVIZV9LSTQ1UkFCd2V3RFpaQVRlYTZBVlRlekR0VzNXMF9Sd0pIbkRkM285OVpTUXRld2QybXZSRlVVeF9NSDRzUFVHeFlleVBZLUZMazcydHpPYW1PUDYxWmpsVlo3cG5WaGlIRDhYR0Y1cjNLU1hYaW90YTAxRkZzSA?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T125513Z",
         "source": "GoogleNews"
       },
       {
@@ -916,6 +916,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "KFOR K9 Teams enhance operational readiness through Veterinary Evacuation Exercise",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSjR1TnhJazRMNXlSSW5aZFIzZU9uRWhqaTlxUDdyekVsTlBOazFxazA0c3g1TlhrSFNpU205WW82SzN6NUZuSW1uaFZqTmpFdVo4X2xmZDNUN3dnYk9tZ015U0wwZGhnVS1zZkUtVkhJeWhsN1RDLUNUdU5JUGtYWV9YbW1sTExDLWRvOVJGQjQ3bmFYdVNMMHY5Y1AwckxpRUM2djRJdGtOT3Z0X3BaaDVGblRwSV9valFMNUVvZXVibU9xaWJhYS0tak5ZcnpzNUZEd3BTaENDUUtrQmc?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261023T070000Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "NATO JFC NORFOLK | Neptune Strike 26-4 demonstrates NATO multi-domain capabilities across the Alliance",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX0NWdG1sZFZrREFZa2NLRy1wOG1UZDl6VEY3cm84Q0FiNVY4UmMwTzFRMmczMnhPNDZVN1c4ZjNaVlRJRHhYQjd3clo4SmVRZUJITFZrX0FpWUZTT1h6d1h6WGtoM0dqZ1JUT21JSm1xNC1CZk5OSS1pRXNaUHhFdzI4dGs5MGdaeFlHdExvcE1YUFMwQmVmY1FQa2p2azBPWFpnZ3UwZnlhcENtQ3ZCSG1LNlVkazF2STd1eEFzSklLanlxTlE?oc=5",
         "domain": "shape.nato.int",
@@ -997,21 +1006,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Vice Admiral Ollie Lewis assumes duties as Deputy Commander of NATO JFC Norfolk",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMEhvTVEzWWM2MlF2Wm5jWW16M25uZUY1X3ZRUDJPbkFpbUs2OE5CNmEzc05zdkZCVGc3TUZnZVNTaXUyM1FUdFdEWXZiVzVpamVlcmZQRlM2M3k1bGpJUWlnMk5hQTViQ1J5LWNwcUgtNDRFRjZiRE1kWE41NDhlbHFpSUFCekpkVWh0a3dqZmRqUHdfTjh5V1QxNzlkTFktNGI4NEhEM1duUjVLUUpTU0dTSkRyS2FXMURMNlUxZkhpWTh1?oc=5",
-        "domain": "natojfcnorfolk",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261215T080000Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "STRIKFORNATO welcomes Rear Adm. Thomas T. Bodine as Chief of Staff",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZUdwcXR6N0RON0dYMmJlYVliQWVrSTRZeXViVEZNNjcyOVNSSjZSV1FRSFdDNm92UnpYcGQ1Unp1UGZ1cEZZSDYxQ2JFQXNpZUJHeHB6dVNkNGRMX3hyOFpkamVqYW1SZTFZZUs4TFVmcktzU2h1RUxWbXhjS3doYXcxOUhLcFYtTEdZdThjblBrLXRScVVaUDRUYjVkaFgxVUNxbzRjcm50cmlZTk0wV3RlMDZyQUFQ?oc=5",
         "domain": "sfn.nato.int",
         "language": "",
         "tone": 0,
         "seendate": "20261009T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Vice Admiral Ollie Lewis assumes duties as Deputy Commander of NATO JFC Norfolk",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMEhvTVEzWWM2MlF2Wm5jWW16M25uZUY1X3ZRUDJPbkFpbUs2OE5CNmEzc05zdkZCVGc3TUZnZVNTaXUyM1FUdFdEWXZiVzVpamVlcmZQRlM2M3k1bGpJUWlnMk5hQTViQ1J5LWNwcUgtNDRFRjZiRE1kWE41NDhlbHFpSUFCekpkVWh0a3dqZmRqUHdfTjh5V1QxNzlkTFktNGI4NEhEM1duUjVLUUpTU0dTSkRyS2FXMURMNlUxZkhpWTh1?oc=5",
+        "domain": "natojfcnorfolk",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261215T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -1042,12 +1051,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "KFOR Completes Multinational Exercise “Drawn Sabre” at Camp Sparta",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSW84Mk1GejVqUmtzdzA4OEp3RUNLYjVVTjNrdEV1YU1kaW1yRDNuU2g3bjdYczdpeUdxZk9TdTBDY2FYRFBrenJxRWlFODlaSGpnNkw3MVhfemV4Xzh2eXMxYXlhRnpHRHhUYkVIY242bVoweTBwRlNEekh1UzhKNXo4czIyM2VBZG5jenI1bnhsQl9sUFVBRC1tczkwaUJydFZ1N2VpakM3RnFCS0VXTkNUR3VjallKRDVWeFpHTlp5eUJMWkE?oc=5",
-        "domain": "jfcnaples.nato.int",
+        "title": "Welcome to The Three Swords, Issue 42",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51Q3E1LTlvNjZmOXFMZkZHb1VJcnFhUVRuZUZOSTNjV1FyQjdCTng0a3RYbUpzQjFSM2lLZ3kwcVFyNU02TGU5X0l5TU1yZ3dpWXdOTlVZU1VlMklCWjFz?oc=5",
+        "domain": "jointwarfarecentre",
         "language": "",
         "tone": 0,
-        "seendate": "20261117T080000Z",
+        "seendate": "20261216T233130Z",
         "source": "GoogleNews"
       },
       {
@@ -1078,6 +1087,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "KFOR Completes Multinational Exercise “Drawn Sabre” at Camp Sparta",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSW84Mk1GejVqUmtzdzA4OEp3RUNLYjVVTjNrdEV1YU1kaW1yRDNuU2g3bjdYczdpeUdxZk9TdTBDY2FYRFBrenJxRWlFODlaSGpnNkw3MVhfemV4Xzh2eXMxYXlhRnpHRHhUYkVIY242bVoweTBwRlNEekh1UzhKNXo4czIyM2VBZG5jenI1bnhsQl9sUFVBRC1tczkwaUJydFZ1N2VpakM3RnFCS0VXTkNUR3VjallKRDVWeFpHTlp5eUJMWkE?oc=5",
+        "domain": "jfcnaples.nato.int",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261117T080000Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "JFC Norfolk briefs 149th NATO Defense College Senior Course Delegation during visit to Norfolk",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUDZKb1NYNmdHYl9ERWNxb3BhU0xCenBVV0Z2eTA2UEl1MmxPMHpXN2U3SGtuWUtydGp4N3J6SzhfbmRFM3ZneE9OZk85TGZtaU1ob01naDhNY0hwRzFYbUtYUWZkTjktS3pWb0c0U1FmanpmQ0JMeVJsRXF1T19oMHBIc3JBb0tWR3hJdm4xNXVORFR5a2RfSExuUDZfNm5OaDJDZFNhZXFVcjZnZzlPZU1PXzd4NFVtdGhQX21JY1FDNl9OTmQwaHB3dDJsX2M4Rmc?oc=5",
         "domain": "natojfcnorfolk",
@@ -1093,15 +1111,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261019T162358Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "1986",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0zZHZ1YllpYVBNbDZDU3RIeTNRM09yazNySFdxTDBOUHNLQWx6WFd2YmEySVNTUndic0RDRjl4ckpHSTB4?oc=5",
-        "domain": "natoarchives",
-        "language": "",
-        "tone": 0,
-        "seendate": "20190419T031506Z",
         "source": "GoogleNews"
       },
       {
@@ -1246,15 +1255,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261201T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "AIRCOM and LANDCOM advance air-land integration, support NATO Air Defence framework",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUp4V1REMUZzSktONlpYZzgwRnF1V1poOGYtT1NJeWUtOHhITEZSTjdVeDUwZGN2bS03QVdqR0NBMHBKb0M5TnlrV294TUh1MFRVd01lQ0w4bFFWYTVfdVpvRjRrMkp3TmQwS244alNrNXoxVlFtSmhmWi00SEFiYzh1M2IxNS1hYl9Vd1BIUnVqSDFBUkdWZWxQSnV6Nk9NajZGRkVfV0dwS1hKNkNQb0dlbkVYeE9XTVAxWk1iUjBZbGdqaWdkT0I0RVc?oc=5",
-        "domain": "lc.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20260923T070000Z",
         "source": "GoogleNews"
       },
       {
@@ -1479,39 +1479,57 @@
   "entities": [],
   "events": [
     {
-      "title": "U.S. forces launch strike in Iraq against Iran-backed militia, official says",
+      "title": "Revolutionary Guards, Iraq militia commander killed in Iraq attack, regional officials and Iranian media say",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTXVOLVdDd0R5OEpCNmRLaUctaElzdUc2RkZ1Y2UxaERyNXRNZDFHWXhKZTBVOEtqRTRqVHpSbjF3SThSMG1tX21UU1p5emtTeHNUeGZLQzh2U0hVU3Z2WktBM1YxYXkyZnRBYUMwbGdLeEVVUldQbEZWMmY0akJVclVqZENET29rTEktSkxoWlc0b0h2VTBkUzYwaW5LRXRQTmdJMElDc0RiR1laS1lfd0ZWMmc3VFR3MjdRNmtWMHA5cE9i?oc=5",
+      "domain": "al-monitor",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261222T121222Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "U.S. forces launch strike in Iraq against Iranian-backed militia, official says",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakNRU2wzTnlsSFhFcmtXU1pMaTNsUy1GZmJsVmwxY0pHVUNzLWpPVUZoWFNpWEFveFMybzlRU3VyNUtxR1JxYUZvNWRrYTVKVkhNWDU2dlU0U2NGUmQ4NkJWSUdNQVpuRlRxRVY0Qm5nYlJFbE9SVkJ0LWRuX2UwRVlHZWZLQms0M2I2eE05ejBOOUpQbnYwNlFyYU5aajI5X1NubE1pdmU4aGEyVzVXWlZ0VTV3anZQQzJV?oc=5",
       "domain": "thewashingtonpost",
       "language": "",
       "tone": 0,
-      "seendate": "20261221T234217Z",
+      "seendate": "20261222T030908Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Zaidi’s Order for Iran-Backed Militia Brigades To Disband Will Only Be as Strong as Its Enforcement",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnhPNlUwak10MThNRnBGZkM2WTJ5V0RqTkt5QTdqdUdBa0VaTHFzRE1BU20xbHVVREVpNS10VWZiYjZVQnkxVWR2VTlyYXViTFlNcE91eU5QMTlxRms3QjNZM2puWjNUWU9NNzBfRVBXN1Y3OGtQNDJFUjUwUGtDallPYnY5ZDh0aTBnYnNfV2VUV2E1VGZiRmpqaWh2RWY2SV9tOUxKalJzRXRESGNFZnRuTWk3RGhRZ2VMa0p0QXNYb2lEUUdJ?oc=5",
-      "domain": "thefoundationfordefenseofdemocracies",
+      "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VOMDJRcEhxUWc1YXBLWjlBUWRTZ1l4YWpVYnVXX2gwWXRUWWVrdnNvWURfQzFXZl9pZkJ1QkFTelozQ1l6RllpX1RKTjNhalFsb191Y0ZpdWdHNmlXQzZVRXd4c3dndWtEWmk3STN0bm5oR3luMElyRUNWZkdackhSZGVxMlNZYTgxak0wOVQyTWM5WmNkdnJTbWZLbWxNLVhZTTBOVmRfeHRRN3BSM3QtRkFabW9oVTFn?oc=5",
+      "domain": "nbcnews",
       "language": "",
       "tone": 0,
-      "seendate": "20261221T152053Z",
+      "seendate": "20261222T091000Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Conflict Is Fueling Congo’s Ebola Crisis, WHO Chief Warns",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWm52cUlBZmwxSGRqcjFKWHktY0JoV2tJaTdiODA4UU1jS3dGM2k3SVh0SUp4d3pDRmR0NktPTlA3UlJubmpCYzhyLVU5dEtJUHUwUzBWLVRqSk9WOWJsb2hzOFpnWHlvSXdWaUI2dHhwOGtLMzVoT0F2Y25IRElrclhORW5EN2s?oc=5",
-      "domain": "worldpoliticsreview",
+      "title": "Revolutionary Guards, Iraq militia commander killed in Iraq attack, regional officials and Iranian media say",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQzd2Mm8zS0wwdEhxVFl6bGVTMzdfLWRfWUtDbERSWWlKdmVRclhaUzU0UDdkWmt6V1V2SUJMZzhRTmZicW9yVU9SZ0t0LUxoZThVa3IyTzRXTjZiZGpocnJkNWs3Zlc0WGpRcDA3dUN1ZkNsN05hdmRCUFRWakFVZlM1bDBaVkY4WEg1RXl3UHc1TzNSR2VKYXkxOG9pMEYzY0RTMEx5a3pOWVFKaVk1aTFBdTZuZFhBVVJEaWdGdUUwd1lTNnpN?oc=5",
+      "domain": "middleeasteye",
       "language": "",
       "tone": 0,
-      "seendate": "20261221T195157Z",
+      "seendate": "20261222T122800Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHVHWXFZTkRmcTBZUUg5b0JvY05abVBub1NuS0pqLWs4dno3ejBPanNPSWxmd004X1BRdkJJbFNFaTRWXzBVWEFZTXFYdk9OS0pfTlNlb1VEOGNUc0xCbUFVZXU5Slp2NllQYWw5QXN2bi01cEpNNkR4RUxxNmhCQUpEX19hRnNwd0VxQWRBV0YyRXRqXzJQay1sTGJiWDJaZWhISTY0MWNVWW5Z0gGyAUFVX3lxTFBnOHFJV3V1ZU40d1hJQ2lWSUFqRTU5UnV2SURTVkpQeEc1YnFQc0FJcEVXT2RZQjRLb2IzeFVHNkcyYTdKZ1Fhd3l3QWc4MmVvc09EOHZfY1NVVGxWZnU1eDk4WlUyNmZHTmQxYTlBQ0tBMlJQaXI4ckZWckE4Y0djRHRBdVg4RDlQOUVXV0RiN3J1NW1aUmU3MVNEOE9PbzE0cG5Sem9LLUtqNEIyYWxadHc?oc=5",
-      "domain": "aljazeera",
+      "title": "Civil Unrest Index",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYllPaW96dVlnaHgyeENpN014ZkVjQjdzc3MxUmM2MlJPTWdIS3p0X3NSdGI2Wk5jUDRqOVZ1cjhBQ0Q0NGpqUlhEYzBCX2MxY3U4TEVTZWNhOHc?oc=5",
+      "domain": "acled",
       "language": "",
       "tone": 0,
-      "seendate": "20261221T233801Z",
+      "seendate": "20261214T080000Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Wyoming triples its record for conflict black bear deaths",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMGpVNDJhZ2dWVmxramstSHdCWFZPcDV0bnFJSVZROEExTFJGeHdJMTJZTUZDT0FPTkZqaUhwUTJXdzB0ZmJHbTBqcEE1a2tkb0RweW5qemZ6bC1LQ2dpNjRGcVQyby1CcjF5bnNIbEdfamJyVUZTUnhadG5VbDFJeEdXZURUMlFZZTRINkFDazVTYl93NkpsMTM3THJjUmVtQWhLbExaRWlhV2NKSjkyQmw5eHZBN3ZENEJaOGN6a0NsWHVOMmtKanNEd1BjVWNUUUM2dEFJdDBmRVUwUHk1R2YzRW9obkt2VENuV25R?oc=5",
+      "domain": "wyomingnews.com",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261222T120000Z",
       "source": "GoogleNews"
     },
     {
@@ -1524,12 +1542,39 @@
       "source": "GoogleNews"
     },
     {
-      "title": "ICRC and Africa CDC highlight widening gap between law and reality for healthcare in conflict",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzRIX2hReURZRVFIUnI4dWU0S3FRSGhwWXRYM0NNUEY1M3FYUkxSSUMzbDZ2T1M5Q3lhd2RIZ0JDUTdiN2RwOU40T0ZEa0loM3F5N0hDMFdDSnREaE1HamhTazFIRkdDYU1zVDNONUhSTW1KR2pWSVdIbzVVQk1UYURDXzVscnJlS3l6V0FrN29oSUgyRFVDNGd4cFRDZ015SFRPNzUzWTFPUXc2T0wzWDhEWmJJSTA?oc=5",
-      "domain": "icrc",
+      "title": "US strike in Iraq kills senior Iranian-backed militia commander, 2 Iranians",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYlRkYkRFd2Q4clhEVXpxZW9ndjFFV0oyZGM4RUZEOHFqNzNxUXhIbFlvekpqNG9EbFc1ZDdzWGVSakRfdmY3LURVcFo4ekxfal9IdW4ta0xXLWVQeFh3enhFeXlaTzh3QWp0WWdyVkhtQnVwV0lmSU1WeEM0bFNGa180OUkzRUozRktLOXdJbTg4azkzbjNDWUVVcTZaaWRTa0ZydTR3b2lUeXRSMkFROFRjclo?oc=5",
+      "domain": "israelhayom",
       "language": "",
       "tone": 0,
-      "seendate": "20261221T112837Z",
+      "seendate": "20261221T191610Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Iranians protest as the US conflict in the region continues",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNG9vMlNBRkZONnFnei1IRlhDVjNYMDNZbnZhUmpSVF9BczhxSWZ1YjVBNThPNEdtN25veEQ3cTc5RU5uckZOOVd4NDBfNC1PWTJVNVBpZ3FWNFV2VUZvU3RKVkp2Z0VwRHpGMkhCR01MbXRoSlVGV19ic1dCSXVIMUloZ1lJaFEyUmo0ZzhacjZoLXFJcnVpaXkxSXdJRXFzNE9vUjlBU3VEUGUxV0JfbGlCVl9ZOXFNMFg2eVI0Yl9oa0xHcWwwaU50MFJRTnJYWWNveEh3dkw?oc=5",
+      "domain": "wfaa",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261222T130423Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Conflict Is Fueling Congo’s Ebola Crisis, WHO Chief Warns",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWm52cUlBZmwxSGRqcjFKWHktY0JoV2tJaTdiODA4UU1jS3dGM2k3SVh0SUp4d3pDRmR0NktPTlA3UlJubmpCYzhyLVU5dEtJUHUwUzBWLVRqSk9WOWJsb2hzOFpnWHlvSXdWaUI2dHhwOGtLMzVoT0F2Y25IRElrclhORW5EN2s?oc=5",
+      "domain": "worldpoliticsreview",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261221T195157Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Zaidi’s Order for Iran-Backed Militia Brigades To Disband Will Only Be as Strong as Its Enforcement",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnhPNlUwak10MThNRnBGZkM2WTJ5V0RqTkt5QTdqdUdBa0VaTHFzRE1BU20xbHVVREVpNS10VWZiYjZVQnkxVWR2VTlyYXViTFlNcE91eU5QMTlxRms3QjNZM2puWjNUWU9NNzBfRVBXN1Y3OGtQNDJFUjUwUGtDallPYnY5ZDh0aTBnYnNfV2VUV2E1VGZiRmpqaWh2RWY2SV9tOUxKalJzRXRESGNFZnRuTWk3RGhRZ2VMa0p0QXNYb2lEUUdJ?oc=5",
+      "domain": "thefoundationfordefenseofdemocracies",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261221T152053Z",
       "source": "GoogleNews"
     },
     {
@@ -1542,82 +1587,37 @@
       "source": "GoogleNews"
     },
     {
-      "title": "US strike in Iraq kills senior Iranian-backed militia commander, 2 Iranians",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYlRkYkRFd2Q4clhEVXpxZW9ndjFFV0oyZGM4RUZEOHFqNzNxUXhIbFlvekpqNG9EbFc1ZDdzWGVSakRfdmY3LURVcFo4ekxfal9IdW4ta0xXLWVQeFh3enhFeXlaTzh3QWp0WWdyVkhtQnVwV0lmSU1WeEM0bFNGa180OUkzRUozRktLOXdJbTg4azkzbjNDWUVVcTZaaWRTa0ZydTR3b2lUeXRSMkFROFRjclo?oc=5",
-      "domain": "israelhayom",
+      "title": "UN Security Council concerned about spreading conflict in Sudan",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZjVVMHV5alloMkUxbE1lYlE5SEtYNmJpMGxlM25zODV5OEFiNlRtMWZqcnl0NG5SVXpvVUtkS1hhZEFyb2pMTDNlUVJyNEs2WHNzLUl0ekhBVkV4dG1US3hyQVJabVVXaTlQZkRsSHFBOWVrelhBektzZ3R5UkFFSEU4bmRHY3k0alJadEVQeEhOTlBHZ29fY19pUDFxd1BRSjNjN9IBqgFBVV95cUxOMUV3Z2lvWDlEZFF4YkJ0THJ2d2pYRGQ3TUJXTHFYaTV0UXFvVlhkT1JORHU0MVlOZzFuamdyVURKXzBXSUR4U25MeUM3N1dCUzBDRll0Z0FBelVldmNWVnpaUjcwdUFLeFhSTTlmeTFhMHpVOGdNR3VhZ1ZCMDlJN09nQWZ5M2JDQS1oZ2VtQk9OSWdGelJYR2JqV3JJUWo2QXliYXRrX2tydw?oc=5",
+      "domain": "africanews",
       "language": "",
       "tone": 0,
-      "seendate": "20261221T191610Z",
+      "seendate": "20261222T054557Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Lakers conflict with Charter Communications, Spectrum takes another twist",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1ZiTmdXOHBsNGV4SGYyNS1FVlJOZ1VJVW5tTjRvZ2VqSWc1YWdXbnN5ZFRsZHVRa3VDSGROamlmOEZjVmhoUnI0TUVZVTU2U1JiOS00a1FOWDBuMW1ydFo3MVdWbUV3ZzNjU0Rocnc5ZXlZR3Zha3ZFdFNkVklaTFMtT3FKQWVONENrVHllek1nUWY5QnBvV3cwS0gzQjUwWElsZ1lvOXBidGJHeVFVaFlR?oc=5",
-      "domain": "yahoosports",
+      "title": "Supporters of Kataib Hezbollah Militia Gather in Baghdad to Condemn US and Israel",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFdkVWEwWFp1NVJ4dXBRUmk0dHJKU0FzNHJjZUJUemEtLUYtQmlpQmxRaG9XZDNLNFVodTJZb1JZOEU0UWpJRXExZVN2QW5YaWxBNWZ1WDBsZGFEQVZkb0pFOGx6WkM5c2t1UFNnWmFRcFNoOVI5QUVTNmMxb1BpUHBKeG8wZzM1RkNxOHlGTERucGV4djRiYXNDaWVLalBKTi00UTJQWTZIdUtXbHc1Tl9R?oc=5",
+      "domain": "military.com",
       "language": "",
       "tone": 0,
-      "seendate": "20261221T201256Z",
+      "seendate": "20261222T134516Z",
       "source": "GoogleNews"
     },
     {
-      "title": "The Lebanese Dilemma: Pressure for Disarmament Risks Fueling Domestic Conflict",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZnBEbXRPRHgtaGlwMjZmcEw0SjFfVDhHMzd6dlpzQy1NV2QyNFBQak1TVHNRRldqQkV6QnRKTmRLUGNNak9kQzl4VzRtaHVOM3J0VlFrOUVSMTdGMWR6SVd1TGRjbHpyMERZaXplMnRsUDJVelpvbTcySDhRU2FoLTB0UUYyRjNZanRDTlNkZW5YRlZTNVQ5WlpUNk54V0ZPUGxfcEZzUGJXeWhubFRmZQ?oc=5",
-      "domain": "middleeastcouncilonglobalaffairs",
+      "title": "Lebanon Civil Unrest 2026 - DREF Operation (MDRLB021)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPazNCZktCRUQ0TTZDc09tN0dZMEM3Mjh5Ml91cjFTazVxelFKeTczMWpqMDRSYS12dVY4WXJudXhhZjBOMUQ2X0w0RVJ4SkVCOE9mUUFIUVdVVzVxYkczNVkza2ZKSC1POFN1czY1SW1qOUxsWWRuVVFYc041Z2RWYW00aVV6Y3pXUURTbWVGVQ?oc=5",
+      "domain": "reliefweb",
       "language": "",
       "tone": 0,
-      "seendate": "20261221T103928Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFQLWdfYnNaSUVXRU9WYUF0YnpNbkF2NWVwX0t6dUNfSXJJazFCQmVsY0RSSGlidlpJZlhMcDRGNE1XWEwyUVYxZXJ2NkVmVFlLWEpYYTBjZjRxQ1duRXY5M3hnNHY5SEw3VTl2REtvaXdaVkZZdzJ6cWFrbUR3dGRlaDJtUDFYaU9wYjJUbm51MXA2UFR5LTZwekJCeFM0RGQyaUlCbnBrQkZpZDlHSXlJWQ?oc=5",
-      "domain": "al-monitor",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261221T181055Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Civil Unrest Index",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYllPaW96dVlnaHgyeENpN014ZkVjQjdzc3MxUmM2MlJPTWdIS3p0X3NSdGI2Wk5jUDRqOVZ1cjhBQ0Q0NGpqUlhEYzBCX2MxY3U4TEVTZWNhOHc?oc=5",
-      "domain": "acled",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261214T001457Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Iran’s Regime Faces Mounting Social Unrest, Mass Job Losses and Fiscal Disarray",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamdiUHlYUmVnWGVSQnN4bXJaNU9lOTZ4Z1JTa0VtYjg1a2U5b3htMFRxX1cyLUoxU28zQ2ZvZkJoZk1la2RZUG5HZ0RYdlE5b3RHTEJJaUZhdVI5MHNSTWdLV2ZfUldCQ21CRDAzRVZPZmVOU2pxdmN5YWktSko0bjJuSFl1TV9sQzhINkFreHJFWTY1dmJUXzZIQlNuT1o5dU5VWU54el9kR3djUjMzTDlRQ1dFcER3RWU5VGRqa1BFZGs?oc=5",
-      "domain": "nationalcouncilofresistanceofiran-ncri",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261221T191514Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Israel unrest, Border Patrol charge & Ukraine peace push: Armstrong Williams weighs in",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR2QwdVJHbkxjQWE0TzBxRzByQlN0S1dDZWNIb2ppUzdNWXVDekpYazhuWlNWRkprQ0x2X0lLaU1pbzVuOXNxODUwdW9sSUtlc2JKOTdISU9OSjgxRnlLQUp6MWgxWVRfZGN1c1BnUlBuWWNFcU5SeThpZmlUUHJaUVEtUi15MEN5ZFphUnpqQnhUSjd5TDdzYVJuY1FUUTNDd2dOaExDazNTZG82alo3c1V1RTZ5WWU1Mk15NjdTT3dWX0FJeU9UNzlFWGh4NUpHYzgtdHdxM19MaWEwV21tc2tKVXZZM2RXdEw5YUpTRQ?oc=5",
-      "domain": "wbma",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261221T170210Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "The Outer War: How Sudan’s Conflict Became a Regional System",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUR5RGJCZGs1NDByWlJGSEoyZVIzWGt6RlFZdndPMGV0QWRBVTJ3OTlCYndWd3piSHpZcHZ0RWNDZnd2ZFlGUDloTjFUS3U4anRZa1dIUjJ2aGV5aF9adEdES0pyeHA5U05pRHI0NVJxRWNBU3h2ak9qQlMycGc0Q2E2cnFmdmV5ZndnTlJ1aVFVM0h1anNRLXAzRQ?oc=5",
-      "domain": "geopoliticalmonitor",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261221T153849Z",
+      "seendate": "20261222T014427Z",
       "source": "GoogleNews"
     }
   ],
   "timeseries": [],
   "llm_summary": "",
   "early_warning": {
-    "issued_at": "2026-12-22T00:37:08.984250+00:00",
+    "issued_at": "2026-12-22T14:03:13.800746+00:00",
     "horizon": "0-14 days",
     "classification": "precursor-anomaly-watch-not-event-probability",
     "score": 2.0,
@@ -1633,7 +1633,7 @@
         "events_considered": 50,
         "precursor_event_count": 1,
         "precursor_share": 0.02,
-        "independent_sources": 37,
+        "independent_sources": 43,
         "signals": [
           {
             "id": "force_posture",
@@ -1687,10 +1687,10 @@
         "available": true,
         "score": 0.0,
         "articles_considered": 100,
-        "current_window_articles": 7,
+        "current_window_articles": 6,
         "current_weighted_term_rate": 0.0,
         "baseline_weeks": 12,
-        "anomaly_z": -1.25,
+        "anomaly_z": -2.11,
         "evidence": [],
         "query_scope": "Google News RSS results restricted to site:nato.int; 90-day window"
       },
@@ -1729,16 +1729,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-10T12:34:14.369401+00:00",
-        "score": 2.5,
-        "level": "ROUTINE",
-        "components": {
-          "narrative_pressure": 0.0,
-          "nato_posture_shift": 8.5,
-          "cross_market_dislocation": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-10T21:46:26.038436+00:00",
         "score": 2.4,
@@ -3528,11 +3518,21 @@
           "nato_posture_shift": 0.0,
           "cross_market_dislocation": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-22T14:03:13.800746+00:00",
+        "score": 2.0,
+        "level": "ROUTINE",
+        "components": {
+          "narrative_pressure": 3.8,
+          "nato_posture_shift": 0.0,
+          "cross_market_dislocation": 0.0
+        }
       }
     ],
     "data_health": {
       "events_considered": 50,
-      "independent_sources": 37,
+      "independent_sources": 43,
       "nato_articles_considered": 100,
       "market_series_available": 0,
       "available_components": 2,
