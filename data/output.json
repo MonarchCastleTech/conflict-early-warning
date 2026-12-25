@@ -1,18 +1,21 @@
 {
   "meta": {
     "project": "conflict-early-warning",
-    "generated": "2026-12-24T22:56:29.599682+00:00",
-    "mode": "live",
+    "generated": "2026-12-25T06:01:20.210595+00:00",
+    "mode": "partial",
     "sources": [
+      "exchange_rates",
       "news_articles",
-      "nato_articles",
-      "exchange_rates"
+      "nato_articles"
     ],
-    "source_notes": [],
+    "source_notes": [
+      "news_articles unavailable; retained a snapshot less than 72 hours old.",
+      "nato_articles unavailable; retained a snapshot less than 72 hours old."
+    ],
     "source_collected_at": {
+      "exchange_rates": "2026-12-25T06:01:19.904036+00:00",
       "news_articles": "2026-12-24T22:56:29.190834+00:00",
-      "nato_articles": "2026-12-24T22:56:29.190847+00:00",
-      "exchange_rates": "2026-12-24T22:56:29.190849+00:00"
+      "nato_articles": "2026-12-24T22:56:29.190847+00:00"
     },
     "version": "2.0.0"
   },
@@ -39,6 +42,88 @@
     }
   ],
   "live_data": {
+    "exchange_rates": [
+      {
+        "currency": "USD",
+        "rate": 1
+      },
+      {
+        "currency": "AED",
+        "rate": 3.67
+      },
+      {
+        "currency": "AFN",
+        "rate": 66.97
+      },
+      {
+        "currency": "ALL",
+        "rate": 83.84
+      },
+      {
+        "currency": "AMD",
+        "rate": 356.95
+      },
+      {
+        "currency": "ANG",
+        "rate": 1.79
+      },
+      {
+        "currency": "AOA",
+        "rate": 927.34
+      },
+      {
+        "currency": "ARS",
+        "rate": 1629.93
+      },
+      {
+        "currency": "AUD",
+        "rate": 1.53
+      },
+      {
+        "currency": "AWG",
+        "rate": 1.79
+      },
+      {
+        "currency": "AZN",
+        "rate": 1.7
+      },
+      {
+        "currency": "BAM",
+        "rate": 1.83
+      },
+      {
+        "currency": "BBD",
+        "rate": 2
+      },
+      {
+        "currency": "BDT",
+        "rate": 124.97
+      },
+      {
+        "currency": "BGN",
+        "rate": 1.83
+      },
+      {
+        "currency": "BHD",
+        "rate": 0.376
+      },
+      {
+        "currency": "BIF",
+        "rate": 3013.43
+      },
+      {
+        "currency": "BMD",
+        "rate": 1
+      },
+      {
+        "currency": "BND",
+        "rate": 1.3
+      },
+      {
+        "currency": "BOB",
+        "rate": 11.67
+      }
+    ],
     "news_articles": [
       {
         "title": "Protection of Civilians in Armed Conflict - November 2026",
@@ -1392,88 +1477,6 @@
         "seendate": "20261015T070000Z",
         "source": "GoogleNews"
       }
-    ],
-    "exchange_rates": [
-      {
-        "currency": "USD",
-        "rate": 1
-      },
-      {
-        "currency": "AED",
-        "rate": 3.67
-      },
-      {
-        "currency": "AFN",
-        "rate": 67.16
-      },
-      {
-        "currency": "ALL",
-        "rate": 83.78
-      },
-      {
-        "currency": "AMD",
-        "rate": 357.24
-      },
-      {
-        "currency": "ANG",
-        "rate": 1.79
-      },
-      {
-        "currency": "AOA",
-        "rate": 926.49
-      },
-      {
-        "currency": "ARS",
-        "rate": 1629.22
-      },
-      {
-        "currency": "AUD",
-        "rate": 1.54
-      },
-      {
-        "currency": "AWG",
-        "rate": 1.79
-      },
-      {
-        "currency": "AZN",
-        "rate": 1.7
-      },
-      {
-        "currency": "BAM",
-        "rate": 1.83
-      },
-      {
-        "currency": "BBD",
-        "rate": 2
-      },
-      {
-        "currency": "BDT",
-        "rate": 125.08
-      },
-      {
-        "currency": "BGN",
-        "rate": 1.83
-      },
-      {
-        "currency": "BHD",
-        "rate": 0.376
-      },
-      {
-        "currency": "BIF",
-        "rate": 3011.56
-      },
-      {
-        "currency": "BMD",
-        "rate": 1
-      },
-      {
-        "currency": "BND",
-        "rate": 1.3
-      },
-      {
-        "currency": "BOB",
-        "rate": 11.72
-      }
     ]
   },
   "entities": [],
@@ -1617,7 +1620,7 @@
   "timeseries": [],
   "llm_summary": "",
   "early_warning": {
-    "issued_at": "2026-12-24T22:56:29.599750+00:00",
+    "issued_at": "2026-12-25T06:01:20.210650+00:00",
     "horizon": "0-14 days",
     "classification": "precursor-anomaly-watch-not-event-probability",
     "score": 6.1,
@@ -1726,16 +1729,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-13T14:13:55.481224+00:00",
-        "score": 0.2,
-        "level": "ROUTINE",
-        "components": {
-          "narrative_pressure": 0.0,
-          "nato_posture_shift": 0.7,
-          "cross_market_dislocation": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-13T22:46:32.168648+00:00",
         "score": 0.2,
@@ -3518,6 +3511,16 @@
       },
       {
         "timestamp": "2026-12-24T22:56:29.599750+00:00",
+        "score": 6.1,
+        "level": "ROUTINE",
+        "components": {
+          "narrative_pressure": 0.0,
+          "nato_posture_shift": 13.2,
+          "cross_market_dislocation": 0.0
+        }
+      },
+      {
+        "timestamp": "2026-12-25T06:01:20.210650+00:00",
         "score": 6.1,
         "level": "ROUTINE",
         "components": {
