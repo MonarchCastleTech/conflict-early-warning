@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "conflict-early-warning",
-    "generated": "2026-12-26T05:54:55.057380+00:00",
+    "generated": "2026-12-26T13:05:51.288127+00:00",
     "mode": "live",
     "sources": [
       "news_articles",
@@ -10,9 +10,9 @@
     ],
     "source_notes": [],
     "source_collected_at": {
-      "news_articles": "2026-12-26T05:54:54.837891+00:00",
-      "nato_articles": "2026-12-26T05:54:54.837904+00:00",
-      "exchange_rates": "2026-12-26T05:54:54.837906+00:00"
+      "news_articles": "2026-12-26T13:05:50.957943+00:00",
+      "nato_articles": "2026-12-26T13:05:50.957954+00:00",
+      "exchange_rates": "2026-12-26T13:05:50.957957+00:00"
     },
     "version": "2.0.0"
   },
@@ -24,7 +24,7 @@
     },
     {
       "label": "News Domains",
-      "value": "41",
+      "value": "40",
       "delta": "deduplicated"
     },
     {
@@ -41,21 +41,39 @@
   "live_data": {
     "news_articles": [
       {
+        "title": "\"Domestic Politics, Taiwan, and the Prospects for Conflict in US–China Relations\" - by CWP alum Scott Kastner",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSFltYnY0VnF3Skt4dGJoaWowTmRYLUJkUzdsbDFGcnZKMUNGVXRlaU0ybjZ5Q0piYS1CZkc0WWJRNEdldGExbHNRZzBRRGhBSEVfUTBreGJMa3BGd1RZYzMzbmFYVmpiMWdxc0dCQVBNclQ2SGtja1QyYlRVZFAxME9kSUdFbVA1SDBsZGx1Tm5SVzVkenJHaVloQ0xoZGdPbnROUVAxZkluNFFUc2xtUWFpT2hlZXZFWF9hR2pzaWM1QQ?oc=5",
+        "domain": "columbia-harvardchinaandtheworldprogram",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T031400Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iran-Backed Iraqi Militia Says It Struck U.S. Base in Kuwait",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNXFfVmI4RXo1bkFGUHppNDV5QmlnNGlXYXlDVmpIcGdYZ2VjdWFVNFFnUGpMOVlCS3dKb296c0tYZVNoSFJfRmR1aXh1UFZpWE5GbDI2Tmc4bktxbG1fdTExc3IxVGFnT3ptMy1zS2NhLUFsaEI4dXBHU0IwdGw1ZmpmUHFWdl9NbzNReU1oN09XMWFBVjVfQ3FpUWs4TTRmMkk0OEFyNWdMMDQ4MGowNjN5SGF6VEJfVlRLZHEtMldibnd6ckswOU4xU2NrYzEtU2RnT3FLWms5dGVGMXJEZU5DM2hDNHozWVZycWhqcXhOZk15c29xblFIUWc?oc=5",
+        "domain": "haaretz",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T073600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T003422Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rTmVYalhlaVBMRWhlc0QxWlRiTGtUY0hUVUlmVW5NZGR4NmVQNkhnbU9RN3FCY2VFM242dUFFSlZYbUNWMmt0WDNHNG5XMXFjNjMwOGFPSQ?oc=5",
         "domain": "unnews",
         "language": "",
         "tone": 0,
         "seendate": "20261224T121347Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "War correspondent Sally Hayden examines acts of love amid conflict",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVG1HalA2SG1MRUt5WnVRbm84WXZaWTRTdkJVSHkxRG55QUxHRHMtYWtYTjFoZ2tFOUQ3aU9mYnFUczcxMGdwYnJyS0ZNOWk1ak9lMnVJMTF5QlU4ak5qb29TR3VXUWI3SDFPdW5QR1FXTHhETno4a1lXMy0yVDBiVkI1S2taTEdsWWRaZEswVTFaZXE2eUJhel9jMEdkZVR2WVFrb0RDb3JUdnN1clE?oc=5",
-        "domain": "theworldfromprx",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T215252Z",
         "source": "GoogleNews"
       },
       {
@@ -68,6 +86,33 @@
         "source": "GoogleNews"
       },
       {
+        "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+        "domain": "apnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261225T204100Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iraqi pro-Iran militia Kataeb Hezbollah threatens US embassy, Washington-backed prime minister",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1hRcFZ6cDMtSjh1N2l1Yms2c2E4ck4zSExTZWxIX210YXc2dzRuM05CY280Uko4RjRQSS0tazRnVk5NamJMZURTWGZvWk5yTzU0bFo1eWVFM2VIVk9SYUFDRFpNYUN6ZVQwcUdvaVlnZFhXWDZ6eS1nMEFzbV9oYWhqbVJNSHpiR2VYRFYxVWswVUlqY3NZd3l1SjA1VDJkdEVMZUtCT0wxR09HWElUNEdLNFR1X056Q2FybGtSSmZXRTd1V2lsWUE1b1lRUGtINU1KM3FB?oc=5",
+        "domain": "thetimesofisrael",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T124503Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "War correspondent Sally Hayden examines acts of love amid conflict",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVG1HalA2SG1MRUt5WnVRbm84WXZaWTRTdkJVSHkxRG55QUxHRHMtYWtYTjFoZ2tFOUQ3aU9mYnFUczcxMGdwYnJyS0ZNOWk1ak9lMnVJMTF5QlU4ak5qb29TR3VXUWI3SDFPdW5QR1FXTHhETno4a1lXMy0yVDBiVkI1S2taTEdsWWRaZEswVTFaZXE2eUJhel9jMEdkZVR2WVFrb0RDb3JUdnN1clE?oc=5",
+        "domain": "theworldfromprx",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261225T215252Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MaW4xdEVJc1UzVEprRnNaeWtGV2liM3RUczM5U19oZjJaUUxOODl1UVlvc2ZWa3pXOU52OHUyZTNZQllOQ2tCQ3MtcmNrLWRTZ0k3OFF1ZEVIcEpjcGRpd1FGZUtQODhmeXdyS3NnOWdEYmVJZGFFZDczdXZuNEU?oc=5",
         "domain": "wired",
@@ -77,48 +122,30 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM1hham5pRUdGSmpieXdUajNaN05MZkpBbXEyOVQtaWJOMzZQNmhNS29xVzJ6NjV5alItOGJFOHRKbXVZb0R6ZEtvQ1I3UC1ocnFhd1J4eHlYQ0VhVFZVZVNRbl8tR2Ztel9IUlFqZE1Jbkh5MUQ2VzJPeWFndGJvZU4tRGVqemd3dkQ5enFmU1ZjZ1VjT3VQZFgxN2JtdUxxckJvNWlsMNIBrAFBVV95cUxNU2U0dHl2NFBqRDBlVzhhUjhGR2pkZ3Q1dVRPNUJzSXBrQktyejZVUlp2MF9fNngwU3M0WmZpVVh4cFJrSWJhcm1Zc2lVVWNoOGFsc3lTcWVwRXZ2TnhHUjNKdHJ4MThGU2NxUU01NkdpN3lhRnlobXZjbFczZlpYV281ZThPZnF1MmlTMFVBZU10YWk0bXJBY2w3TzZfTHU5eEd2UFlTVnhRZTMx?oc=5",
-        "domain": "thetimesofisrael",
+        "title": "2026 in Review: Defining Moments of the Israeli-Palestinian Conflict | VIDEO",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2VKa2dLbUFaaVhSTFkwdzBEa05WRk9sc2QyTkhUMERmWXgxeHJRTXIwZ3FwaC1kcGFHd3FiMk8yZk9ZemJ3Z3FuaEQzWUhoak9ucm5aYkM3bFlMRUVYRlRjbDFkQ2FpbzVOQjJ4VHpiSVczT1lsSk1ZR05MR1pBWFVpYWhaNXotbkNNeWhocGM2NjA3aUh0N01CNTlSVFlZSENrdzVpZVJRLUZRWDlCcDFR?oc=5",
+        "domain": "moderndiplomacy",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T235003Z",
+        "seendate": "20261226T103034Z",
         "source": "GoogleNews"
       },
       {
-        "title": "'Ruined by baboons': Ethiopians grapple with human-wildlife conflict",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcUhvSUo5ZGhtU05YRENsQVVheS1ldkp0ckVpRzNBN1cxVlpPMUN1T3VIdE9LMVUzMTI0eEhwbGZ3b3ZVdzFIS3pnaklENEJkSHdfN3dYWEN0T01EbHpKM3QtYXBsS3NPMk9XQnYwWWVucmhDdGJjX2pNSzAzS0NiOHQ2TWVtbDQ?oc=5",
-        "domain": "afp.com",
+        "title": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wb3pRSkNpTHRJdnAwUmNBU0pmSFBoVUZhZmFWWE9MMUZOSllKZlJHVFhHbUxqdFluQ3dSLTROVXpuVFFSZlJsa1l3QjMwVFlvTjluLTUwdk9PQ2dBd0hEdjd3?oc=5",
+        "domain": "cbsnews",
         "language": "",
         "tone": 0,
-        "seendate": "20261223T080232Z",
+        "seendate": "20261226T103600Z",
         "source": "GoogleNews"
       },
       {
-        "title": "An Iran-backed-militia in Iraq claims it targeted a U.S. base in Kuwait",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSWVRTDVFOVkwQnNGTnBBOGk2RjIwakI3Rjl4aV96d2pMWlBMTnZRNEwtZXNhQXNKQ0JyU2ZQakFhREdCcVJpcXRVY2lmSDZDNEFRNUppbVg1c0NCaWQybnNFZXAzNXB4YzRUeEVKZVZybGppNFhoXzVmeHZNWHF2RTVieFZPVTQ4ZkppcERRaDJyV0hmRHdhakNIY0xoWVFUX1RpVk5aRlZUWmZrSTk3RWlPQzhaSjVPQ0tFSUEyMEhaQWhTMzN5YzU3c19uS0FoR2NnTGdFSEFUSXZnRjZUU2dXWVhQV1lFaF9XTA?oc=5",
-        "domain": "inquirer.com",
+        "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWW9wTFRUcDlQV2doclpTQmxqRzFPV1dsTFA5YUpNblZnbl9XdEhUT19DaWJaQy1McFp3bUdtOTJVLWNTUHRyTHhPWk9MVU1rU3VHNV9XajNkSHAyaE1SOXVjRmw1YU1sclRrN3dsZWJXb3lkQTJFcFhtMjBrd19hYWI1cDNBVEtVNFZnVlA4RkRGOFo5ZDV2WGR6M1pMN2xfN3BseE5YdFVPSzU0NlJEdC10SHBIemxzUkUwVUE2dWY0ZVFpNEw3amY2TzY5ajI3NlNUTDBzb1ljX3lwWnM1N01rN3RwOEtZYUdxZEp2Y2hpLW9ERFVoUDRNX2h4U2ZPb2c?oc=5",
+        "domain": "theheraldjournal",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T215143Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnp4SjI4NVoxVV9LMzFNZGc0UXZXUmpBSktsWGVvWVRTNVduQXNYekFkUHBYV24wYnZnMkx3anFiTVV4NkJUaG0zdFhvSVVCSFd5T014WkllUzctQ3Q2cE1JQzNDVkx0c25tYXV0S2c3S25Mem9jYnVvRGQwcWJSOVNVWXB0N3FyVlBUeUFEQlUxRG5uaDk5TjRmU0c3bEdtMmhUcW5aYy1xbU15NnpId0JMVndpRmhTc25OTGFPeGtFTEhpSUlyaE9hSQ?oc=5",
-        "domain": "wtopnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T204120Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Netanyahu’s outrageous behavior continues to incite riots",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0RKcGRoa0E5ZXZmZ19MakpCR3RYVHlQWmpYV2REUGZaTmsyNDRZVmJQQ3F0Umh1dzR4M2NYZjhuLW1WQ0RmeklQeWFoVUJXUzAyc051NFV1dWx3Z2pqMEJNWEZkUFhIZ1o5QVZLNnpuc08zYzNaVl8tQ3pWSFdEdjlBa21IdnVyLW0tZHFn0gGTAUFVX3lxTFBLZk1WaWZjcXZUQkpQaVphMGxleW4wbnI5WC1Qa0JvMHBncFMxSDhrVlBoNnVONTFPT0NpZUhzNVpNXzFpcFd1OTEzdlNNN1VpS1pmVFVvZ2NIQWNHYkhaOTZwVHpQVk9WMkFlTENOZzJZbEZTV05oY1I5eTFoM05jbnA3c1E2TjR0aWxlRExTVXc2NA?oc=5",
-        "domain": "thehill",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T150000Z",
+        "seendate": "20261226T090359Z",
         "source": "GoogleNews"
       },
       {
@@ -127,52 +154,16 @@
         "domain": "financialtimes",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T050009Z",
+        "seendate": "20261225T051752Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Iran-backed Iraqi militia claims attack on U.S. military base in Kuwait",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZa3BoZXVoQ19kNDhZNnhWTFU5ZktOZkR0dDNHRWZIUjlVelhlMWZyVVZzUlBjS0RfU0gw?oc=5",
-        "domain": "howl.link",
+        "title": "5 things to know about the conflict at Viroqua's city hall",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjlMV1AxSWN3ejhlOG94R25XR3VyMmc0M01kbmFQSGYwczVwUl9SVUV5ZzBfSUlGVVBzR1ZNUmdwRkdHMjczcTJ3QUFndTlCNE16SDd0X2Znb0w5QzJOUlNKbnNtcklMUTFydG1ZWFgySzhudmJ3VERZcDhrV01sbTkxYmIzSWxfa1VzbHYxdFZmWWRRSmFWN1lZckFwTGtO?oc=5",
+        "domain": "wisconsinstatejournal",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T233910Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Inside Balochistan’s Escalating Insurgency",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNanNIdDA0SmpuRW1QQVA1THZranFob0FMUVNsVHNuRE5GQ2Z2X2VlV1libTAtaDNVRlh1OGdPa1JPTEQ0blpLV0djZ0d3S1dBRHRmZnZ4emo3aldadFk4eFpBWE52bWE2bXZybDNERlZRREpCNkhMbHJzQkVLalVydllsbnU?oc=5",
-        "domain": "middleeastforum",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T110113Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran’s Regime Intensifies Repression as Labor Unrest and Internal Fractures Deepen",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTVNzWHk0YjcxWVpjdGhpeXhieEljSTR1THdMXzNEaUpvbHBodlA2QlA0cDV5Wmc0eEJvRXlwNzNBaFpaV2ZqMGIxd2V5U2JBSG1jMmZwd0d4TlFCLVM5T014bXVDR3Jjd21uR2wwbVJ6d0VfdlA1TjNyZ1VkWjlhbVJsZVNQdEZfQjNZVklEUGFhcGltYldMUk1VT01UMkVCZHJyYVFxUVF2LUpsV0hhdFhWOHBFSUhZUkdQNTZVUmpsRnd6MG82Tw?oc=5",
-        "domain": "nationalcouncilofresistanceofiran-ncri",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T183556Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US warship spotted near Cuba as military tensions escalate",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1hEUnQyTEQ0U3hSR3hIYWJfN0l5bUlibDBQbDNlbzQ2N040RUZENjZqZ1Jrb1gzZVFCdGxsVFgxU3BrOTVLZDNTOTBPemtKNko0YllHTzZWekRZWjdnRGZNVDBWM3lMTHFCeTE5X2RlUy1mcExscXY1SG15WnE4WG1nOWlLNzRSTEVYNWlNVDlzYWQ1MFhJWkRCVEvSAaIBQVVfeXFMUC1yQ0hGdms4R1pRZ1VUeGsxWDY3WE9jSEM2WDRtWFVzOFl2R0tIQXVkSjZzM095dDJINU42RFJHYzN3b19FMVh3MEczMjA0cW5acXU1Mlp5emxNN2FsVlhXbU9HeVRFdUhjQlFMQU8zRnVOcTAyT0VzRldvV1VIWUQ0QjdWTmdkR2RPS3VrM2xWMW51Y1A4WGJNUXB0YzFkOXVR?oc=5",
-        "domain": "aljazeera",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261226T051652Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nTzlhOGZTS180cWNtVG91c2VWRVJFYlk0cW5Ba1RHUEFOSEtldU15QktQT0EzRVY1ZVdZZ0VTRHVWTVhyN1IzeU1wbmlDMUhrQ3Roc1YxcmdMUQ?oc=5",
-        "domain": "britannica",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261222T080000Z",
+        "seendate": "20261226T113000Z",
         "source": "GoogleNews"
       },
       {
@@ -185,12 +176,12 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWldGMTVZclNubGVNN3lxZ1ZtTGw5NVRacVdOaU1rS0ZlYWN6Z3Q0ODMzNEstM3M3RGZQdWRZLVlLdzZSR0VycWQ0SHdzdGtRUnR6MXVaYzBXTGpzTDVjZUlMTHliT1BJM1R1YjNCMzhGZjc1b1VoU1gtcXhBYmdMRnFMczJ2emMxVDZGYnpLbV8wSGwxZmVqTzhMeW13RnFHU3hiYW1nc2hVSDVuOHZQS2xMNEJmUk5ONUdR?oc=5",
+        "title": "The Blogs: Iraq’s Militia Crackdown: What Israel Could Gain",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdjA0aFJWQ2tseTFVZW5CYV9GVkstMlB0NThmaTl1c1hzdXhxR1ExSkkyUTNGbE1qdjBNcjFYUm52LVA4dDc4UF84ci0xS1ZLNFE1d0x5S3BUdjZScGhCa1RsV18yTFZ3bnZrWDhqQlpyc0J5dkpDQ1ZpdFdUWkc1dmpfdkJTdw?oc=5",
         "domain": "thetimesofisrael",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T200456Z",
+        "seendate": "20261226T073300Z",
         "source": "GoogleNews"
       },
       {
@@ -203,12 +194,57 @@
         "source": "GoogleNews"
       },
       {
-        "title": "In Depth: Chinese brands gain ground in UAE's conflict-shaken car market",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0hrX2lSdzVVN2QtaWxESVlaWF92UlplVWVwcXFCT1dFRW0tTVFWQU55dlQtam9adUIxWmQ5akFia0ExbmplZndSb1I5OUFJYm1yX1ZuaXRRWVJTcHA2TmFvNzBnYklrX1F1NlJCbVZkLXFqWGJYVkpWQVl0NjZYbVdCWWdWR2tLbDh6Yy1jUDZEUGNCdGJBZHJJV2NYY001SUZoa3oxLWM0Ynl5bFV6TWpB?oc=5",
-        "domain": "nikkeiasia",
+        "title": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM1hham5pRUdGSmpieXdUajNaN05MZkpBbXEyOVQtaWJOMzZQNmhNS29xVzJ6NjV5alItOGJFOHRKbXVZb0R6ZEtvQ1I3UC1ocnFhd1J4eHlYQ0VhVFZVZVNRbl8tR2Ztel9IUlFqZE1Jbkh5MUQ2VzJPeWFndGJvZU4tRGVqemd3dkQ5enFmU1ZjZ1VjT3VQZFgxN2JtdUxxckJvNWlsMNIBrAFBVV95cUxNU2U0dHl2NFBqRDBlVzhhUjhGR2pkZ3Q1dVRPNUJzSXBrQktyejZVUlp2MF9fNngwU3M0WmZpVVh4cFJrSWJhcm1Zc2lVVWNoOGFsc3lTcWVwRXZ2TnhHUjNKdHJ4MThGU2NxUU01NkdpN3lhRnlobXZjbFczZlpYV281ZThPZnF1MmlTMFVBZU10YWk0bXJBY2w3TzZfTHU5eEd2UFlTVnhRZTMx?oc=5",
+        "domain": "thetimesofisrael",
         "language": "",
         "tone": 0,
-        "seendate": "20261226T022100Z",
+        "seendate": "20261225T235003Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWldGMTVZclNubGVNN3lxZ1ZtTGw5NVRacVdOaU1rS0ZlYWN6Z3Q0ODMzNEstM3M3RGZQdWRZLVlLdzZSR0VycWQ0SHdzdGtRUnR6MXVaYzBXTGpzTDVjZUlMTHliT1BJM1R1YjNCMzhGZjc1b1VoU1gtcXhBYmdMRnFMczJ2emMxVDZGYnpLbV8wSGwxZmVqTzhMeW13RnFHU3hiYW1nc2hVSDVuOHZQS2xMNEJmUk5ONUdR?oc=5",
+        "domain": "thetimesofisrael",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261225T200456Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "An Iran-backed-militia in Iraq claims it targeted a U.S. base in Kuwait",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSWVRTDVFOVkwQnNGTnBBOGk2RjIwakI3Rjl4aV96d2pMWlBMTnZRNEwtZXNhQXNKQ0JyU2ZQakFhREdCcVJpcXRVY2lmSDZDNEFRNUppbVg1c0NCaWQybnNFZXAzNXB4YzRUeEVKZVZybGppNFhoXzVmeHZNWHF2RTVieFZPVTQ4ZkppcERRaDJyV0hmRHdhakNIY0xoWVFUX1RpVk5aRlZUWmZrSTk3RWlPQzhaSjVPQ0tFSUEyMEhaQWhTMzN5YzU3c19uS0FoR2NnTGdFSEFUSXZnRjZUU2dXWVhQV1lFaF9XTA?oc=5",
+        "domain": "inquirer.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261225T215143Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nTzlhOGZTS180cWNtVG91c2VWRVJFYlk0cW5Ba1RHUEFOSEtldU15QktQT0EzRVY1ZVdZZ0VTRHVWTVhyN1IzeU1wbmlDMUhrQ3Roc1YxcmdMUQ?oc=5",
+        "domain": "britannica",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261222T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObWo2VlVoQWNxMHlJSHQtalIwV1ltT3g5aVNfeUVuaU5RelZvOURJZmNwZ1NQLUprdEJSajRLY1lOeTdSaUNtSmwwb1ZYZnd2ZEZDN1hMcXJiaTd6LWhCM1d3X2VfTm9EZ3BEU3JkMWQxbHdleWNNX3BTUnZOeTNCWjJDUzdKaWdnc1c3ZGhPOXl5RFhDblQwajNKTFZOdWRka0FOYXpKZGJkUzAwTmVidXRlSFFvWThrSTRmSE5CUHo4WkV5UUJYVHJaMzVsSDNxM05weXljSUZxdk1uM2hpUm9lajdfMEhtZFRkd1NvMVhtS2xKOExPQVFzQXFKcENFRWNaSFdnQlhOUWRDNW84U3h2cw?oc=5",
+        "domain": "ottumwacourier",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T090359Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iran-backed militia claims it targeted U.S. base",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2ptNHQ5SFlxV2k1TDA3cE5sVmxHdW56Ym5KQm5oREtDaDJaWTNDMXV5d0hnTHRQVmIzYnQ3azVlWGxoeTYyUTNEMk11ZFV1WEhTVDloNDZtd0l3T2hnS3lPc2t6TTMwLVp0TFZlUm5tejhsX1dmRExKUHFYY0J1QkdkZEVlTWdIMmNUZEh1UFJadGxUNUhoeA?oc=5",
+        "domain": "telegraphherald.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T063000Z",
         "source": "GoogleNews"
       },
       {
@@ -221,24 +257,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Iran War Spills Into Kuwait as Tehran-Backed Militia Claims Attack on American Military Base, Defying Ira",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjhKRW5DeVk5T1VnOHp5QlhHZUFMaVEwVUZSbGxCbV9pV0Zzc1dUSXowLVZ4ZzNKQ2JxX0lXb2p6UGVtSW5NZjZtX3V5VjNMQWw5YVZOM0dESHN6LXFLdVJ3a0llbXc3VVR4U1VtWFRiY2xqQ1h4ZjFqN3FQQkdrakNVUQ?oc=5",
-        "domain": "benzinga",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261226T050841Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Egypt condemns drone attacks on Kuwait claimed by Iran-backed militia",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxOGFjdDRnNzhNMjBWbTdDVXZYUjZfektSVzBjbXpYNmFhMk1YSGxObl85ZHlsV25xSDg5YXE0dTZ1Ym1vblFLbk80ZkFabWNuVVE?oc=5",
-        "domain": "iraninternational",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261226T005534Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Iran-backed Iraqi militia claims attack on US base in Kuwait",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FLUZCcllpYTJCeldxWFU5MzFFQWhKSGd2ZUdlWXFaaXJ2eDNOVEthMDNTZ1pFcTYxUnNvcE5Za05PMUo0eTVVTU9wTUFWU0RyaFZwTXVB?oc=5",
         "domain": "ynetnews",
@@ -248,39 +266,93 @@
         "source": "GoogleNews"
       },
       {
-        "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYVVHR0JLaDZSbjVVLXhNN1lvV040NTh5MWxkcXNLSzV2UzhkR0pvU2tENUxFdUNCQjZKOE43cjFLN01PMG9hVkpWdUJtbHhxR2JOTUNndWo3Tkt4TTh2a3NrWkxORVZfNFhRdG43M25TWmR5SjRfbGdyczZMeElnRDNGLXY2dks0X1R5alV2RVJLN0ZES3ktTm40d3ZfTXJFSFhyMmhzWmRmam1IaU5VZm9hU3U5dHE2TGh5Y0NxMnBmb2VNd2xqblpYVG5Ob2JBV3dsaU1CeUZwZWxSNm1yUHhuQUdoTnZobGpv?oc=5",
-        "domain": "thekilleendailyherald",
+        "title": "Iran’s Regime Intensifies Repression as Labor Unrest and Internal Fractures Deepen",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTVNzWHk0YjcxWVpjdGhpeXhieEljSTR1THdMXzNEaUpvbHBodlA2QlA0cDV5Wmc0eEJvRXlwNzNBaFpaV2ZqMGIxd2V5U2JBSG1jMmZwd0d4TlFCLVM5T014bXVDR3Jjd21uR2wwbVJ6d0VfdlA1TjNyZ1VkWjlhbVJsZVNQdEZfQjNZVklEUGFhcGltYldMUk1VT01UMkVCZHJyYVFxUVF2LUpsV0hhdFhWOHBFSUhZUkdQNTZVUmpsRnd6MG82Tw?oc=5",
+        "domain": "nationalcouncilofresistanceofiran-ncri",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T205756Z",
+        "seendate": "20261225T183556Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYVpHaHd1Vjk1Tm5yaXNnazNjdUo1cFYwTFp1V1QzRmN5eUpEREtFNng0SGQ4Nk1FSkNXeWVhQi1iUTdiVDFxdUlfZ1hiY3dIdURfdDJoakRqNDBjS09Ubk9vci1FdzBBTUNhV0w1WGxYS2dvSEc5eDduNHVzUUd3Q2otUkkxOEY5eTNBOGNsdGRodGtoZ0RDbFEwQjJZX2FvbFdVN2dOc0JHUnlTeFlwNURRZ9IBuAFBVV95cUxNSHY2a3FXbDZGRTI2cEVxZkdSLVl6RFlJLTF0ZXBXRmNNOTRNTHItSjZNX0x4LV9rVzA0MmpaSzlRS2poMmpMd3BSVU9ubTRMV0pTZkpCcVV0dlFLbnNWempNRk1nb0RKQ1J3UjJfc0NmbkRGSHZWS01ON1FoeXBFZlhNcEhoR2MtZ1VKV1VYbmkxV2N0d1d3aFg1WlNkeTJKUUtqYTR1eGVweVlUSkk3NzZ5S0p4M3lj?oc=5",
+        "title": "Pro-Iran militia in Iraq claims attack on US base in Kuwait",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObU1DMHM5YnVzY0RKVG9aNGtTVDNsRk5GNVlLMjFSX1Z6SUlLQzVobkpGd0Y0VTJGN2NhT21JaVRzTWNQdlNTS0hHNUI4MF9CY3VJRkEzeTJyVXV4YjMyZ1Brc3VXQmhnSjRXRGUxRXpDeWgzXzVWX1dXYnpkOUJFWmdJekUyemNqUWlmdTdR?oc=5",
+        "domain": "yahoo",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T114827Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Netanyahu’s outrageous behavior continues to incite riots",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0RKcGRoa0E5ZXZmZ19MakpCR3RYVHlQWmpYV2REUGZaTmsyNDRZVmJQQ3F0Umh1dzR4M2NYZjhuLW1WQ0RmeklQeWFoVUJXUzAyc051NFV1dWx3Z2pqMEJNWEZkUFhIZ1o5QVZLNnpuc08zYzNaVl8tQ3pWSFdEdjlBa21IdnVyLW0tZHFn0gGTAUFVX3lxTFBLZk1WaWZjcXZUQkpQaVphMGxleW4wbnI5WC1Qa0JvMHBncFMxSDhrVlBoNnVONTFPT0NpZUhzNVpNXzFpcFd1OTEzdlNNN1VpS1pmVFVvZ2NIQWNHYkhaOTZwVHpQVk9WMkFlTENOZzJZbEZTV05oY1I5eTFoM05jbnA3c1E2TjR0aWxlRExTVXc2NA?oc=5",
+        "domain": "thehill",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261225T150000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Attack by Boko Haram kills 56 Chadian soldiers; some 200 militia members also died",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlJXWDhUWjNVRjJDNk9Ga2xDNmVhekNiMWZkSDhVTXp6OThQWFVKOElMV1NsVFVBZFZzcjEwX1YzRVVKNFRvNHFkSVRva0Z5aFZVUndFcmdCa3A2d1VTNVgzcDVzYUt4QldYOEhfQkt3Q2xzYVJ1cG1qeUpYb0N2Y2R6djVtanRfN0dfOC0zdDVEZUdFTkVWYnFncW12NHB4UGJvZS1ybTdUc3RLa0RYY0I3aW1vdUtFMEh6Q0ZGMWlKYVFkSUdocUp4WFBiYXRqY0l2UjhualNfY0h1bUNFMmozdnp1akQ1YXc5bmJSdklQZw?oc=5",
+        "domain": "thetribune-democrat",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T104500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "What’s happening along the Sudan-Ethiopia border?",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXB0ZDBSaU9RNjl4bm1zXzV6aWk0Q1ZXWklaNDVtX1JYZ0x5RGtYazIxOXhMaDN2SEgxbTlqNVlUYW1wX2M3dGxGeVpBX09qTkF3QzFCR1FkdzI4ZzlHWEt0T1AxUjN4RkNoMlZPWDFBSXVNdVRIeV85dTFKXy0tMV9ucjl1emlQdEpHbTZjb2swY3pmbG9TWml1WjZLNzZJYlJYbkphMDZWYkJV0gGyAUFVX3lxTE5LQjNHeFRjSFJyTDZreFdhWE5oQ3Vha012RDJ2QVFvNkx3M0cwRmtQNk9MbjQ5M3p4M0w1VEpTZG85SDVXRUdYVGRKNWZ0Z3hOd0hxclEtUV9LTzNVUWdWZXZwMnRMbW9VVGNGZ0t1OWYxN0M3WUM2Y3FfOFd2ZGRJNlVQWng2MVpjeGZmVGNqT05YVWFuQ00tZnhkcTV3SUd5b2UtUFFwODVBNzFjb240aHc?oc=5",
         "domain": "aljazeera",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T120857Z",
+        "seendate": "20261226T095713Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iran War Spills Into Kuwait as Tehran-Backed Militia Claims Attack on American Military Base, Defying Ira",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUjhKRW5DeVk5T1VnOHp5QlhHZUFMaVEwVUZSbGxCbV9pV0Zzc1dUSXowLVZ4ZzNKQ2JxX0lXb2p6UGVtSW5NZjZtX3V5VjNMQWw5YVZOM0dESHN6LXFLdVJ3a0llbXc3VVR4U1VtWFRiY2xqQ1h4ZjFqN3FQQkdrakNVUQ?oc=5",
+        "domain": "benzinga",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T050841Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US warship spotted near Cuba as military tensions escalate",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1hEUnQyTEQ0U3hSR3hIYWJfN0l5bUlibDBQbDNlbzQ2N040RUZENjZqZ1Jrb1gzZVFCdGxsVFgxU3BrOTVLZDNTOTBPemtKNko0YllHTzZWekRZWjdnRGZNVDBWM3lMTHFCeTE5X2RlUy1mcExscXY1SG15WnE4WG1nOWlLNzRSTEVYNWlNVDlzYWQ1MFhJWkRCVEvSAaIBQVVfeXFMUC1yQ0hGdms4R1pRZ1VUeGsxWDY3WE9jSEM2WDRtWFVzOFl2R0tIQXVkSjZzM095dDJINU42RFJHYzN3b19FMVh3MEczMjA0cW5acXU1Mlp5emxNN2FsVlhXbU9HeVRFdUhjQlFMQU8zRnVOcTAyT0VzRldvV1VIWUQ0QjdWTmdkR2RPS3VrM2xWMW51Y1A4WGJNUXB0YzFkOXVR?oc=5",
+        "domain": "aljazeera",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T051652Z",
         "source": "GoogleNews"
       },
       {
         "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV1FZWUlQbkFpWWRWcl8xR3pvS3JwdkJpU3BhbHFtSDNFckF0WEVaRlk2Vm5tdVpBNjFabHFLNzJtbzltbDI1dldsU3hpRlNuMEVFdC10dlhrdmJTQzU3U1o4RXpxYmw5dWhLRm11UDVHQjlxSXZPWndoc2RacW1YWjh3RVJlZ0U5Uzc3cW1fYjRqc2U5R0tObGt5Vk1oSmItSHJHb2pySi02d1lMc3UtNkZ6ejNHeU1aSHF1TjdKVDUtSFU3d0MxQ0hmZw?oc=5",
-        "domain": "sangabrielvalleytribune",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZ2RCUXA4RzY0Y0YzeEh1QlNlMUtEZGIxM3lENlVURWFOSjlRb3RfSkxBUGdHLUR4ZUIxVGtRSnZsOGJxWnZpZC1POUpUZjREZFBxZnFvS3NmLVpqSzM2RDVETzVfVmRpMnhKWFJTeXRGVGVmTEk3NWRkZ0dXSF9MZXlFdzFJSjRoazhJX2MzQTBBYjFFaVhQODJXcVE3N29CbkU0bUpBUTFfcnNhdjZ0X3dvOG1GQ3JHYTNWaktlVkE4Q0txVHFDNk1la3FTMmNTeXRENXhGT3NLTzZqWnJRUFpUVF9OaTRSSUZaYnVFYVNHVnBNTFJKQmJaRW1YYVVZQWc?oc=5",
+        "domain": "clintonherald",
         "language": "",
         "tone": 0,
-        "seendate": "20261226T002323Z",
+        "seendate": "20261225T204120Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Iran-backed Iraq militia says it attacked US base in Kuwait By Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTV9xU2t3NGJlVDNtc2VraVJtaDdIZUdFTnFneS1KcmlCUFlYbUplVkp5OWdCVzhkZ1MxV1l3dWJlQnk4eEhKWkFwRWRwWU5PcU4wcHRUVkF6MDdyOGtDRFVsWXJVSmdYTGxMZHdZYUl4T1NVVXZza1VISzFiWF9Ob0hRYVp2Q1JMSzhiWGFZbU1ld19MZFdxd3dRSDRfQ1dfNDI5OUE5cGkzSEFfUnNyUWNDNEU?oc=5",
-        "domain": "investing.com",
+        "title": "Ethiopia calls Sudan border conflict alarming",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnNtOW9JdVh5Wng2VW9pTngzc2NmTlBXV2dENnJtTHgwNkJsbUVvRWxXSUFpRTE5WnVZSVZWZUtndkhxZHA2OHowZVIzazMydjhaRUxPNElHMnVIQzMyS05DdmVoWG00dTNBaTJ3NmtrdEVIWk54RjRnUVFQZ0taZ1FGaXU4cU1C?oc=5",
+        "domain": "egyptiangazette",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T204151Z",
+        "seendate": "20261226T122951Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "In Depth: Chinese brands gain ground in UAE's conflict-shaken car market",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0hrX2lSdzVVN2QtaWxESVlaWF92UlplVWVwcXFCT1dFRW0tTVFWQU55dlQtam9adUIxWmQ5akFia0ExbmplZndSb1I5OUFJYm1yX1ZuaXRRWVJTcHA2TmFvNzBnYklrX1F1NlJCbVZkLXFqWGJYVkpWQVl0NjZYbVdCWWdWR2tLbDh6Yy1jUDZEUGNCdGJBZHJJV2NYY001SUZoa3oxLWM0Ynl5bFV6TWpB?oc=5",
+        "domain": "nikkeiasia",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T022100Z",
         "source": "GoogleNews"
       },
       {
@@ -293,66 +365,75 @@
         "source": "GoogleNews"
       },
       {
+        "title": "‘Dawn of Yemen’ combat missions continue against Houthis",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYmU2SDJUS2pWUFExY0FHclF1dnRPV0prOXJucEtRTHMyV3o2a3NsdXBtTWNER295bU1CZm1ZMk1zNFlScXZOZmhCc192S1BjWWdsNGdVcmZzcFlwY0dBWkNmR1c3MGZKa0ZyQUFXbU1RYzdfWFB6VlVnS25zUHhjZWhoellncEhOUm9rbDB3aDBVS3JMYVM5NGZEZGtiMVpVc2dR?oc=5",
+        "domain": "news.google.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T041258Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Egypt condemns drone attacks on Kuwait claimed by Iran-backed militia",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxOGFjdDRnNzhNMjBWbTdDVXZYUjZfektSVzBjbXpYNmFhMk1YSGxObl85ZHlsV25xSDg5YXE0dTZ1Ym1vblFLbk80ZkFabWNuVVE?oc=5",
+        "domain": "iraninternational",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T005534Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObjhQUGFpX1pJVFctTzJJMnM3US10UTk3RnBZaXQtcHZQU1dxLTljUllQNmhsWl9CUWZCUWprZW90amkway1rTFZndV9SVmZ4UHUxOFhhOWdWanFwSXZmN3hIRDdXM1VWR3EyWmFRbXBsSVBhZllETGp6VzRqaXRDUGQtV0N0dmpvOTBnUVZhUXpNQkVTaVc5MEVjSFlOWmVnbVNuY2oxU1N3YjcwYW44TGJoUGRQamJ2OWd2aTRYWjdJdU1Pd1k5cWdFa2U2LV9EclZIQ0g5enNHdF9xeTRkcEoyQXFuWG5PSnlPUkcyYW9fY0RLQzdFVFlfeDJVVWxWVW43clIyMkJaLUE?oc=5",
+        "domain": "caledonianrecord",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T090359Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYVVHR0JLaDZSbjVVLXhNN1lvV040NTh5MWxkcXNLSzV2UzhkR0pvU2tENUxFdUNCQjZKOE43cjFLN01PMG9hVkpWdUJtbHhxR2JOTUNndWo3Tkt4TTh2a3NrWkxORVZfNFhRdG43M25TWmR5SjRfbGdyczZMeElnRDNGLXY2dks0X1R5alV2RVJLN0ZES3ktTm40d3ZfTXJFSFhyMmhzWmRmam1IaU5VZm9hU3U5dHE2TGh5Y0NxMnBmb2VNd2xqblpYVG5Ob2JBV3dsaU1CeUZwZWxSNm1yUHhuQUdoTnZobGpv?oc=5",
+        "domain": "thekilleendailyherald",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261225T205819Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcFlvZE1pR0FYTzRxbzRmN3l2WkVVbHZoQmNUWXl2SDJZelNnWlhCempISzFBalAyN2ZfUHMybS15U2x4REpVMkhkQ3M5VkNpRTNDd0xOX0N2ckZzWlBEak0wNWZPQ1g1Q19zbmF2bzBOMWhyU0JFVmFiejdqYkFFX2RYWFBsNXBMZ3JRdTBBdUxTZlJKTm9HY3F0TVFBYW1DZjlJQmhNS28xd3lJYWFfY2hZaU16WUdZb29vcVF2QkVIaWFFclE3b29MeUsxZF9JOXd0UjV5Q1VsLTRObHNBaDg3cjV1ZXFRSmMxb0dicmlkNmdRZG4yYWdxOA?oc=5",
+        "domain": "thecumberlandtimes-news",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T103301Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "How a US military operation in Cuba could impact the Middle East",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LanctUmJkMXJWMXllTXdJUkZOVGZ0R29fZ2Y4WHhUczFJNTg3cmNmMjlOMGVMSjI1N0pXamxKaFJOZ1BMOHhRQW5NRXcwd0IzeThkYTJWemtLVjdk?oc=5",
+        "domain": "thejerusalempost",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T104315Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
         "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWjdhdFFjSWRjalZXaHEyTDBZZEFwaUd6QkpJVFk0WGdjZ1IwMEgtZ1JXdDhMNHY4NEdHdnVUS0FDUGxQdVItQWVHc0c2LVpydlhYaE9EaU43RFY0d2RENVFxTXpCQ2JZQTNBWkkwU2hqb1V3WTZfbzJEOXJqWTRPbTNJd01raE1Bd1JUTmlwbXdtaWV0bTRSYjRhTUtMbFNqMVM3R2NEVWd2elF3c0owXzlmZGpmeEw3QzZHeGwxUThheFlRR2d5Ti1Yc19aZkxJUXVHVi05cWNUY2dRTWlTY0F6WlIzQ0xINzhJU2pETVM?oc=5",
         "domain": "indianagazetteonline",
         "language": "",
         "tone": 0,
-        "seendate": "20261225T204100Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran-backed Iraqi militia attacks US military base in Kuwait",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR3l4QlJEOTJwU05iUkU3RTl3d1hTX2Z3WHBnWS1fM2VoeVF3c0hGRFQ1MXF6RFN6Z19OQXZkUjJUcTU2YlA5TEY2ejEtaWZsQ1RPaFd5b2x6ZnpNTHR3VHh5THdfZVEzQ1hvR3pvcEJ4MlhRTzl6OFFXblVoN3VGbkN2eF96VkQwZEZ1REpiaUFMR0JsbTZ0a2NIamtFQQ?oc=5",
-        "domain": "news.google.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261226T042741Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Christmas amid conflict: A Palestinian Christian's perspective",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjhsbDdSUkVPQ212cGJVX1RzZWZiQnRqZ3pvUWJPMEdvNUV0eERzODZvQ3k5eDdlM2FoVHMyMFlPcGZtaGxWajlBSW1EWDI5bnhJbUVqNElFZERQUHZmZ2dSTGtFcElxU3FRMmQ4UWJwNVk3YUk4Y0R0eU9WeVZ1QWhkZEM5S2pIenp1NEVjTnljUXhQY2IwRzlVSHRNQQ?oc=5",
-        "domain": "www.christiantoday.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T090440Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran’s Proposed 60 Percent Salary Hike Threatened by Soaring Inflation as Labor Unrest Spreads",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTUdFZWxiYWZWVUxZU0lsbDRGR3RHOXUwbm9sUmVxMmxFT3l6bnBzQnpLRHZtMUdjVUoyX3c5eU9JMGpDSm1KUmRTcGR2RXdyZ3M1YzdBeFVVeEVRM0xKRTRGQnNvSFNZMi00YldlVVFhWUk5MHFSLVdqMnhZUm1YbHR4OHRDcm1vaERrcnZHdHBjNnlTN3ljNDRqNkoxUjN2YWJaT0t5ckxYT19VdE1Vb1FqWTBzOUtmZ3A3WXAzR1BfVXRl?oc=5",
-        "domain": "algemeiner.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T103500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Sudanese army claims clashing with RSF militia crossing from Ethiopia",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rcDV0aXRvdkdCSDNuSThYelQyTTBKeTFIR1NSUnZ5MVlLbmljZFR0WVFCbTJNQUlRYVI0T1FydXJHb2VNcm56bEgwZHJGaUhKSlRzSHQyREc?oc=5",
-        "domain": "trtworld",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T073407Z",
+        "seendate": "20261225T222010Z",
         "source": "GoogleNews"
       },
       {
         "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQamlkZzFpTW85S1VPRlV5NkRsNm9iRkJ5R21KcWtpYl9KMUhtZU5oR2ZveTFqaHNoTE1tMUpjQi11SDB1ejBtN3dLWjBiX05xdHlWd0FOdkx0aTduSW1neGlIM3IzRmV2WEZOby1XZ0UyWkt1ZFd0NjE5T2ZCdWt4NXN1bXZYSUhXNy16Z0dSeTI0azZYcEpMRUZ3eGdCdFpDNlloR04wd3lwRmQwelpEbGRmeDJRYThERERWLUtjTHhtTzZBUW45MlJqMmxSbWhXU25HUUwtQk52aTlXNExIdUNKdVZYS1ZhNWNHbjNBQmFlbXBrMEJ4b0p3?oc=5",
-        "domain": "corsicanadailysun",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOa1E3a09abnI2emZYN1R3MzAxdDNJMmZPVV8xenZmSWFCN1lPcFhOeGlHbXpjU1ZjVmwwelp0SVNOVUJFN0M0MUdTWkFUSzNpMnRBeGRmZzlpNVFaVS1LTzZWWll5RXFqN01xcTBNS3ZuYk9Xa0ZfdWpNMmRuNndnSTd6QWp3RmNkSl9nMVN1ZmJZaGZfYXRXZGxVOFh2cFQ1b2xCSXVnN09EQV83WmZWMjJwUFhINzdKVUM4Q0l6blFHbjRmMlBpdHl2b1Q0YmVWTktZNkcyLWhzMzlqUnozdVAtRm1LdFVUMHZzUGpYc0wzQkV4Yl9oMjRWODhtTHU2aGNV?oc=5",
+        "domain": "ottumwacourier",
         "language": "",
         "tone": 0,
         "seendate": "20261225T204120Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Sudan’s army and RSF militia both claim control of Gallabat",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Kd3dQOE02cUZISlpiRUVFQy1mWWhOUVVxRHEtT0JFMmJlNklaU3ZUQXQ5LXVyMDVVQlhkMWRPZTBIWGVPd0hQSlMxRE1WRHk0YlB1d1pvTlJpMFB2bDJweXFzSnlTQ05oTGQ1V2RB?oc=5",
-        "domain": "dneafrica",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T224313Z",
         "source": "GoogleNews"
       },
       {
@@ -365,21 +446,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Five killed in Iraq militia incident, cause disputed",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGpGVnhhelR0T1RKQnNJN0lEMVQ2QTBkMXlMaDZPbTZZcG9GdU4xVEJmX05RU2xyd2l5bjkzeW9pOEQ1NE1kdmZpOHpIaHpBXzYyLUJjWTl5OVlMamZDc3RfREZFWG9YWXJnX1hrUnJJV2xtb1VIUGdhNzV6YjlydWpBTFZZWFcwNC0wSmJBZzhyREVqZVlackhhVkg?oc=5",
-        "domain": "arabnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T001510Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Lebanon: Unrest challenges government’s pledge to disarm Hezbollah",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwenNqdVdDUDZXMXl6a1MzbEt3SEZFY3E4WThIYWc5d3VTeDRIbDBtcGpUMFpyb3B6Unc1S2N3WVNrY1JhYjBtSS1jSVRFNUtuZ2JCVnoydkNkOVk?oc=5",
         "domain": "bbc",
         "language": "",
         "tone": 0,
         "seendate": "20261216T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "'Riots, clashes and violence': Bangladeshis fear fresh unrest over Sheikh Hasina's homecoming",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX3R5QUw1UE9vMlZIaXRMak9DOUQ1VmJuWUlzSzVWSUN5Z1hfMlNDbnVSd2g4c2IxYmp0TkdEcVZnYW5qcXJNMjlxM1JyYlkxa1BwMG1YS2tkc29tYlZDdldPS3VHOFp3LXJZUUJsRGtXbm5Lb2xrNEQ1dGVoa3ZBV3g5S2t0N05OakhGa2wtaHVYcEhQOEt1LWxFb3Foekk5Y3NNbDZiSDBjZ0NSdVpaVk9SN01kdjgySGdvNWdialhKREczbFVFUFg3d0UxbmF3bXpXZ2Jn0gHjAUFVX3lxTFBydTVOci1WeGdCNGN0MXlTWm9HZ2ZnS3JvbDN1TTdWM2xsdWtmaDBVUUFMSmNIdGtWVnBJc25FSzBYR2RvRnA1b2hlYnExMHFjMjllN0JFZE9VcmZoWHIwbFBZalotZHlTRkFXSTFrVkxKWGV0cEY3Vy1Vd2tCZGFoYkZBQnlTY2FuMVRkM2RiVk1kV2xIRWdqOG4ycGZuUWM2WkVCdC1TdlJGbGJKbVh4OFM5TDBYOTIxeUxkc2twYzhodmRFY2FjZjI4T1FjWmozVVBiYy1IQnpXQUw5U0xDWWtF?oc=5",
+        "domain": "thenewindianexpress",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261226T095530Z",
         "source": "GoogleNews"
       },
       {
@@ -392,102 +473,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Renewed Conflict Deepens Economic Strain in Yemen",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQlVGeG9hZjNiM2JFTFRiekU0V282Vk9PdWZ6Y3dacHk3allZYW0xS0RvMHI0LUw0ZzJZS3Z0cEh6ekhwb3ZkU1lIcUVwNG5IWjdSTTh6YWtNb0ZFTHZEaGg2SGMtU013aVJTZzQ2ckhMaU1teExEWFRYSERJdVpQbHZ1QXhtVGpQcFJXa2p2VjkycGtZVTNjeXpJQnBoSkptX0FsVnVEdnVGZHBh?oc=5",
-        "domain": "worldbankgroup",
+        "title": "Arab League condemns attacks by pro-Iran militia targeting Kuwait",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeDJVUWdScDByM2doZTBMZjQzYmxyVVp4X05vMzc3UUZ2aExZWktaVG9xb0R3UWlMTHlBU2wwdzMycEYwUmk3bFh2dkZEcjczeUJLVWxqSGduZFR2Zk5wSmd1aXF2NXRmeUJJb2VEby1DSlVxUFJteGdCb0ctWEpOellGNzRfWFQyNS1jSXF1YzJyTlBzQTY5WVVEU2ZZUmltdzEzTkhiRmoydFYwS0E?oc=5",
+        "domain": "arabnewspk",
         "language": "",
         "tone": 0,
-        "seendate": "20261216T104133Z",
+        "seendate": "20261226T081730Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Iraqi Militia Linked To Iran Claims Attack On U.S. Base In Kuwait After Deadly Pentagon Strike",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQOUxMd19fZ1BvZGxPaHZxSmZWOEp5QXByM2JJUmJBVXlFVk5KUmo5NDR1WGw3M0xPZ05tcThiQnFoN2VRZC11dDN5R1NuaU1PVUd3dTROYWFOcjhEa3lvd3Q0NGJaeWhEWUJqODNTODVpSDJEN3UtOGt3Z3VVZFFTc3RUa2RXeEZOVFZ3cjRCUHRYT3FWN01xYjF1QjFob1JDTHN3TlZURm5fbzdycHpjWHFxa012c2lOYlRDQlNZcWQtZnQ1S3IzMnlZNU1Sa1hoNWpWejVTeEk3SERPbUV3NFBKdjI1SXktUHo4cVp2ZzY3WlZZcHRFeUR5MHFGLTJTTzNic9IBigJBVV95cUxOQW5LZjdlaUFJMEtWNzNxcWtDcmhqOXNRbzlWSmtyZWFsV2ZUZXJfUlhjSlROdnFEVl9XSlVtY3NDRktMU0g5NmR1YVh1bi1BX3YwVVFoZ1VOVDctOXpCbXJJWWM5eHh5a0hFRmJEMzMwYmctQ3RvUjFtclIyakNtS3N5ZmtERzV1dVNSYUx1UkFDRUVHZmRfWnZ2OWFGYnd6bUFGT2tuYjluX1pBVmFQVnlLN2x4bkJ5SUtjaFhFMmpoT09UWFlpQlpjbEJHeHU3QXpzVnM2QmFmN3V0YV9HRkJad3lJRC1oWXR1cmk1cWd3SlpKei15ZVBDR3ExZlVTMExRX09KNkZlZw?oc=5",
-        "domain": "thetimesofindia",
+        "title": "Iran-backed Iraqi militia attacks US military base in Kuwait",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR3l4QlJEOTJwU05iUkU3RTl3d1hTX2Z3WHBnWS1fM2VoeVF3c0hGRFQ1MXF6RFN6Z19OQXZkUjJUcTU2YlA5TEY2ejEtaWZsQ1RPaFd5b2x6ZnpNTHR3VHh5THdfZVEzQ1hvR3pvcEJ4MlhRTzl6OFFXblVoN3VGbkN2eF96VkQwZEZ1REpiaUFMR0JsbTZ0a2NIamtFQQ?oc=5",
+        "domain": "news.google.com",
         "language": "",
         "tone": 0,
-        "seendate": "20261226T030358Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Saudi-led coalition releases footage of alleged strikes on Houthi militia in Taiz",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGeWk0WURuaDdhMG8zZngtbHhTRlE4YTlLRjl0SVZZZms4QnJyRWdycDJGVExhbGJvb01tMFJMUHk4bWdrNXJKRFI3RVNMblh3YS1oOGpfZWQ?oc=5",
-        "domain": "trtworld",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T083619Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Five Killed In Iraq Militia Incident As Authorities Dispute Cause",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTVFVHFOa2FGczFKLVJzQjFHclUxRE9mUzhZaFEzT3NmX2U1NTVYQ3ZuV1JXeHgzNU9nWFNFaks1S0RkalNpMUZtY3A5V0V2WC1CblN2WFotaHZDQXpmZTUwbkwyRGRkMzg0SS1pQllTaTllZXRLcXNNWGJ5RkpOUmdnLTd3bjRaQ3JpYXVQM1k?oc=5",
-        "domain": "arisenews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T144259Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The One Thing to Understand About Conflict During Divorce",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTGRoRWJ4eWpySFZhaVFkRzdSWXBROEJ5bEswMDhobW9hMGx5WDhpV0xWM2FiS1dRQzBUMXNzWGkzRVJMNlJhdUVObHlHc0JkM1lUZmhTWkVEQUxZUEI0bTM0cU1JSEloZUp6cGRPbTJDb1NDMUFkU05KclY2RENNWXI4MXpSMUR3N2phVk84Q29PUmU3dmZyTktyWWlDcF8zMXVGaFRncENmbm1UMDFnNUZTal9mSzNnTV93YnNKSVpncDJDellJMnhGbTI?oc=5",
-        "domain": "psychologytoday",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261224T010327Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "In 2026, tigers grab headlines among big cats in Nepal",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGI4UVZjdU9hWjA3b0xCWjdLbzh2V1JYRkRJcmJIV1ItZ2FpZ2hMcUhhbDZNOFdzN3BxSWp4VTJVRWMzVjNtVU54WTVqblZ1VmthMGpZWWp5RFBXSXN5ay1OcTZWeXB3Y0ZkNXRoc3BvaThPc0JDSUxKSndWd01ZZXBBTkhDaXdUaGhsYTNtZTdjd9IBlwFBVV95cUxORW9YXzlsMGEtRmdwV2lVZWtEY3p5bmlfaURVeEFLd25UM0luOUgzZXNpT3VmYnpqTnlnVFVSNU45dk1nQUJSNVY2cW90VFc5d284RzFfZmNDTkM5MkxhTEh5Y3BEcFk5cENlSlc3Z3ByWUY5ZHFPVThjMlZKTVZiZHhnaHJRS3FyRm5LVkc3Q2RTVkZGdl9R?oc=5",
-        "domain": "mongabay",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T114550Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Hundreds of children celebrated Christmas in the conflict-hit city of Goma in the Democratic Republic of Congo on Wednesday, December 23. \n\nAn event dubbed “Santa’s Village” offered children a temporary escape from the hardships of conflict through gift-giving, dancing, painting, and games.",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOTlDOHR4X1VOS3M4aFB1X09GR25CRlVoVHJyNTBHVTZkUGotR19OdmtLLXg0SXU5ODdKd1RGbDVGaWVtQmRsWUkxMDBVQ3pVWF9IWmI2dC02WHRFU2JRc2JIdFNzMkhPYlBkZWJFT1VFSjI5TGVVRzFvOEVpT1hnOFVLQ3BjMzJLZjV5eE1VbDlaMmFRUGVWTWZSRExzUXlCaG1IN3dST0YtbjBiTU1LZ0FvRGhoWG54bjMwbS12WjZPejRTc2Z4ZEhGTFI1WkduZkVtVVE0aw?oc=5",
-        "domain": "facebook",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T131009Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Trump hints at military action in Cuba amid ongoing Iran conflict – The Hill | NEWSNATION",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ1VnLU83ZzVQTzJuM1lRWEFKeDVoSVItZERfX3I0OHk4YmcwSmU1MkpqSUFva1laR2lFVmdtRGFyQkZvc2hqTXRtM2NxUTdiZkV5X2pyb0Vva2c5UUdmUzhSWHNqT0FGZFJsWVVMVWFZY2xXZWJadDdHWVVOV3RZVlFEVTNFZ1ZTYVVpelpwY3VhelMwYVg1cnExSEVmZVNya3lSV2RIN2Q2TGo0NlZxTVdDT3BNS1ZEUkp3REhPb2FYbHNwN01NYXN30gHPAUFVX3lxTFB4N2txV211MmtlUWVEMFNyNjg2VklXSW5pMjZZNXliMGRYSUlGQWJZMWhoMHdOMGZ5Z1BQaVZSTjdudXdVbzlkZnh0RnRGcTNtT0d0UnZZUGhkaU8tMjQxZXdpbXAwcjUyTjNFZkZnc2FNTEh2Zk9XSEMtQ015Ujl5b2dGZ1lSQmV5WnhBUnFNRG40UC03VS1vUDZrOUhGR3Z1OUtDTUQyczYzODZLdmVOa3FuenlPVFJpYnJzdTFoc3haUWpSRjFRekxKZVJBVQ?oc=5",
-        "domain": "thehill",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261223T162100Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "In your opinion: Town Council member has STR conflict",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaWRMcXRZUHRHaTc0RDRGVTBKaWpOOVVPSmhWZ3dPUTE4S3B3WjhuV2VEYXNUX2xFelhCUmxDNlV5LVdpbDZaNVdVanVNOTZYSy1oUmNQLXl4RkZ0UTlrcDBLNU5pN1lfcDhXb0kyUUdNRmwtN3psak9BRm5mbWVCeExfQ0QwaDl3Sk1DWkpOUlFnTmExaFQ2T0tXTHNjeTBsTW1ycnFyYjhFZFYtZDkyMHM1ZE9FNlNWTFdWZTFzLXJDWWFBMG1keVpISmpMc0ZxWlQzMVU2azFMQmhmT2RhbFVfWHp4aEd4Wm5wb04teDVaX3c?oc=5",
-        "domain": "thedailystar.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T220000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran-backed Iraqi militia Kataib Hezbollah says it attacked a US base in Kuwait",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeE5la2pKX0FPdm94Mkl6NGUyck8wNkgtaUJObU41d2tRQjc0MzlCRnRCNkdTb21fV1hJS2RNYzNGUmJ2SnhrdHZFdU5WLUxtX1hiYTZyR0NFOXBWWnRITFMwWnBQajg2WmJHUlduODBVTUc1a0o1M1hKQjRtNXRtSmxtcU9xVmxsRzdvUnFkVThBcV9UX2NwQ0owdHlZTnZ3UnBVd1hfS2pVdw?oc=5",
-        "domain": "primexbt",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T210209Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "ABS-CBN News. . Hundreds of children celebrated Christmas in the conflict-hit city of Goma in the Democratic Republic of Congo on Wednesday, December 23. \n\nAn event dubbed “Santa’s Village” offered children a temporary escape from the hardships of conflict through gift-giving, dancing, painting, and games.",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaV9aOWxESUNwenJ6QlVOR1BmZzFlU3JEaFlZb2lsTmNtaWNBZko1MVkzcUJVU2tJS1RLNkwyY1JfMndiem9XYjhCSVk0VkVOLWgwMGNzYjBIM01iN3JRS203WXZFUG50V2ZzR1BmYzk3Y0t3bGM5VFYybDhpNllGVFMyZ2NuN1JOcDVid3VpY1M2eHJ3Q29oWjBucHBTUnE3MjVMOG5nTnF4NkZBbGk0a3Fra3h1TGJEWjFJb3BRYzc3dFBaak43MXdyLWZQaTh2VG5DNm5uSnc?oc=5",
-        "domain": "facebook",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T120411Z",
+        "seendate": "20261226T042741Z",
         "source": "GoogleNews"
       }
     ],
@@ -526,15 +526,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20261208T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "KFOR Enhances Operational Readiness Through Multinational Exercise",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc1phZlI1TkdmLTVreWxEX1hmbVlXV1VoRXUwdDRPZnIzN3NqVUlSWklnTnY2OTdmRm1pblZJbDZhWVZsVGRTRzhBdUc5dUkyR09rbEYtTERzU09JQjJManczbExYQXhDOTM2QW1aS3R0Mzd2bjZ5LWJQRjVQbTAxMUNsZzJkb3Z6dXVqdTl5cEhZYm82ZW1NX0pxMDY1cXBfSUI5bHczYndObUlaU1kxOEN0cFdYbFRYNGVlWm1qTjZGaEhwY1FBMA?oc=5",
-        "domain": "jfcnaples.nato.int",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261207T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -583,21 +574,21 @@
         "source": "GoogleNews"
       },
       {
-        "title": "STEADFAST DUEL 2026 Concludes, Advancing NATO's Readiness and Future Warfighting Capabilities",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ORUFUTWFNY1BrRVZ3M1ZfOEk5eHBLX0pRTXg2OWFJZ2ZRNnBEekltWlAwZ2VHcS1nQ0Nzd01HYldWdFZ4X0taNVBfQnZGMDJRb2VLb0doX1BSeEJQSnllUA?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261019T070000Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Arctic security",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DV3ZySHgzT09QRnlobDZZUnk3cGpNYVhveFJDSGFLYnlkWUVCMi1XQ0FLYXNSbWREbTF4WUd6QXAzMnhPenVvOUVJOUlUSFBiWng4eG1pM1ZQblhjLUN2aEZEUGR4d0d0ZWlpV3ZxNXBMNkFOM2poVk1UcHF6QQ?oc=5",
         "domain": "northatlantictreatyorganizationnato",
         "language": "",
         "tone": 0,
         "seendate": "20261201T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "STEADFAST DUEL 2026 Concludes, Advancing NATO's Readiness and Future Warfighting Capabilities",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ORUFUTWFNY1BrRVZ3M1ZfOEk5eHBLX0pRTXg2OWFJZ2ZRNnBEekltWlAwZ2VHcS1nQ0Nzd01HYldWdFZ4X0taNVBfQnZGMDJRb2VLb0doX1BSeEJQSnllUA?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261019T070000Z",
         "source": "GoogleNews"
       },
       {
@@ -1132,6 +1123,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "NATO’s Hybrid Flanks – Handling Unconventional Warfare in the South and the East",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT293RGJoY1lWbXRtaTI3Tlk3R2l5aFE1b3FmVWpyRUVVdkpOWjlPQzFNMHhTRmY5cVBKYmlzdldXaGVKVmw3WUtkVzcyYU9tNjNxSzd3Tko2eXl1a25uTVVBUG40elp4emEtVDgxQWMxRHVSWUZpcE91UzFvNmZUTTNWajBWOUlCc252T2NRU1MzdkxxZ1E3VEpHOXRGNWRDY3MzS0MtTGNjaUpGbmEzNUZB?oc=5",
+        "domain": "natodefensecollege",
+        "language": "",
+        "tone": 0,
+        "seendate": "20250707T231216Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "L’OTAN renforce son flanc oriental",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUtTZC03eFhWaVBRZTFFa3ItUmk1S2hhNk5jaTJTRjg0YW5paWNPSzBtaTZmcGpSSzluVXhkRnVIaDM4c2FOUUEzanZaTzVQZk5iWE9SRjI4cllVTjhlR2EybjE4Z3RYOTlwNGhaN3JUX1VJMFBWbGx0V25rN0dsdjJzbWI1alpfMWhQSDkwcWU2UmFmbVVhYkZZdlhBV0ZMczZxbWZIV19lY1lPTEE?oc=5",
         "domain": "northatlantictreatyorganizationnato",
@@ -1246,6 +1246,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20250707T222333Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Renewing NATO’s Partnerships: Towards a Coherent and Efficient Framework",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWkg5NW5xUUY2SS1UUVBFU2lfVm5PVDd1MktjNzJGWkpyam51X2pZeTc3cF9IdkhDazhLd2ZfU3dOb3UtOVQ3dVUySjdSd3BOSVFoc21QY1VCaTNlUDRsWXJLRl9peTlhWUR2ZDNyR3hvZ3hCTTliYW80TUxfemhEcDZGNy1OT0JCV0hXRy04S2FkSlBCZTQ2S3U3OW1ZMXRjV2lMZDVUdU8?oc=5",
+        "domain": "natodefensecollege",
+        "language": "",
+        "tone": 0,
+        "seendate": "20250707T221740Z",
         "source": "GoogleNews"
       },
       {
@@ -1382,15 +1391,6 @@
         "tone": 0,
         "seendate": "20250707T172351Z",
         "source": "GoogleNews"
-      },
-      {
-        "title": "Major General Jens Arlt Takes Command of NATO’s Joint Warfare Centre",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBibHROQnpQSnk0M0hkV1lEb3JnMmpMYXZmbk5pYXJkVVljREdoV1h3aDNKblRJQi15bm1xbW5kVVJZeEs5TmhTOThsbXl4SzUzV2hHWFhpWGVmd0p5R1pYSDBSRGRsVUk?oc=5",
-        "domain": "jointwarfarecentre",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261016T070000Z",
-        "source": "GoogleNews"
       }
     ],
     "exchange_rates": [
@@ -1479,21 +1479,39 @@
   "entities": [],
   "events": [
     {
+      "title": "\"Domestic Politics, Taiwan, and the Prospects for Conflict in US–China Relations\" - by CWP alum Scott Kastner",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSFltYnY0VnF3Skt4dGJoaWowTmRYLUJkUzdsbDFGcnZKMUNGVXRlaU0ybjZ5Q0piYS1CZkc0WWJRNEdldGExbHNRZzBRRGhBSEVfUTBreGJMa3BGd1RZYzMzbmFYVmpiMWdxc0dCQVBNclQ2SGtja1QyYlRVZFAxME9kSUdFbVA1SDBsZGx1Tm5SVzVkenJHaVloQ0xoZGdPbnROUVAxZkluNFFUc2xtUWFpT2hlZXZFWF9hR2pzaWM1QQ?oc=5",
+      "domain": "columbia-harvardchinaandtheworldprogram",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261226T031400Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Iran-Backed Iraqi Militia Says It Struck U.S. Base in Kuwait",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNXFfVmI4RXo1bkFGUHppNDV5QmlnNGlXYXlDVmpIcGdYZ2VjdWFVNFFnUGpMOVlCS3dKb296c0tYZVNoSFJfRmR1aXh1UFZpWE5GbDI2Tmc4bktxbG1fdTExc3IxVGFnT3ptMy1zS2NhLUFsaEI4dXBHU0IwdGw1ZmpmUHFWdl9NbzNReU1oN09XMWFBVjVfQ3FpUWs4TTRmMkk0OEFyNWdMMDQ4MGowNjN5SGF6VEJfVlRLZHEtMldibnd6ckswOU4xU2NrYzEtU2RnT3FLWms5dGVGMXJEZU5DM2hDNHozWVZycWhqcXhOZk15c29xblFIUWc?oc=5",
+      "domain": "haaretz",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261226T073600Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "domain": "reuters",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261226T003422Z",
+      "source": "GoogleNews"
+    },
+    {
       "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rTmVYalhlaVBMRWhlc0QxWlRiTGtUY0hUVUlmVW5NZGR4NmVQNkhnbU9RN3FCY2VFM242dUFFSlZYbUNWMmt0WDNHNG5XMXFjNjMwOGFPSQ?oc=5",
       "domain": "unnews",
       "language": "",
       "tone": 0,
       "seendate": "20261224T121347Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "War correspondent Sally Hayden examines acts of love amid conflict",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVG1HalA2SG1MRUt5WnVRbm84WXZaWTRTdkJVSHkxRG55QUxHRHMtYWtYTjFoZ2tFOUQ3aU9mYnFUczcxMGdwYnJyS0ZNOWk1ak9lMnVJMTF5QlU4ak5qb29TR3VXUWI3SDFPdW5QR1FXTHhETno4a1lXMy0yVDBiVkI1S2taTEdsWWRaZEswVTFaZXE2eUJhel9jMEdkZVR2WVFrb0RDb3JUdnN1clE?oc=5",
-      "domain": "theworldfromprx",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261225T215252Z",
       "source": "GoogleNews"
     },
     {
@@ -1506,6 +1524,33 @@
       "source": "GoogleNews"
     },
     {
+      "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+      "domain": "apnews",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261225T204100Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Iraqi pro-Iran militia Kataeb Hezbollah threatens US embassy, Washington-backed prime minister",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQN1hRcFZ6cDMtSjh1N2l1Yms2c2E4ck4zSExTZWxIX210YXc2dzRuM05CY280Uko4RjRQSS0tazRnVk5NamJMZURTWGZvWk5yTzU0bFo1eWVFM2VIVk9SYUFDRFpNYUN6ZVQwcUdvaVlnZFhXWDZ6eS1nMEFzbV9oYWhqbVJNSHpiR2VYRFYxVWswVUlqY3NZd3l1SjA1VDJkdEVMZUtCT0wxR09HWElUNEdLNFR1X056Q2FybGtSSmZXRTd1V2lsWUE1b1lRUGtINU1KM3FB?oc=5",
+      "domain": "thetimesofisrael",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261226T124503Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "War correspondent Sally Hayden examines acts of love amid conflict",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVG1HalA2SG1MRUt5WnVRbm84WXZaWTRTdkJVSHkxRG55QUxHRHMtYWtYTjFoZ2tFOUQ3aU9mYnFUczcxMGdwYnJyS0ZNOWk1ak9lMnVJMTF5QlU4ak5qb29TR3VXUWI3SDFPdW5QR1FXTHhETno4a1lXMy0yVDBiVkI1S2taTEdsWWRaZEswVTFaZXE2eUJhel9jMEdkZVR2WVFrb0RDb3JUdnN1clE?oc=5",
+      "domain": "theworldfromprx",
+      "language": "",
+      "tone": 0,
+      "seendate": "20261225T215252Z",
+      "source": "GoogleNews"
+    },
+    {
       "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MaW4xdEVJc1UzVEprRnNaeWtGV2liM3RUczM5U19oZjJaUUxOODl1UVlvc2ZWa3pXOU52OHUyZTNZQllOQ2tCQ3MtcmNrLWRTZ0k3OFF1ZEVIcEpjcGRpd1FGZUtQODhmeXdyS3NnOWdEYmVJZGFFZDczdXZuNEU?oc=5",
       "domain": "wired",
@@ -1515,48 +1560,30 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM1hham5pRUdGSmpieXdUajNaN05MZkpBbXEyOVQtaWJOMzZQNmhNS29xVzJ6NjV5alItOGJFOHRKbXVZb0R6ZEtvQ1I3UC1ocnFhd1J4eHlYQ0VhVFZVZVNRbl8tR2Ztel9IUlFqZE1Jbkh5MUQ2VzJPeWFndGJvZU4tRGVqemd3dkQ5enFmU1ZjZ1VjT3VQZFgxN2JtdUxxckJvNWlsMNIBrAFBVV95cUxNU2U0dHl2NFBqRDBlVzhhUjhGR2pkZ3Q1dVRPNUJzSXBrQktyejZVUlp2MF9fNngwU3M0WmZpVVh4cFJrSWJhcm1Zc2lVVWNoOGFsc3lTcWVwRXZ2TnhHUjNKdHJ4MThGU2NxUU01NkdpN3lhRnlobXZjbFczZlpYV281ZThPZnF1MmlTMFVBZU10YWk0bXJBY2w3TzZfTHU5eEd2UFlTVnhRZTMx?oc=5",
-      "domain": "thetimesofisrael",
+      "title": "2026 in Review: Defining Moments of the Israeli-Palestinian Conflict | VIDEO",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2VKa2dLbUFaaVhSTFkwdzBEa05WRk9sc2QyTkhUMERmWXgxeHJRTXIwZ3FwaC1kcGFHd3FiMk8yZk9ZemJ3Z3FuaEQzWUhoak9ucm5aYkM3bFlMRUVYRlRjbDFkQ2FpbzVOQjJ4VHpiSVczT1lsSk1ZR05MR1pBWFVpYWhaNXotbkNNeWhocGM2NjA3aUh0N01CNTlSVFlZSENrdzVpZVJRLUZRWDlCcDFR?oc=5",
+      "domain": "moderndiplomacy",
       "language": "",
       "tone": 0,
-      "seendate": "20261225T235003Z",
+      "seendate": "20261226T103034Z",
       "source": "GoogleNews"
     },
     {
-      "title": "'Ruined by baboons': Ethiopians grapple with human-wildlife conflict",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcUhvSUo5ZGhtU05YRENsQVVheS1ldkp0ckVpRzNBN1cxVlpPMUN1T3VIdE9LMVUzMTI0eEhwbGZ3b3ZVdzFIS3pnaklENEJkSHdfN3dYWEN0T01EbHpKM3QtYXBsS3NPMk9XQnYwWWVucmhDdGJjX2pNSzAzS0NiOHQ2TWVtbDQ?oc=5",
-      "domain": "afp.com",
+      "title": "Boko Haram attack kills 56 Chadian soldiers, army says; some 200 militia members also died",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wb3pRSkNpTHRJdnAwUmNBU0pmSFBoVUZhZmFWWE9MMUZOSllKZlJHVFhHbUxqdFluQ3dSLTROVXpuVFFSZlJsa1l3QjMwVFlvTjluLTUwdk9PQ2dBd0hEdjd3?oc=5",
+      "domain": "cbsnews",
       "language": "",
       "tone": 0,
-      "seendate": "20261223T080232Z",
+      "seendate": "20261226T103600Z",
       "source": "GoogleNews"
     },
     {
-      "title": "An Iran-backed-militia in Iraq claims it targeted a U.S. base in Kuwait",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSWVRTDVFOVkwQnNGTnBBOGk2RjIwakI3Rjl4aV96d2pMWlBMTnZRNEwtZXNhQXNKQ0JyU2ZQakFhREdCcVJpcXRVY2lmSDZDNEFRNUppbVg1c0NCaWQybnNFZXAzNXB4YzRUeEVKZVZybGppNFhoXzVmeHZNWHF2RTVieFZPVTQ4ZkppcERRaDJyV0hmRHdhakNIY0xoWVFUX1RpVk5aRlZUWmZrSTk3RWlPQzhaSjVPQ0tFSUEyMEhaQWhTMzN5YzU3c19uS0FoR2NnTGdFSEFUSXZnRjZUU2dXWVhQV1lFaF9XTA?oc=5",
-      "domain": "inquirer.com",
+      "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWW9wTFRUcDlQV2doclpTQmxqRzFPV1dsTFA5YUpNblZnbl9XdEhUT19DaWJaQy1McFp3bUdtOTJVLWNTUHRyTHhPWk9MVU1rU3VHNV9XajNkSHAyaE1SOXVjRmw1YU1sclRrN3dsZWJXb3lkQTJFcFhtMjBrd19hYWI1cDNBVEtVNFZnVlA4RkRGOFo5ZDV2WGR6M1pMN2xfN3BseE5YdFVPSzU0NlJEdC10SHBIemxzUkUwVUE2dWY0ZVFpNEw3amY2TzY5ajI3NlNUTDBzb1ljX3lwWnM1N01rN3RwOEtZYUdxZEp2Y2hpLW9ERFVoUDRNX2h4U2ZPb2c?oc=5",
+      "domain": "theheraldjournal",
       "language": "",
       "tone": 0,
-      "seendate": "20261225T215143Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnp4SjI4NVoxVV9LMzFNZGc0UXZXUmpBSktsWGVvWVRTNVduQXNYekFkUHBYV24wYnZnMkx3anFiTVV4NkJUaG0zdFhvSVVCSFd5T014WkllUzctQ3Q2cE1JQzNDVkx0c25tYXV0S2c3S25Mem9jYnVvRGQwcWJSOVNVWXB0N3FyVlBUeUFEQlUxRG5uaDk5TjRmU0c3bEdtMmhUcW5aYy1xbU15NnpId0JMVndpRmhTc25OTGFPeGtFTEhpSUlyaE9hSQ?oc=5",
-      "domain": "wtopnews",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261225T204120Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Netanyahu’s outrageous behavior continues to incite riots",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0RKcGRoa0E5ZXZmZ19MakpCR3RYVHlQWmpYV2REUGZaTmsyNDRZVmJQQ3F0Umh1dzR4M2NYZjhuLW1WQ0RmeklQeWFoVUJXUzAyc051NFV1dWx3Z2pqMEJNWEZkUFhIZ1o5QVZLNnpuc08zYzNaVl8tQ3pWSFdEdjlBa21IdnVyLW0tZHFn0gGTAUFVX3lxTFBLZk1WaWZjcXZUQkpQaVphMGxleW4wbnI5WC1Qa0JvMHBncFMxSDhrVlBoNnVONTFPT0NpZUhzNVpNXzFpcFd1OTEzdlNNN1VpS1pmVFVvZ2NIQWNHYkhaOTZwVHpQVk9WMkFlTENOZzJZbEZTV05oY1I5eTFoM05jbnA3c1E2TjR0aWxlRExTVXc2NA?oc=5",
-      "domain": "thehill",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261225T150000Z",
+      "seendate": "20261226T090359Z",
       "source": "GoogleNews"
     },
     {
@@ -1565,62 +1592,35 @@
       "domain": "financialtimes",
       "language": "",
       "tone": 0,
-      "seendate": "20261225T050009Z",
+      "seendate": "20261225T051752Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Iran-backed Iraqi militia claims attack on U.S. military base in Kuwait",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZa3BoZXVoQ19kNDhZNnhWTFU5ZktOZkR0dDNHRWZIUjlVelhlMWZyVVZzUlBjS0RfU0gw?oc=5",
-      "domain": "howl.link",
+      "title": "5 things to know about the conflict at Viroqua's city hall",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdjlMV1AxSWN3ejhlOG94R25XR3VyMmc0M01kbmFQSGYwczVwUl9SVUV5ZzBfSUlGVVBzR1ZNUmdwRkdHMjczcTJ3QUFndTlCNE16SDd0X2Znb0w5QzJOUlNKbnNtcklMUTFydG1ZWFgySzhudmJ3VERZcDhrV01sbTkxYmIzSWxfa1VzbHYxdFZmWWRRSmFWN1lZckFwTGtO?oc=5",
+      "domain": "wisconsinstatejournal",
       "language": "",
       "tone": 0,
-      "seendate": "20261225T233910Z",
+      "seendate": "20261226T113000Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Inside Balochistan’s Escalating Insurgency",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNanNIdDA0SmpuRW1QQVA1THZranFob0FMUVNsVHNuRE5GQ2Z2X2VlV1libTAtaDNVRlh1OGdPa1JPTEQ0blpLV0djZ0d3S1dBRHRmZnZ4emo3aldadFk4eFpBWE52bWE2bXZybDNERlZRREpCNkhMbHJzQkVLalVydllsbnU?oc=5",
-      "domain": "middleeastforum",
+      "title": "Protection of Civilians in Armed Conflict - November 2026",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeENKOTBEU3d6MkZyQ1VuZjZlTFdqNENRZnJRRF91NGxwZzdRcEE4VDJid2d1Rm9DMjBSYUJvSmw5Y3liYlpWbUppajBNTzMtOGQ3NlVKeFFUeVpTNkc0V1FoeVJuMXpBLVJIUnE4YlZwVkUyLWVPMXQ3Q0lkRXJpZDh3T2RSNG9nUGc?oc=5",
+      "domain": "unitednationsinukraine",
       "language": "",
       "tone": 0,
-      "seendate": "20261225T110113Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Iran’s Regime Intensifies Repression as Labor Unrest and Internal Fractures Deepen",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTVNzWHk0YjcxWVpjdGhpeXhieEljSTR1THdMXzNEaUpvbHBodlA2QlA0cDV5Wmc0eEJvRXlwNzNBaFpaV2ZqMGIxd2V5U2JBSG1jMmZwd0d4TlFCLVM5T014bXVDR3Jjd21uR2wwbVJ6d0VfdlA1TjNyZ1VkWjlhbVJsZVNQdEZfQjNZVklEUGFhcGltYldMUk1VT01UMkVCZHJyYVFxUVF2LUpsV0hhdFhWOHBFSUhZUkdQNTZVUmpsRnd6MG82Tw?oc=5",
-      "domain": "nationalcouncilofresistanceofiran-ncri",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261225T183556Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "US warship spotted near Cuba as military tensions escalate",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1hEUnQyTEQ0U3hSR3hIYWJfN0l5bUlibDBQbDNlbzQ2N040RUZENjZqZ1Jrb1gzZVFCdGxsVFgxU3BrOTVLZDNTOTBPemtKNko0YllHTzZWekRZWjdnRGZNVDBWM3lMTHFCeTE5X2RlUy1mcExscXY1SG15WnE4WG1nOWlLNzRSTEVYNWlNVDlzYWQ1MFhJWkRCVEvSAaIBQVVfeXFMUC1yQ0hGdms4R1pRZ1VUeGsxWDY3WE9jSEM2WDRtWFVzOFl2R0tIQXVkSjZzM095dDJINU42RFJHYzN3b19FMVh3MEczMjA0cW5acXU1Mlp5emxNN2FsVlhXbU9HeVRFdUhjQlFMQU8zRnVOcTAyT0VzRldvV1VIWUQ0QjdWTmdkR2RPS3VrM2xWMW51Y1A4WGJNUXB0YzFkOXVR?oc=5",
-      "domain": "aljazeera",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261226T051652Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nTzlhOGZTS180cWNtVG91c2VWRVJFYlk0cW5Ba1RHUEFOSEtldU15QktQT0EzRVY1ZVdZZ0VTRHVWTVhyN1IzeU1wbmlDMUhrQ3Roc1YxcmdMUQ?oc=5",
-      "domain": "britannica",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261222T080000Z",
+      "seendate": "20261224T101716Z",
       "source": "GoogleNews"
     }
   ],
   "timeseries": [],
   "llm_summary": "",
   "early_warning": {
-    "issued_at": "2026-12-26T05:54:55.057436+00:00",
+    "issued_at": "2026-12-26T13:05:51.288183+00:00",
     "horizon": "0-14 days",
     "classification": "precursor-anomaly-watch-not-event-probability",
-    "score": 22.2,
+    "score": 21.8,
     "level": "ROUTINE",
     "confidence": "MEDIUM",
     "confidence_score": 65.0,
@@ -1633,7 +1633,7 @@
         "events_considered": 50,
         "precursor_event_count": 0,
         "precursor_share": 0.0,
-        "independent_sources": 41,
+        "independent_sources": 40,
         "signals": [
           {
             "id": "force_posture",
@@ -1673,12 +1673,12 @@
         "id": "nato_posture_shift",
         "label": "NATO official-language shift",
         "available": true,
-        "score": 48.2,
+        "score": 47.2,
         "articles_considered": 100,
         "current_window_articles": 1,
         "current_weighted_term_rate": 1.5,
         "baseline_weeks": 11,
-        "anomaly_z": 3.37,
+        "anomaly_z": 3.27,
         "evidence": [
           {
             "title": "From Regional Security to Collective Defence: Senior Course 149’s Third Field Study",
@@ -1730,22 +1730,12 @@
       {
         "id": "nato_posture_shift",
         "title": "NATO official-language shift",
-        "score": 48.2,
+        "score": 47.2,
         "level": "WATCH",
         "why": "Official NATO posture vocabulary is elevated against its recent weekly baseline."
       }
     ],
     "history": [
-      {
-        "timestamp": "2026-10-14T17:12:06.054815+00:00",
-        "score": 0.0,
-        "level": "ROUTINE",
-        "components": {
-          "narrative_pressure": 0.0,
-          "nato_posture_shift": 0.0,
-          "cross_market_dislocation": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-14T21:42:27.970420+00:00",
         "score": 0.0,
@@ -3535,11 +3525,21 @@
           "nato_posture_shift": 48.2,
           "cross_market_dislocation": 0.0
         }
+      },
+      {
+        "timestamp": "2026-12-26T13:05:51.288183+00:00",
+        "score": 21.8,
+        "level": "ROUTINE",
+        "components": {
+          "narrative_pressure": 0.0,
+          "nato_posture_shift": 47.2,
+          "cross_market_dislocation": 0.0
+        }
       }
     ],
     "data_health": {
       "events_considered": 50,
-      "independent_sources": 41,
+      "independent_sources": 40,
       "nato_articles_considered": 100,
       "market_series_available": 0,
       "available_components": 2,
