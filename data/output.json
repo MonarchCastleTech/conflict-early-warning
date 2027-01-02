@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "conflict-early-warning",
-    "generated": "2027-01-02T06:19:29.685368+00:00",
+    "generated": "2027-01-02T18:24:48.036107+00:00",
     "mode": "live",
     "sources": [
       "news_articles",
@@ -10,9 +10,9 @@
     ],
     "source_notes": [],
     "source_collected_at": {
-      "news_articles": "2027-01-02T06:19:29.401003+00:00",
-      "nato_articles": "2027-01-02T06:19:29.401016+00:00",
-      "exchange_rates": "2027-01-02T06:19:29.401018+00:00"
+      "news_articles": "2027-01-02T18:24:47.777462+00:00",
+      "nato_articles": "2027-01-02T18:24:47.777474+00:00",
+      "exchange_rates": "2027-01-02T18:24:47.777476+00:00"
     },
     "version": "2.0.0"
   },
@@ -24,7 +24,7 @@
     },
     {
       "label": "News Domains",
-      "value": "40",
+      "value": "38",
       "delta": "deduplicated"
     },
     {
@@ -41,12 +41,57 @@
   "live_data": {
     "news_articles": [
       {
-        "title": "Watch US and Israel Reignite Iran Conflict",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMktkOGZHcTR5NmNDdFBZV2JvNEFmZTRGN2I0ZldFMVFUaTdCQmZGOGM0bWtBZ3BKTjRvQlEzdjJnR1JYYm1qd21hX09teXM5SGYwelB5cjFkUVVlQ0dPSl9KdXFhUlcwZF9MWkhWTHFYd3hXTWNYdTI3RVNPVHJEckY4MTJSWFVVd1ltVUM2RDZCa2F4amc?oc=5",
-        "domain": "bloomberg.com",
+        "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5BUTJfMDVpZWRmcVh3dFRIeFE5UU1TUXh2eFljR0pWbkxZMEdXTjdzbFAzajNUSllwYjA1V2VuUDNhaGZTSXI0VEM0eklUdjkzS1RSTHVhU2hRMFA2VXR1Nl94Zm1HeDJyZXNTUGZJQUd3STAxRU9ycmhGZ29JdGV6b1hGQTVUbVgwaEJUaVpRS2twby01U2ljTFdQNHppX0w0WXdlbHNqcFFsZnJVUWNCTHBycXk1Y2VuOQ?oc=5",
+        "domain": "anadoluajans",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T022223Z",
+        "seendate": "20270102T082725Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cubans fear more US strikes as Iran conflict kicks off",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rVV8xTjhBa0xRTno4V293N2ZIVEFVT2xJWlNNaXp2MndyWmVXVHItNWh2QTExUEM0WE1EdklXQ2REVFEyc3J6M2dva1lobHJnZDhRR0ZHQmJkUDNEQmxmZEdKOXBHbW1FZmNSQmdiZk9zZm1hd1pzc213?oc=5",
+        "domain": "afp.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T181753Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "World Leaders Condemn Strikes on Iran, Fearing Wider Conflict",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWpiTTNpRDRHZXFMbEZPeHFGbnU4c0c0b3BBZmFFc2ZKZkNubHpZRWVEYlNUUEJ2NHdoVWVKQXlJSWk2NC1KVHFuX3ZHSEhXX3V5SmNZUE1yUW9uOXJlWHJFZEo2dzRmRjVnYk5MU3FidzM1aFRtbGNEelliems5anhPa2NkeUxmdFg0SEdB?oc=5",
+        "domain": "thenewyorktimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T160548Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Middle East conflict could tip world closer to recession, economist warns",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40cU45WlE1RnVhanR5dTktQy1aaHRLWW8wSVNGbWlPTzlxQU5ZcW92akxOWi1jWC1ibmphc3hQeGYzMnRyNUpya1NES1BTbl9VUGh3dGtDQU1CUms?oc=5",
+        "domain": "bbc",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T105156Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Trump says Iran supreme leader is dead as strikes kick off wave of reprisals",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+        "domain": "reuters",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T180732Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Oil prices rise as Middle East conflict resumes",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXVyNU42aE1lMWRxeWRXU0JIeE5ScjVBUzZ3U29wbXY5aXkydmRMOVBDZ3ZiaEEzV3M2UWgxcXB1SkZONloxWThWQ3V2MFJSQ2w2VE1wLU1RWHZUQzZXWFhhcGZkQ213X3UxREtrRkMyTldDVjlDTnIyUmVqY2RhbUtHUm9vcXhFUWdDNHNvWdIBkgFBVV95cUxQVHV5TmRKcUFSWjZjX3FhRFhxY2ozdF9RNDdISHFCakZVdHZXOEdOY3FpMnZISTJoMnV5MHlNSHl3ZkJEVFllQ1R1aDFaRDR4MWZUaTlaRXdYWF93RHRtYUZ4dGdURlRDQUFIRFk4VDlYU2ZRU3hZVndHUGhzX3lEOVRiX0FZYTBzTU52NGJFLTRDZw?oc=5",
+        "domain": "voa-voiceofamericaenglishnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T153406Z",
         "source": "GoogleNews"
       },
       {
@@ -59,39 +104,75 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Trump, Cuba and a recipe for global conflict",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOWs1eEYyRjhhd28xX19falJxQncyVGo2Z1BtWl9JU1IxWEZFWFp2VXR2MWZobVpLMllLTDc0UnJXaWRwOGFwUVEzVDIzRU9ueklNTm9oc2V5b1JndlhJOGo4NHB1U0pWMzFUUGRRTHlQX3VXN2Q3aG1Yc1FhNkxpZXdHSGI?oc=5",
-        "domain": "financialtimes",
+        "title": "World leaders urge US, Israel and Iran to return to diplomacy as conflict spirals",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREJHNExobzI2Z2JUM1dXWEg4X3ZuNmFTWk1lTWVRYnpjRTM2blhSZElwSm9ORkUxb3R2Ymp1Q1M1T3NseHNqaWw5ZWRqWTN4VDZzR3o1SmQ1Y196cWJrTDNTNm13Vy1fc2kxMEFMZlJtd3dLRzM0YnY4aGFiZUVsanUwbm1sUlROUkhKd3RWd3NkUlZHVS1YNG9jQUoxdkpiek02LTdJd1pDd1BQUEhxZTBad2k4SGRfYzhZSFFkSm15UU01?oc=5",
+        "domain": "theguardian",
         "language": "",
         "tone": 0,
-        "seendate": "20270101T141919Z",
+        "seendate": "20270102T153600Z",
         "source": "GoogleNews"
       },
       {
-        "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNDM0c0ZKX25RSUNMci1fbms1UlVjM1hzdjBNQjRpemNHY1VUbUkyTmFWbUZQNlBXemIwcFB4QndaTTA1STVTTTMwejJkSzk5cVRtY0JHb2gzRk9XbGlwV2JxNzZNSGFNVVpfZ05tS3dXeDBFUkhZZ1JVUkdhVVFVQWowUnFzMHpGMmhsUTc1azQ2M2FqcE5uc3Q0M19qVjRHb3ZiWF9yeXFfNHhXR21MRg?oc=5",
-        "domain": "al-monitor",
+        "title": "Hormuz Shipping Halts Again as Iran Threatens Attacks on Energy",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
+        "domain": "bloomberg",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T024923Z",
+        "seendate": "20270102T171259Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Live updates: U.S., Israel launch new strikes against Iran",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?oc=5",
-        "domain": "pbs",
+        "title": "Could the US-Iran Conflict Trigger a Deeper Bitcoin Selloff?",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMlp0MUh4dno5NzBhNjM5QVNvc1BBQ0JRLU5CRFJON3F1M0QyN2M1LXVTMF9JbHk2anZuWW1YbWtZOXBkSkxiNVFFVGl4enRrR2t2aGJOV0lsWHBuQTBQb3dCQkhpZjBucnF2ZjNHNEtvMzlWRURWYXhhSXFHelYtWC1uV2pCWks2VWRhYXd0RUNHOV91T2sxYlpLdw?oc=5",
+        "domain": "yahoofinance",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T000021Z",
+        "seendate": "20270102T170248Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Islamic Extremists Prolong Armed Conflict in Yemen and Sudan",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2FOT1EwMW9tRnJTTzd1bXRJWF9seFRrT1d3VUFFTC1Lb0dUQlhYQ0ZyaGNNeWs0ZGZKOFczMEpmMzMzZ0duSzNsaDh4NmUybXEwbVBJSUdmWHNpOWdVS09TTDJsS3Q2VzRyT29VMmVvTkp4RFEzOU12U2RQbzh0TDlLaTJReXJhZU9IajRaUzVDUDBmYWY0NEZsVWwzQW1lR1cxVS1fZUJudnljVEYtSDl2QnY?oc=5",
-        "domain": "fairobserver",
+        "title": "IAF has conducted joint strikes directly alongside US in current Iran conflict; Israel also struck targets in Iraq",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEROYWVaQlZZT3RMRjJwaVpJQXBOOWVrcHFoZGQtMmtiNC0tQ1NmSkRraFFzQ2dYX1ZER29aZl94dExKblNKVTZQTlRtek1Wc1FwU29jS0JabVlJUE5GbXlQOHRLQVVZN1BLN1lfMGV0NHdaMy0wRDN1TkZDeGM4WUdhZmViTmc5S0tPbEhDYWgyZkVWUFNUTUhCQ1BjQWlXVWozZzdHbE02dERYOU1vR2FTakJPTldZT3J2bFZkRk5vU09BUmVJRjhNUFljenBPQkpUcFZ6LWlqU2prMWhKWWtOSlNiM2F1NnBqRGdvei0?oc=5",
+        "domain": "thetimesofisrael",
         "language": "",
         "tone": 0,
-        "seendate": "20270101T175925Z",
+        "seendate": "20270102T133639Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Today in History: January 2, militia occupies wildlife refuge in Oregon",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXZCQ0NmVHM2NEhsWHJ6dW9uaTdYRVE2WVVfYnVmbXhQWmY2VW9KalNJOWctM1ZVZk1QUjNqZV9xeFFCbm5teEMtcjRSOTk3UENWWmhKU0RodGh1TjRKLWxYVGx5ZzZXLXk5dUlOa2FNSVZTZTNLamhjVjZhYUF6QmRVOFRVYXU4WFZld3VCOTV6STJWbVpXLVg2RlBQNlRoLVdkMGZfaw?oc=5",
+        "domain": "wtopnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T091006Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US-Iran news today: US, Israel target leaders in Iran strikes as Tehran's retaliation kills at least 16 across the Gulf",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSjVLV01xaGtEZ0IyZUx2OUtvUDRFSUllWGFiWGI5bE5qN0RWNDJReE4wdHJWNi1VV1drVjV4UnZ2V2MyRWdibHdqa1dkN3NKOUtqQWsyZEwxejFpUWg3T0ppZHQxVzJmRGRfTFU3UXJNZVloSE5pSFF4X3M3QlBtVk9oOUNuMFdfcFRCZlZsTEt3UmxPd1BVOWFhMC1rZmpWQW02VmJfdmJKSndDMW1ROEhacFRiMm92aXU1Z9IBwgFBVV95cUxPRVJrOWh6TXVXYVBVLWlhMmlGbl9NSjZqdXZYLTctTkRFLURtUzNVVHU0bERGWWJ0SEpReXJ3VWUza01KOVlraXNYMG5xOUJlaHdkZFFZQlJQLVhvenFJbzhWMFBBMEhCOGdfTnVZT2FwbVdSZTVpQk9wTGtBdGxwWHlzUVBUVExBTHJpVHlOdDdxXy16WkQzNjRiZUZ5ZjVtdVBXZ05ka2lxVWM4TVlqQmc1SDNTcDAzdy1qWVdPZGV3QQ?oc=5",
+        "domain": "abc7chicago",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T154033Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "France, Italy, and Greece Deploy Frigates to Cyprus Amid Escalating Iran Conflict",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzVLTFl5Sjc3OFh1WFk2X05lNFlUYWpBNE1scnhDU3Z4NU5uX3FNZHppLVp5M2VBUHBWV28wNDVsZXJLLXViNUJITV85ZjBSa2trR0g5OU9kUHZYQTl6QUR5cEZ2RW9Nd3ZCQnM0R2h0WFp2ZXFtUGEtTklYY2pGbi12U3NRU3J5anZDc3pzdFY2YlBFVlZEMA?oc=5",
+        "domain": "navalnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T170955Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US and Israel return to full conflict in Iran",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRmU0cnpKM09UX3NyLVRHdXNjd1dUMWtKT1BJRzNxZlh1c1NSUUtNYVlaUnY3RENOdlpEd1RkTUhPS1J4NlNZNFVXZHdoRWphVGs1RC1Gdzc3dV9nV2RUTW5SUmcxS2U2LVltMllGcGhXRkJhSnAzTzhGd3NNNjZoeUln?oc=5",
+        "domain": "asiatimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T103521Z",
         "source": "GoogleNews"
       },
       {
@@ -104,174 +185,66 @@
         "source": "GoogleNews"
       },
       {
-        "title": "US and Israel launch strikes on Iran as conflict reignites",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ0FwbGtURHo5ZTdxbWpoaVJ2S3NyVzhPNTM2OThDakhSRmJ2RTBob0M4Y0pYZklkdlpVeWRPcDFaMlpkQU9FSEc2RTBPb2VVbWlESF9NaTNqaVJFNGI1WU9nRlB1N3JTazZON0xWOHFnMGsyX1pjcnRDaUEwV01welpIRnFEdl9oSlVLNmw4bzZqYWlLMDdfcU9BS1RWdFpNWUVUdEdWUEsxMWpPZkxNSjU5WU1CVE1Gcmo4c0R6MlVlcUQ5S2c?oc=5",
-        "domain": "wbff",
+        "title": "Swinney calls for end to attacks in Middle East as conflict escalates",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zU2R6dWZjckVCemxqZVQ3bGEwcmFUclJIX283UUpTRXl1b3poRDF6WFpVTkV1SjJzVV9yLWZNUUFuMmFGZUFUSlN0dEdkYWdPMWxHYzN3T2I0Nlk?oc=5",
+        "domain": "bbc",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T040456Z",
+        "seendate": "20270102T135410Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Trump Rekindles Iran War After Monthslong Lull",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbllOOEs5VXBPOUpxdzZaMEpFM3FPcWZtRVRCVy1XTDNGYVY5Z2ZLbmtZbW96cVRlMmwwOFRoUUNpemNybGJvZkFwMHE2Nkd1bVlhQl9VMk1rNDNxZ296VG1aUnFTUGl1TWxSeDdpWlJxcHlFUmU2VW5XUnVGQlVFcHJxR19OUkFjbVhQYmo3OUplazZCVldVWElzemJPbVV0a3BSMw?oc=5",
-        "domain": "notus",
+        "title": "Tehran residents brace for prolonged conflict",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZG5WZ0NReGlZNGJ6RWNveUtfWUxkSWRMRVBka2FFb2EtNHJmeHpwVzNPYUpZbGpOcDJWanZsbzJJaE5IZlhDOG4tYVpyYjhuOW1YdEdqaE1PbWFxaG8yZXFTVE9aZDdtRG5VcHhfVUZyMkxYSDNwLTBZOTczd245ZVVBRWc?oc=5",
+        "domain": "financialtimes",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T020949Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Sirens in southern Israel for 1st time amid Iran conflict",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObW5pczdxb1BrMjhyQmlndXNtczZpV3dWMHJoLXBaUkkydWtoTkRKb1ZMbXJxNmhud3JqTzR1alpvMmtoY0RJYm45VVh3RUY5dmZ0SE9QcTRYWmlHUmxTc1VyU3IxNnRBNDVUa296WldaaUp0blJScWRsZ3FRc3pMbmZoR0MwYm5LeGE4Q3ZXSkxlbFVUaXk0N0d2bmpvUmpwWXRUVURn?oc=5",
-        "domain": "thetimesofisrael",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T055139Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UN envoy urges stronger protection for children caught in armed conflict",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hX3hIWUdOVWFJT18yNC1jcWoyTFp1aW5WX2ZzeXZLbUJ5UWRtWTJBVFQ2VHJtZU80ajVFY010RFJZSTJqQldxc0NvTTZWaVRmVV9tWFZocw?oc=5",
-        "domain": "unnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261228T091231Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran fires missiles after new joint US-Israeli attack",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
-        "domain": "aljazeera",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T050123Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US and Israel Reignite Iran Conflict With Wave of Attacks (1)",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGZXNkFVQ2pmeE5fTFR2RnFKWFhGQ1RlcDE4SkQ2VmY3UkloV1BfbVJFZjljUTNCdl9iX0xtcmx2X3pvOWNTRno3UXJpa1pySFM2R2I4bnROa3JHdTNhMjgwcHMtV1F5NVdVWmpxMGpNZkQ3emdBQlF5aDdxZHFrVkIwcExpbWZlMUI1MjlIWDVfcEVrRHRyVGlJeFVoNHpZVHl0Y2lFU0FmUFU?oc=5",
-        "domain": "bloomberggovernmentnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T020300Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Civil Unrest Index",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYllPaW96dVlnaHgyeENpN014ZkVjQjdzc3MxUmM2MlJPTWdIS3p0X3NSdGI2Wk5jUDRqOVZ1cjhBQ0Q0NGpqUlhEYzBCX2MxY3U4TEVTZWNhOHc?oc=5",
-        "domain": "acled",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261214T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iraq reports progress in talks to rein in powerful Iran-backed militia",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGVqRnAzY2lhcFFITjRxeFEyU1lIdTFZNXdsWVAxT2JCS3gxdC1kWnhhcll5aXRHNU8zdDRlN0tLRUVfV3VXR0wxQWNSdzl5QXpsZ2l2ZkVzeDc3TU1yYnRVbkhBQjF5Z0h0V19YTWtOeDBvc19TbDBnR2sxZUdXNzlFQ3loUTBzci1maW1yaWlpcW1nWWNDMEo3Rkl6b1MzdnFON29IZHVQNVU?oc=5",
-        "domain": "nbcnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261230T122222Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The ICRC in 2026: Our work alongside people living through conflict",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHhRaXhGMFR2dEI0Q2FSclo5Y2N5SmMzbjdTbTN1VW9UYkZZa3pvTGR2LXNKSWNlZDdzM0hSMEs1cE9CVF9Fb0ZzbTVGS1MtcFhiN2hsMkhOYVpWQjNuTFVrWW5kNk5LTHhVOUNvVkUzeU5nNWt3eTBveU91S0RyMUU0ZjNmQy1oTVlQWkxxT3Rjd2c0THc?oc=5",
-        "domain": "icrc",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261229T100950Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran enforces near-total internet blackout amid US and Israel joint strikes",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xem1DX2h4ZDJCTFozOE5KTTRqSDdJemdMTk5Hd29ELV9NdEtxZVFIQXFZMVExdHYyTDJsNVlHV21JQVB0amlEVUMxUGw3VVlHcU9qM3ZzZTQwelhBRWVYcnUzOEJ0clhuNGc?oc=5",
-        "domain": "thejerusalempost",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T024907Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Watch US, Israel Reignite Iran Conflict: What We Know So Far",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONmNRRnlEd2JWMnA5cjNmRXVvY19TMW1KS0h1a1ZORk42MmRnWW1KVjItMDdsd1NCN0ozWTlyeVhyTXZZNG5BdGNTZnFHS0NVRHc5TFVHOENMY2E3UE9GdkFuUXpfS0VRT3BMbkUxZ3hfU1RUQ1RPbDgtSU15SFFEdlNiM0IwNFlELXp2Z0t1MVlxcUNCZGVGTTlWVmktTG5ESWxteVpYOGE3T1E?oc=5",
-        "domain": "bloomberg.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T000000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "IDF bolsters troops on Lebanon border, other defensive forces amid Iran conflict",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX1ZQQzRYNTFKQ0RBRmlCVk93cWhlOVJ5TXBFdmFLcXZmUjRtZm1yanowdjVqZXYyTlM1LUlzR3c5RDFNdHpSRTNQaERTM3JMMjNjOWVkOU82US1JN016SV9DRl9UdUFockdsSHdqRlMtZnREYmJuOXRaenkySS04NU94SVRKZEFHaXNQR0FsT2ZvWWFXNklZZjBrZ1l6cHU0UndXNlZoY3ZpTHdLWU40V3M1V0lWZ1kxYTR0OFZFOEg3S1U?oc=5",
-        "domain": "thetimesofisrael",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T005139Z",
+        "seendate": "20270102T154417Z",
         "source": "GoogleNews"
       },
       {
         "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWVQSXVqZGJDa1FjYW1KU1A0QUN2Q2U2dkluZkcwdXY4RnFBRUFTRm1oTTdNSW1BSGxLOGxNeGY0cGo0UUZucVRkam95R2hPcUZVMVpfNi00eDhyMmw3T3M2STVYRjFHOXUwZG5LY2MzVzBoa0JBOWtRZkFLUjNXV2RPZTlKa0xQNlhfMzQ4RTBWdUE1dWF6NTI2b2k0eDdqLUI1RzA0R0NrTDE5eG1J?oc=5",
-        "domain": "bloomberg.com",
+        "domain": "bloomberg",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T034500Z",
+        "seendate": "20270102T072600Z",
         "source": "GoogleNews"
       },
       {
-        "title": "US, Israel strike Iran in major escalation of 10-month-old war",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-        "domain": "reuters",
+        "title": "Türkiye offers to help revive diplomacy amid Iran conflict: Fidan | Daily Sabah",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTXF0ekJMc1VQS0JxeFFOaGk2cVh4emZLSENUVDZnQVdKcDBaQUhCdjUtV0R2UGRSejJ6MWJzei1ESXVYZU1yYjVweHNOUzljenRLYTZCOG8ycFRRc1dvMzdWd0pKaV9VRERoYXJyUGR5bjlWdGQ2S0hGR3dxSEJvSjBYbUlGd2tTMEdxeVIxb3RfOTFfYjYtNDd6TGw2Q0h2amxEay1MUnpZTUk4RjFR0gG0AUFVX3lxTFB1aTNGZzdPMEVtVkNnUVlDVE1mN3FwRWtlQTNOOHZOZDVpU3p6M1VpSktZM0FKU19UZk1vVzEzemNHdVFzLXB1X0NBLUJ0cUp4WHpsWVl3TVRXSEpDODdCUU5XVEZKam8wRU42NHBMdV9XLXh3MXBWTVZ5Y2c1TWkyWWhYVXBWYnlPaVQ1YlZzQU03b3VXOEJNSjB6dWJzUThET2lYVmdrSXRhX09RMzZOVEl3cw?oc=5",
+        "domain": "dailysabah",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T055438Z",
+        "seendate": "20270102T125800Z",
         "source": "GoogleNews"
       },
       {
-        "title": "At least 10 killed in strikes on Iraq’s Iran-backed militia",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSFdpZTV1MDJ4eDdMTnRseTBEVklFZW1TcnZMOHhITFJhb2Rid1FZaU9GVHZNcnFoVTNRV2dXTUZtZ0s3NUc2M2g0WlI2YTJfcEwxV25pVGRKdldyaXhTVlBVbXFnbVlHUHVzUUkzQ0tiaURrSHMzT3ZORGFabWJWU3hyNXRYYmhjckJ1dkdMV0ZjUnRJU1A4UVFsOEprM0Fyd3JHYkRZYw?oc=5",
-        "domain": "thetimesofisrael",
+        "title": "Trump says Iran Supreme Leader Ayatollah Mojtaba Khamenei was killed in new round of strikes",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWHpzT3JCaTRMU0YzanhMTzZGMVozVnJtYm9FTEwxQl9wRkFDNVJqaEhKNnJ5U3J0em9YbWxiM2stMl9SRmRoZ2kzOGtfV2RHamVVcngyQm1WYlJ3aDBUQkstWkRfcGpPNHVxX2JPR0MyVXdraW1sQ2kwUVRfMG1QRVUxd3JWcm5QRnV4MnRxWEpyWUhPVkNOTXMyY2t6ek1rMUFEdmFCdi1XNVpCcXVPSWdPaEtzN0dhQkduNGkyWVFlSmNpOVE?oc=5",
+        "domain": "pbs",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T052740Z",
+        "seendate": "20270102T175900Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUTBhU1Z5WDJtazJZQVhlWDZTcGVZNjM2TWJmY0NzaURiX0NMbDBHT0RsQU10N0xxV1pkMGphZkVic19zSVdES0ttX29USXVsaUxhRUJsOTF4Nm1ZREgwdWxMUDNJdHFYN1pqWEdILTRia0wwX2VieVlwWVFRajRvdjVNWmItMXAxMTlselRrZklGV21ia25sOEZPYUVmVjgtWDVrdGtVZGphOEppbFA4NHNKQUFBeTlqc1HSAb8BQVVfeXFMTURvck8yTjNOaGNRMTJlLXkzQUwxck10dXVMakVuNjVzVU9uYlhNdVFZbGR6R2FRVFhRaERSZWVNMXlFZ0pESTdCU2pYSFlXSVRldFZ3ZEgtckE2U1lXSU1ta01meG5LTUdNcmQ1dnctWGctVHY4M2FwN2doYW5PanhPYUVFbVVSRjNjRmNoMWtfcVd5UjdNWUpsakJvRW9TQW83NTlldWU5WUlwaHhUUmdyZGRLQnptaGNtVy15TVE?oc=5",
-        "domain": "mongabay",
+        "title": "Photos: See the aftermath of U.S.-Israel strikes : The Picture Show",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdHRMbHZWdEY4anRiVTVyb1YxZlNKUlZ1VHQ4cUxkNU1vNkU4WHlKeDBoODB5aDNUd1B1R1RjSlBkaHAwd3g5V1QzQld0aXg0SWxTbFFlMTBEXzdZeGh2a0lwWk9qTmhfUjNzWmxjQWJUQzJWeW9uMEJtMzc5Ui1aZ1pXOFBsTnQ1U3c3NWlwQlptY3p0ZzVzQ2Y1T0JKODdrQXhKVHdaU1Z2aEVRUkZYMG1GVVVZdzhw?oc=5",
+        "domain": "npr",
         "language": "",
         "tone": 0,
-        "seendate": "20261231T160237Z",
+        "seendate": "20270102T150759Z",
         "source": "GoogleNews"
       },
       {
-        "title": "How to Watch 2027 Girls Conflict at Cleveland",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ1hYSUhBY3d3WjM1by1ldThqc0lxa0Z5UkdwSUI1ZzlIdDVoU2F5eGxsN3JqWU9WSmlablVsbzY4VGlUbTViQWkwdmFnOVFzNFJsaTVldzRSRkdtMWxxVXJfNTVjSzF3RDg1TW1KYmFlVHcyM2ZKVk1uWmNZdTdvaU1xakdBcE5idVNNdU9icXA1dDVTSHBORGhkR0ljd0g1U015Wg?oc=5",
-        "domain": "flowrestling",
+        "title": "Global chip conflict is intensifying",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2RxcXM5RnlqMW9nek8zVTZjWlBFNHgwQ09ac2xZbnpoYTN6VnZZMnN1RHNKS25oaTNOVHBMekhJQlFJbEZma1FVd0N4MzlEbEZSQ242SENsVWtGWHd0WHBhQ2pvZ052UmFELVBXNmdwcFFDSjNrWm44dUQ0NTFaaW5YSQ?oc=5",
+        "domain": "arabnews",
         "language": "",
         "tone": 0,
-        "seendate": "20270101T164111Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UAE Partially Closes Airspace as Fresh Iran Conflict Breaks Out",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaFBYY1RYVjZPYXFpdHFHM2FQcExTRkt5ZFFUYnBVQ1lhSkQ5S3A4M3daY1Zma2xWdE45cnpFYkljaGdlT045RW81bWdlQnJtbVRjZ0FwZkU1Mkx6QmlBbmlHQ1IyNnhQNm5qUlNtOFFEYUhra25Tb1pTcEdER3Mwd0hNTWlnVGFRaGtCZGowV3dxbWJyejA2YnJQY2lCTEdTWWxJdWlXMzRFdG1NSEplYW9GVlk?oc=5",
-        "domain": "bloomberg.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T054100Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbXFpOG4wRDh0M3F6OHljckJSWFUtdG5QcVV4QXQzS0l5dXFOT1RqQ1ZEMmctd0RmdGc3YTgzS211Uk44aEtRbkNHODMyWVlJX3BsOHhCZVhtNG1TY1RXaVpIU19uMmFBeTlkeWp3RHZ3ME1hWk9MSUFVWS1wQzZkZ3A0dXlVQnQ5SnV5QmsyaXJsdHpBYUxiMzVn0gGfAUFVX3lxTE5rdWRIM3dSb1lRelQ3RC1kS0h0VFZCSlNkQmNZMS1qSlQ3OWpKOWstajFFUUxQQWZ4WHc3LTRYQUJPRHZJQWdYVEI3QTBzbVZnVE5TYjFnU2VzcmJQV25aWGxqMjFvbjRxUEdfaVNETVlZYl9DQnZYN2paV3poNGZWWE9tTGdaUXB3ZmlFZWtfdjFleTBvcWU0OGdGVkZjNA?oc=5",
-        "domain": "foxnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T032927Z",
+        "seendate": "20270102T171647Z",
         "source": "GoogleNews"
       },
       {
@@ -280,160 +253,70 @@
         "domain": "theguardian",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T043800Z",
+        "seendate": "20270102T085600Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR24yb19nMzhQNndITk1YY3Zod1BjNktIVjJqR3hzYktVMDIzM0s3MElRV0E3M3BSVkxQNWtQbUF0TTNDa1J6cjU2THJkVjNfT2o4TlYwU1lweXFTS2pBVU95em9jdTdKOUhUdkF3SUlmbWJXLUFSYnVvYXI0WUtycHJNMVBFMFU5bU9Hc1VrczBkRmZZOEhlRHZwMGt4V0l4RDludk91UHR2eGhvRmVaSGZXemlxQdIBuwFBVV95cUxPOVJUaEZUbFAzcC1jc09KUmkwOFJhcGVQaTRHTjJ1am9vWGZ1a1RiamNJMTVQZzVsNGdseEdQWmJ3Wld2Z043WUlGTTlsbVd0TnR6Nk81X3lDS2ozR01YNzFTSnBteDU1WUw1amtiel9Za3NLRjZmOEVTNUQtYU1mdDhHTEpNSGR1eTJ2VG8xbkx3QTUyWlZySklkVVBLXzlSLVBSZjI4eEFsTE5UaXJKcVJNbTRZMkZBNVJR?oc=5",
-        "domain": "aljazeera",
+        "title": "U.S. embassies in Saudi Arabia, Qatar hit in Iran conflict",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaktheVpFV2EzUC1EX0IyYzRMTkRYcm1nZkNFVVFjb0lQcFpINi1Sd1hSbmJ1ck9GOUpyMHVuMzJOeUJuR0JvNEhQSllZUHJQSy1xbnJ6MEh4MEMyTFlaSTYyeXJESUktYlJkcWExbzFVcWE5bk56bHpXTHlCMGVEYWwxY1BDdHRZYUdzcXIyX1phSE12aG9Qcnl0SGJjdG8?oc=5",
+        "domain": "worldnewsgroup",
         "language": "",
         "tone": 0,
-        "seendate": "20261231T023644Z",
+        "seendate": "20270102T141100Z",
         "source": "GoogleNews"
       },
       {
-        "title": "La Crosse residents reflect on a year of change, conflict and resilience",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWjNCdnFvVmk0MkVzR24wWHBPRDRYY25vVXF2NDFnejRyWkQwV0pWcml6MEV3ajJMWE0wOXpQOEMzbXgydWRUR2s2RmZKZmVQSFl4aU4xdnNJbUNjYklKM1hUUVh2Zk9fVDUyanpDdHBPWmNpS2hYQ3Y0LUljVmJ2Z3lwaTRFV1pWVjk4YkljYXNWUy1OZlZwalY5OVpxZ0pSRml6bUFUMmtfOVBXQ2RydVg1UHZDZVZlSWFiOHRhdmttMUZ1UjlfdmRtQy05YTJGd3ppcFkxWjBUMDg4NkpJWFcxLTd3aVptV3lSSTJPMldUNEd5anZWOExjUUxXWDgxSnc?oc=5",
-        "domain": "news8000.com",
+        "title": "UAE Partially Closes Airspace After Iran Conflict Flares Up",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaFBYY1RYVjZPYXFpdHFHM2FQcExTRkt5ZFFUYnBVQ1lhSkQ5S3A4M3daY1Zma2xWdE45cnpFYkljaGdlT045RW81bWdlQnJtbVRjZ0FwZkU1Mkx6QmlBbmlHQ1IyNnhQNm5qUlNtOFFEYUhra25Tb1pTcEdER3Mwd0hNTWlnVGFRaGtCZGowV3dxbWJyejA2YnJQY2lCTEdTWWxJdWlXMzRFdG1NSEplYW9GVlk?oc=5",
+        "domain": "bloomberg",
         "language": "",
         "tone": 0,
-        "seendate": "20270101T153912Z",
+        "seendate": "20270102T150559Z",
         "source": "GoogleNews"
       },
       {
-        "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQzBtV2NOd1B0Y3EyR05rYVRXaUZnaUo0SktKd1RTY2haNHJVT2hXS1JmbmI4QWFxTnFFc1V0X0JmR2pod19OQVZhTGwyVjJreEFwT1ZlWXo3Z3htZDZNTVNTQ2NrbktVWWFsTjhSTzNmMFJCNnc?oc=5",
-        "domain": "theguardian",
+        "title": "Ayelet Shaked to enter Defense Ministry role early amid Iran conflict",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDl5UE5QREFHLWNIZjMxTk5zR0piaGFpNXBqUEVuVklsbFA5V18yaW9hejZmbmFHVGtpaTgyM1NsNFVOMThiMUMyS2wwTVdfY24xSzd3Nk5SZmVTbUVTZlZTZU1BNTd6LUtMSEptYzk1S3NDcXBmU3VPOGZBb0VLMF84OC1hd2x5VW1yU1owSERlUEJVcmFqSk00UW1NRmhBY2xpZnZxQTIzYmlxdG5JTTZRdkpyZw?oc=5",
+        "domain": "thetimesofisrael",
         "language": "",
         "tone": 0,
-        "seendate": "20270101T225800Z",
+        "seendate": "20270102T165139Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Sudan’s Militia System and the Privatisation of Violence (Part 2)",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT2I2ZjJDZlNyMHdFN29ZSnJBRlA5aERjbVhTbUVrbzY5dWQ0WHNXeGFEZzBwSnlxb1BhNktaamk0ZlY2d1lsTjhnOEhSaWJrN3JtUXFWek9ERlBWTE5EaTBIVTBQNVV4Qi1NZVVham1EWDJaYXJfVU9UU2dybzlVYTBQZ2doR2V3dXdfRXB4dzZ1V3NqR1EwM2FsS3VmanlFaXc?oc=5",
-        "domain": "africanarguments",
+        "title": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+        "domain": "reuters",
         "language": "",
         "tone": 0,
-        "seendate": "20270101T130211Z",
+        "seendate": "20270102T161743Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Trump announces joint strikes with Israel against Iran, renewing conflict",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2t2N05HS1NSeDN5RFQ1bTRjekQtNWJFUDVWZlFQSUFTbl90RkVVOFpoZEFWRnVuOUZVSW05MWxRNmxSU3YwaGpmRW81SFFXd09sZ25jS3dnM3Z0OFpTUFlCOWw1MEFReDY4ODBfRXZXVEpWMGxpTzRpRWpJVU9NOWpTMmhwVzVhZ3RTMHNBUVVYakt3MFd5VzJyWnQ4QThScE03cnNKVFJ0SUt2Z3c4WjgwU0JGS3BNMWNv?oc=5",
-        "domain": "wgme",
+        "title": "Live updates: U.S. and Israel launch new strikes against Iran",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?oc=5",
+        "domain": "pbs",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T045544Z",
+        "seendate": "20270102T000021Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Qatari emir, Trump discuss efforts to prevent widening of regional conflict, statement says",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fR0lYX0VHdkpIc3hvVmZxNXpmaDJZSFE4T1dva0lXcEh4dDMwM3NuT1BkdmNzcTZDbFZYZnhtbTJ2di1qU1VCQnRMNHBWd3dqQVQ4Ml9oOVlaVWVv?oc=5",
-        "domain": "thejerusalempost",
+        "title": "Trump, Cuba and a recipe for global conflict",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOWs1eEYyRjhhd28xX19falJxQncyVGo2Z1BtWl9JU1IxWEZFWFp2VXR2MWZobVpLMllLTDc0UnJXaWRwOGFwUVEzVDIzRU9ueklNTm9oc2V5b1JndlhJOGo4NHB1U0pWMzFUUGRRTHlQX3VXN2Q3aG1Yc1FhNkxpZXdHSGI?oc=5",
+        "domain": "financialtimes",
         "language": "",
         "tone": 0,
-        "seendate": "20270101T182329Z",
+        "seendate": "20270101T141919Z",
         "source": "GoogleNews"
       },
       {
-        "title": "US and Israel reignite Iran conflict with wave of new attacks",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYm9NOF9LbFVBaFhDMFB2S044TEkwSE1VVnBKTWpqWk5XLWFKOUpFSnMyWnVOVmlmcWZvc2htSEFodk5LT0NIdlVoajU2eVZ1VjJOLU1lekpFSGNlbm9manRSZjhvZlpGa19BOERXQzdVX2ljZHhveU56cWVFaG1hOGpDNU1rLWx0Y2hjalgyWk13VC0zb0hiNXJSdm4zRVgtMzh6VWJXUzhnaHQ2T0t2ODBnbEdINWh5Ulk0MUZkT3o2andPVGp5RmRMSGtPZHNfTDhZbE1WUTBEQXREYWU4N2dnbGZ1QQ?oc=5",
-        "domain": "thedailynewsonline.com",
+        "title": "Trump says Democrats give Iran hope by trying to end conflict",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzZ3NmlxWEg3aks1WWpYYkVBUWpWbm02QUtoYzZYZXJ2cDFpQ3ljQkxoTFpQYWxqOUs2TFpBU1p0YXM3dFhpaExhUndjUzZjNDRFVlM0TjJuTmtFNEFlMnNmY3lRdkhKMm04bk5mQkl4U1VXUXBjVnlWdldwcGZCWFh3YU1XTE9lMkZSUXhaZ0o4TU1pY3ZtS1BjM0I5clctRXpuZFFXWkdtTUQ2MjdjUw?oc=5",
+        "domain": "nbcnews",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T031900Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Houthi militia attack on mosque in Yemen's Taiz leaves multiple casualties",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RNHY4eUJkTDc3Y3NBaEFfS1RCRUlNS1FraFkyV01Pam92YlVUdzlHd2N0YkVkYWpZLXRua1VXWWJXekw3OTJhQ05fRzUyZ0xGekpzZmVvaDU?oc=5",
-        "domain": "trtworld",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270101T140745Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran Fires Missiles Across Israel Sending Locals To Shelters As Conflict Threatens Gulf Energy Supplies",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTEo5WjZ6TmdzTGVtY1pLZEQzLXhpZGtybm5Sb1F3N1pLLTJRTFdBSHhPMjMzNE5wcUtQdGFaVFRCeU5EU1g3YUhBRUdVXzFEQ3E5WG5BSU4tT0ZKMTlWc0VmbXU5THp5Qmo2MUJXVUp2TW5sc2tCZ2ZrWURqY2hVZlRoMUQyMEU?oc=5",
-        "domain": "latintimes",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T031448Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Today in History: January 2, militia occupies wildlife refuge in Oregon",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLV9TUWJsdDlLSDNBbHBZMV9xS081VU5vbHRWUjlSLW9hcW1KY1BRZndENTZZN2J1UXhMZ0VmX2syTDA3U0RDNnEwUEt2RVRzLTJHcHB6aHFoWFlQTUpOMzZDZ2pySVJDUjk2bjlEX0pqdm84bWhqWWdMMk1XeE9vb0xyd3BLeHRKSEZSRUNpTFNCV3hMampnYTF3?oc=5",
-        "domain": "texarkanagazette",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T040000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2V1eklCbzYxOHl5RWVKRUphMVd6ZWVXeXNMb1hTa1hOS295Q2k4UnMzUFpjUlZBZkhjbzBPcTNfUVZ0RkxuNXp2M1JraGU5OVh5eWN1R0RMa0gydVo5aUFTX1A1VE4ydFZlTHd4Ylh3d0Y5ZjVXZnIweGE0ajVSWDlMUTUzNWV4RHpXZHJBRHB1eVhCcXBRYnlscXdBR01uU0tISDlUWmVUdG4wVkJVT1NoZ2pkZw?oc=5",
-        "domain": "france24",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T020440Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjR6TlloRE5HWVdNRi1JckFLRlB2bzQ1OXBIcUJpRTMxenRjNXExWGlaNXZ1NGpBblU3M1ZKd1RhQk9JRFpWOGlFWmFndlpYU1VOU0tyUmF2Z1c3NFhnUHV4XzMyQ1NQbFNFTkpheU1tVUlVaURvUzlyZ19INGpPMEw5NWFLRjVia0JuaHAtZFI3OUtvVXZJQkRwUzJtTHZLS2VzVGRBb2RROG82QnlSQdIBtgFBVV95cUxOSFY5RVY0eElIbDhBRDV4NlhqLVFuT2I2V0pIcVNjUWcycDlNWVBqT3h2OVFwbGU3NFBVTm1GQWNYeEVlaDBVQV9Ib3RhV2dCZXdPWW9NVUl6YUxDLUl2TGtwY2lfcDhlV0ZQdEkxNjNrUlhYMkVWQnhNSUU5UTl3bXlpQzUzRDZEeVZFZmxqX0xjcnB4ZUg1TFZ3R1VMWjU2TXFMeGdRVXRuQ0pWQzROOVpOeHd0dw?oc=5",
-        "domain": "aljazeera",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270101T071505Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Funding available for community bear-conflict prevention projects",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTBYX3BEVS1QWnZoN3Y1S2ZOVWQyWk1nMTJTTUUzZzNYTU9ieUJQTmNHcE5HWkltQjctTkIyQ1ZsaUxNa0NEekw5MW5zOFp6dzBlai1MbDlUWDdnSXJkNU5hd1VpUkF4ZElhbVBhSXhGOUY3MGZ4c3E1bXBYa3lhZGhBdWFxUktqXzRmZnJoOTVvOFU1bE1rVG1LSmN2ZllHdzZGd29IelQ3T2FhMGFV?oc=5",
-        "domain": "westernnews",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270101T140000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HV0ktak5lX3VkYnRMeTRJNlpzQl9fWkp4WWNkQzVKMVU3RkhqTW1scTcxUVEwSEpFU01aX0lsWDdEVDV2VHRLNnN6RFVQUzM1bm14cmNXbFlUYTA?oc=5",
-        "domain": "bbc",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261229T112235Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "No New Year Resolution for the US–Iran Conflict",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaFVFRlJZOVdLYTVEQXlfQWktU2ZsOGo1MGUwYUowS1puSEt2dC1ad0hkd3ctTFl3VkpiX2Zkc1FKRFlRQTFEVFZtNVJJbWRDNXdLZFBDZkRfaGtmRjcyTTdDR3B6RkpMMmtPMC1uQ2Nac250eERSSDdzUE96cmJzbGlka050dw?oc=5",
-        "domain": "orfmiddleeast",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270101T023242Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "What Jared Kushner’s Conflict of Interest Reveals about the Board of Peace",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFNWVWpRTnBSN3VPWGVzV0h0dGxNNHNkSDJNcS1YWjY3Z2otUUkxdkhHN2lERFVDWjlaV2F5OHZtQmd3X01FSHZMY1ZQbFh5bFBhV2tfUUY5S0U2aS1VTkpPeHZ2cDVRYlhWeW1fdzVvM2hHVldfcFdGazZ6anJZY2lhVDFiSjJuclRqQURTa0RvY0tNQVpSTHozZmV3VjBj?oc=5",
-        "domain": "ejiltalk",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261230T140934Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "US Launches Missile and Drone Strikes in Iran, Trump Says",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5",
-        "domain": "bloomberg.com",
-        "language": "",
-        "tone": 0,
-        "seendate": "20270102T032600Z",
+        "seendate": "20270102T155654Z",
         "source": "GoogleNews"
       },
       {
@@ -446,61 +329,169 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Today in History: January 2, militia occupies wildlife refuge in Oregon",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNazFJdVBUMi0yWU5HM3Jra1ViVXo2UnFMNkE5TDdDbGFlV0JXWENCVG53aTh4SmpxcUJpdGotVTNrUXpIUzZsUDBhNUhxWW1EbWx2VVNUVWlDSEtuVUxjQ0RNUDRpclZRSEV1LWlLTS1scnpHR2RXdVE1YWoxZUxTelMyeFJudlgySG9wNWtCQWN4ZU1VWFVGcU9na2IwVURxNW93VmZxSDFyQnEwRi1SWmFNdmpSRjBsSlRselJRTTV2Z0F5cGF0VGJsN21XYzYxTmp6djJQOFJMWHJ3NXp2QzNB?oc=5",
-        "domain": "thetribune-democrat",
+        "title": "US, Israel launch Iran airstrikes in major escalation of conflict",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTRkUEpnU2RneDZiQ0V6SVN3NDVWc0ZxejRpWHVMdl85ckctNDNOeDJDWTAzUWl1OEV3eF84QVM2RV9kWTNTNXpFUEJHME9fUUVnVHdyeFNmb0NOZ0NWSG9aZ2NRX0czdkV6S0c4dDFYRWpESUx1US1YTGIxMzNkWEdLT1UwaFU3ZjN0WXV4QnJqaUpMTG9XcWoxQXpfQ3g0M1JhSkRwUG55MEZMVl9aOUg2dGFvZHNpcklzMXlB?oc=5",
+        "domain": "nikkeiasia",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T050000Z",
+        "seendate": "20270102T000200Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Thailand-Cambodia Border Conflict 2025 | Background, Escalation, Map, & Ceasefire",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51QzRsNUNtd3FicW5lc2t2WUZxZGVSUEFjZGFjOGdHUjVMdGZRc1h2N0NTcFhMb1hXVUNTWVEzS1RsYWt1bTllNi02UUZJNkJJdGhjVm1RWWlCZzg5eFQ2VmtmLTBoR2pLcmh3?oc=5",
-        "domain": "britannica",
+        "title": "U.S. and Israel launch new strikes on Iran as conflict escalates",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTVR0UmVuS3VjZGc3MlA5RnI3UmFOeGJqWXo2U2J3VTk0Q0FZaDgzajJvUjZ6WGJnMUNzNEhqM0wzZzRUVFgzSnNxM2NTMFgwWEJUeVFWQmdOOHlYNlVyR2xJZ3pjYXJwbHNnVXpweXJlalpieW5oUm5kME90ZUNxN29rNFN3WFE5YW1FVVhweFFNektKMXB6SlI1ekZydUNNYlFQWTNEMWd4dFJvMi1YaE44ekc2TE8wQndRWTFaVEhSMk1hVUVVUjc5VlpzSl9mR2dwd0h5NUFod1VjQlc4?oc=5",
+        "domain": "whas11",
         "language": "",
         "tone": 0,
-        "seendate": "20261227T080000Z",
+        "seendate": "20270102T165800Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Trump announces joint strikes with Israel against Iran, renewing conflict",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS0JMYUVDQTc5SzVrcXVaTUF0Ti15QXZkN1g3R2N4cHYxZzFkNUYzVkloTjZTQnJBUDNLWU1hN3RoakdmVXdGSV9waGlrOWJXSDh6bjJlLXlSUHJxdkdCcDFSd0VoakhiWW9WQjBCYjdsT3lLanlBMGFGb0lycWlsZzZkQ0p1aUQ2Z0FPZHVoQnVyVG5Od0hQcDVQU0hDMm9yQmhsbjMxbjd4MHhlRXMwUW5VbHd5bXg3ZmVzZHA0T2ttMkhfUWc?oc=5",
-        "domain": "kcby",
+        "title": "Israel’s cyber directorate warns: cyberattacks in Iran conflict will be more powerful and faster than ever",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fZEJ5M3NGVGxqQjExZF83MzRrOUR2bTZtb2VVdUZ4NmdnQ0xqM1ZnNFNQNTA5ZDJ5cGE2MkViRXNkZkNLNk12N25nX2RYMnpEdW12aVp4OEJCZ2MzRTUtNlhGNURqNkRq?oc=5",
+        "domain": "ctechbycalcalist",
         "language": "",
         "tone": 0,
-        "seendate": "20270102T055215Z",
+        "seendate": "20270102T103900Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVBnWGJrYzN4VHVqdl8xd2VwVEJENEZfejVDeElEM2NvX1V5ZFJRQ1J2Z01iVy1SVmptUzZqSzN2YURHUVQyeDJJZGNmWVctSS1fdVlWdFh0bURPVDg1WjJfTlh6NXdOcHlsRFc5S0pfYjJ1SWM4RWl2eFBLSWhHMA?oc=5",
-        "domain": "axios",
+        "title": "US and Israel Reignite Iran Conflict With Wave of Attacks",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5",
+        "domain": "bloomberg",
         "language": "",
         "tone": 0,
-        "seendate": "20261231T232331Z",
+        "seendate": "20270102T101837Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Mortgage rates end year at 7.25%, inflation spiked by Iran conflict",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY0pDbGMxVFF1S2FsbVlXQ0JzUXk2Z29HZ204OG5fT0FZSUdSVUNVd1lVZGJfRDVjSTN6N2swQkZwbjVRbjc5aTZnaFpuTVVjQzRHRE41bklpRFd2MmFvbHZ0T0RQeEh4aFVZMEluYjVURFk0MVdXV3NyWWR2TURTUW00UUV6UzhySFpwbFVCcG5BbFpaOThtMEhFak1JdU9IQW5MNW1HZDNzaXdmMGRXeTFCSmk3X1RXMWEzbVVLVDhUT201T2lFQ2xzRFlnTG9wdEVN?oc=5",
-        "domain": "wbir",
+        "title": "UN envoy urges stronger protection for children caught in armed conflict",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hX3hIWUdOVWFJT18yNC1jcWoyTFp1aW5WX2ZzeXZLbUJ5UWRtWTJBVFQ2VHJtZU80ajVFY010RFJZSTJqQldxc0NvTTZWaVRmVV9tWFZocw?oc=5",
+        "domain": "unnews",
         "language": "",
         "tone": 0,
-        "seendate": "20270101T121200Z",
+        "seendate": "20261228T091231Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Civil Unrest Index",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYllPaW96dVlnaHgyeENpN014ZkVjQjdzc3MxUmM2MlJPTWdIS3p0X3NSdGI2Wk5jUDRqOVZ1cjhBQ0Q0NGpqUlhEYzBCX2MxY3U4TEVTZWNhOHc?oc=5",
+        "domain": "acled",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261214T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Yemen army accuses Houthis of planting mines, says 829 militia killed in latest fighting",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORnY0WU1JRGJDdUxBcjZ6WjVuVkxZTjlERzRIUGZ5VWE3QVNSSzNEeXM5WUJ3ZTQxVHlSa0dZbW0zVXItZDljampXZmtXTnNGZWUwSVJ5SFZlLURzaUxtSzRueEI1OFNGN3cxcFVYN3BIZ3Z3TFVRejRUZ1lTN3hRY2hmY0JZZGdrclVFU2FoNDFMQmtIdW1SaktERnhLa3lqNUREVHJjbm5PRjE2UDNQdzlvMHBUUnpFbHQ4WV9PU1lRdXAxYmhQbjN0MUo?oc=5",
+        "domain": "arabnews",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T142329Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US and Israel launch strikes on Iran as conflict reignites",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ0FwbGtURHo5ZTdxbWpoaVJ2S3NyVzhPNTM2OThDakhSRmJ2RTBob0M4Y0pYZklkdlpVeWRPcDFaMlpkQU9FSEc2RTBPb2VVbWlESF9NaTNqaVJFNGI1WU9nRlB1N3JTazZON0xWOHFnMGsyX1pjcnRDaUEwV01welpIRnFEdl9oSlVLNmw4bzZqYWlLMDdfcU9BS1RWdFpNWUVUdEdWUEsxMWpPZkxNSjU5WU1CVE1Gcmo4c0R6MlVlcUQ5S2c?oc=5",
+        "domain": "wbff",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T055228Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "U.S. and Israel reignite Iran conflict with wave of attacks",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53NVU5OW5uU2hOb0RMQmxkQmtIQWU3LUx2OFc0c3cxVVRaejlJZUdJSGhsbGlNdkVVSjRFWEJnMF9oMXlJalJxMG5wVGtueVJEMXpaaXZSRFBEZERLNFFPZG1UdGxTSlJNS3lWbHpyODFydThJemtlajBhT25EeFE?oc=5",
+        "domain": "thejapantimes",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T104436Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Drones strike toward US Embassy in Baghdad amid Iran conflict | Daily Sabah",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVTlkZHBMSS1uTkxjeG5oTE1vR0dud1ZWNlpNM0hfblhDdXBlVzgtRGtRTzJ6ZTZUZXlFak56T2JfQVRXMGptS1VDRWhiTnZGbkRDeU9xMWhUVFAxMTZvZ0ZVWE9oczNBWkRBaXE1dUdsVDJaMU9obnltc0RrdTlIX0pIMnhxcTJiNGJrc05oejdsd0ppS2x5bEZROFRxSXdoZGhmOUNR0gGrAUFVX3lxTFBFaWluSUZ1UGZpZHpwOElNWDBNZm1jRGxkYmFpbzMwOHNSV0dibVNUTDhZWmhPUVhUTzRaVXNSZVpuSWxobW1uSGxUSmU3ekNVeXFzZGFld0JVVDlidDBzQjNmSGFaRUE5anR5Sm5pU0hXaFQ2RnVzRDdkcTVReVBLS3ktTG9LZlV6cV9wWkQ5Z0E2X19QLTVQdENMOEpseHhOdnF5OGpKTHNWVQ?oc=5",
+        "domain": "dailysabah",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T082300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The ICRC in 2026: Our work alongside people living through conflict",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaHhRaXhGMFR2dEI0Q2FSclo5Y2N5SmMzbjdTbTN1VW9UYkZZa3pvTGR2LXNKSWNlZDdzM0hSMEs1cE9CVF9Fb0ZzbTVGS1MtcFhiN2hsMkhOYVpWQjNuTFVrWW5kNk5LTHhVOUNvVkUzeU5nNWt3eTBveU91S0RyMUU0ZjNmQy1oTVlQWkxxT3Rjd2c0THc?oc=5",
+        "domain": "icrc",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261229T100950Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "From global conflict to end-times speculation: Ten predictions for 2027",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaGxvSjRjclpLd1Bzak9ycG9sS2hueWU2SkViNjBhR09SWFNfZ05WQ2tBTm1uWkl5TmtYaVJUcXFqaXhvbVJyQ05mSTNpWmhhWEc3VWFlS2dXTTlTdTRaLXQ5R2lFUWdCZkZReWtNdlZiR1hqcEdReldGbmpFOVVSazAtZ2tqYTh4VU9tckVub25LVkEzOHZ4YzFRM3NMdEdZaS1QdTVFWUtGdw?oc=5",
+        "domain": "www.christiantoday.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T100021Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "IDF says several terror operatives targeted in Gaza strikes amid Iran conflict",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFVhOXJkdFk1Z2cwN2RMUEZ6clp3aDRmRVRrV2JVd0dCVER3TWVGRVlxX09lRXJtRDVILUV5VEFYZ3VEYTMtd0pfU2U5QTg3bFIxWDFRWHc2T21jNU5NQkxZT1I1dWZncFRGOWxTbk1XVms1ZEw4VUw3RjFHZWp2aU5YUTlSd1RDZGtuUlVxLW9hTTBEeXZIU1NZdEd4Tm5YVW9XcC1lemhrQzZ6N0VhbkVHcl9aWXpFdGZCeU5feC1aQQ?oc=5",
+        "domain": "thetimesofisrael",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T135639Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Cyprus intercepts aerial threats amid Iran conflict, orders evacuation near UK air base",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU3o2T3R2UjBRUlkxNzQ5OWR2ZVltMTg0N3Q3Qk1idFBPUEFEVWZZZjV3eGdaLTB4OTJOTWk3dXlwWm1WeU5MeGYxMVpLRW0taG5yRzA2SnZJUDdLRlpKaFI0N1A5dWF3VHNOeWlKUW41eGxpTThzVE1tcUx4MHo5bGtUTUtYU2Z0UUNqZEdHRW45a2t2N1RLNEJLTDI3QTdnRkZ3NWlkLXRBTzc0d3h4RkhFSzltcDZRQ0drZ1ltTDNCckVN?oc=5",
+        "domain": "al-monitor",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T145122Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "EuroLeague’s planned return to Israel in doubt amid renewed conflict",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYl9RTVlWQUs2RC1kM2tMZDhhNDRmcUxxOC1oSjd1TnItV3BiUlNBYU9HSU4wX0NGQjNOOTZMUHFvb2dsNmZFMjZkQ3hKOEJybkxINUxQOU5zZ2NqTlZ5T1c5OHB3bEhmc1p0ZHRialQzdkJxRmt1Rld5TXlkNnY2QjloV2xaSjhSU1ZMbUllSEFpY2dCVFZKNms0WXM2eUk3Q1pWb3B1MWQyOUFzRWxNdXF5OXRrajA?oc=5",
+        "domain": "eurohoops",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T113200Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTy1nZHZaUkVlaHhDeXlUNXdwWXIyMHVEN1RGd2ZjMkoyVlZTWVNpcWMyWGdSQUN2aGFKQ1F1ZFh6UEhhNDNvSElGN2xkWmQyUExHcWd0bkhHMTY3a0owQzI0djNrUGlXbXp5alhCN1IwNHliS04yZWE1ci13SERaN25QU1Q0MTlzQjkwQVVCdm1md2o3WUJ0RWdvUkfSAaIBQVVfeXFMUHdTTlFybEFtNmlfZXBqRUNQeTcxa2FQd1Nma3ItZkxIZzkwTnVNSVpYcmlzR3BJZElXTWlEeDVSb01nRmJhdEhjYno4N3ZRQzFDblg5Y3h4TEdOWk4wXzhiZDY3bTJpT0hVMjJ6MDJwTXFIal9VTWxMSEo4NzF6dkxZR2ZCTjhZX2ZpRDc2MTFnT091emhOWG1qZFhEWFI1VHd3?oc=5",
+        "domain": "aljazeera",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T095837Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "US and Israel reignite Iran conflict with wave of new attacks",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVlJJb0pqTy1BT1JvNUlMSmZ4ellBanJLMW9TVFh6QTVOa01QSkJXU21sTldDWXV6eF9SLUhRNlB1WDBaYktEMlpzSHotQ05VbDlsMEh1NWs3SkFGVEpfblc0ZmZJbWl0UHJtSHVGTEtESTBqODVtRG9KUTFoRzJpd2phbFZGdW1aa1ZSdmh6ZVhwQnMtY3AwMmpLWUJ1Ulo4RG1tSGd1ZERsOWd5bmtUdm1CYms0THlSUGFKRy04TzBtOC1FcG9DNjNEMWpvbENOLU91aC1PWkRCNWVrMngw?oc=5",
+        "domain": "nny360.com",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T151007Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Latest headlines | US renews conflict with Iran with new round of strikes",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTdqTlVjRjlraFdnZmMtOWUyUGk0enhrc2VDX05GUTFnbEdWazlfdUtLS1RJYWhiT0RkZEQ2VFRfa1d2anpoY0VhMmN2QlZZTDk2elJQMWpjdHNrODFweWpacE5fSk9TeEF4dFZKOWlycDlDR2dPSUJSendOb3JpbTBsdTVWanVIOVhjT3VwU1h6MVFKQ29VYUwyaDJMQkJWbTFYcmNR?oc=5",
+        "domain": "9news",
+        "language": "",
+        "tone": 0,
+        "seendate": "20270102T175700Z",
         "source": "GoogleNews"
       }
     ],
     "nato_articles": [
-      {
-        "title": "NATO Integrated Air and Missile Defence",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc1hJRVRjNzB1bmlUVGdVNURFNG8wdnI1emlWd2hhaEhRVlFoOTh2aE5uYzlDS24wSVVvNFhTdHVac1VPdXRsNVM5c3BqWm1GcnZ1N3FrSnRMMWV3TzdOTWxZQk14UUlSb2NxTEhfbkdKX2x0dDhLUjZWVWNLN1BoREdfQnRjV1FvTDdfOUEzaDZhT2xzeENheWxNMHVLZw?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261029T070000Z",
-        "source": "GoogleNews"
-      },
       {
         "title": "North Atlantic Treaty Organization | NATO",
         "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE13S25tWi1faWFQMV93ZmJ4MnI1eFhSMGRYM190eFpjYnQ3ak4xb2NFRjEtQ0lSc2FXcEFz?oc=5",
@@ -508,15 +499,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20251113T214528Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Statement",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNzJKWVJjaEs4ZWhEWmlNb04wb0wwLVdpUnZQV25Sd0NyRFJDODlWWGFSTjI1Skh4RTJlQlV1Tml5QjNRa24zZk9pZHJybXUyUHg4a3BVMUU2U3JJR01LSGwwaWRkRVpCZWREX3pQQV9uZlQ5WXhHS0phc2hzUVVDZWdMSjZOMzlXWHVyaW9fRTBrdms5WTFENzY3d0syc2FCLWZzN0ZVaWlTdEEzZ2RER0l1ZVhzRmxpRE9GYlhRUmxxVElNMUhlTWxyT2FYVElEeWpKVmlYNks?oc=5",
-        "domain": "northatlantictreatyorganizationnato",
-        "language": "",
-        "tone": 0,
-        "seendate": "20261225T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -706,6 +688,15 @@
         "language": "",
         "tone": 0,
         "seendate": "20261006T070000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "NATO Integrated Air and Missile Defence",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc1hJRVRjNzB1bmlUVGdVNURFNG8wdnI1emlWd2hhaEhRVlFoOTh2aE5uYzlDS24wSVVvNFhTdHVac1VPdXRsNVM5c3BqWm1GcnZ1N3FrSnRMMWV3TzdOTWxZQk14UUlSb2NxTEhfbkdKX2x0dDhLUjZWVWNLN1BoREdfQnRjV1FvTDdfOUEzaDZhT2xzeENheWxNMHVLZw?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261029T070000Z",
         "source": "GoogleNews"
       },
       {
@@ -1195,6 +1186,15 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Vox Collegii Newsletter",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jejBXazAyNGJNSzBxWTVUeC1TOU1DcVYwUDFObXgzbm1UUF9NMFE5TWdMT3ZBeHJJUlhCbW9jbGg4c3lTeWNrdk5nVEU2WE1yRXZGUXlfeFVfRkVRS0lhckVMUk1TVTV4QlZGX1d4SHV4cVJBVGY2ZG1B?oc=5",
+        "domain": "natodefensecollege",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261229T170936Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Miah Ellen Hammond-Errey",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PRUZZLVZvbmdxeG1KMlVrd2dGb0VnOWZ1NkU0ZVNuaTRVckVjLXlxdll1clR4TGdDRE42X2x3bjg5bzUzdWFTMnJoQTBGMk1tdGUxTzJRbUx4cVBEZ0ZFR0JLMFBJcWFIU3k1NS1uWFk1Z1RxakJKMDZEOA?oc=5",
         "domain": "natodefensecollege",
@@ -1255,15 +1255,6 @@
         "language": "",
         "tone": 0,
         "seendate": "20250707T145448Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Net assessment: \"competition is for losers\" *",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEJsWVFJdV9wdU1wNWhBUVBqN3hXdjl1NEtXM2cyaTBmZG1oSXVzN004TnNnQzdsU0JLbTVSMFR3OFVRLWZ0TXY4SjdMc1Bkcm51LVpkeHlMWEZMcXFJSTRKSVVoQk1iRzVvYjkybm9Wa2IwZzI1cG5jV2o3OVpoRg?oc=5",
-        "domain": "natodefensecollege",
-        "language": "",
-        "tone": 0,
-        "seendate": "20250707T200403Z",
         "source": "GoogleNews"
       },
       {
@@ -1391,6 +1382,15 @@
         "tone": 0,
         "seendate": "20261015T070000Z",
         "source": "GoogleNews"
+      },
+      {
+        "title": "Secretary General highlights strong NATO-EU cooperation during visit of Commissioner Kubilius",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ2prMUpoUmdOMWdabWZqMDU3YnAwSzNISkVaak1VTEUyT3Yxd0JLdG0zMG5ta0NER0V6QS1qSE9nWjA5cllPcGM3QUpHUGt4LWdvdzd6ZVNaSmRPM3VPRXctUUFYT2ROX184SEVkQUtQbEQ1OUhsSlZVXzlwZktRRGxRRHM4bFd6UG9qd2RPd3MyN1RQV3VNUEhuU0dicHdXc2Qwa3R5Q3RLa2hBQ0NpOEpBaHRaMTJ4VEE5bDEwVmlPZ2pDV1NNWUNNUFQ0YWg0TnpfZkxVcThoYU13SW0xMUxIV1VUMEI0ZHpQY25WYw?oc=5",
+        "domain": "northatlantictreatyorganizationnato",
+        "language": "",
+        "tone": 0,
+        "seendate": "20261028T070000Z",
+        "source": "GoogleNews"
       }
     ],
     "exchange_rates": [
@@ -1479,12 +1479,57 @@
   "entities": [],
   "events": [
     {
-      "title": "Watch US and Israel Reignite Iran Conflict",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMktkOGZHcTR5NmNDdFBZV2JvNEFmZTRGN2I0ZldFMVFUaTdCQmZGOGM0bWtBZ3BKTjRvQlEzdjJnR1JYYm1qd21hX09teXM5SGYwelB5cjFkUVVlQ0dPSl9KdXFhUlcwZF9MWkhWTHFYd3hXTWNYdTI3RVNPVHJEckY4MTJSWFVVd1ltVUM2RDZCa2F4amc?oc=5",
-      "domain": "bloomberg.com",
+      "title": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdk5BUTJfMDVpZWRmcVh3dFRIeFE5UU1TUXh2eFljR0pWbkxZMEdXTjdzbFAzajNUSllwYjA1V2VuUDNhaGZTSXI0VEM0eklUdjkzS1RSTHVhU2hRMFA2VXR1Nl94Zm1HeDJyZXNTUGZJQUd3STAxRU9ycmhGZ29JdGV6b1hGQTVUbVgwaEJUaVpRS2twby01U2ljTFdQNHppX0w0WXdlbHNqcFFsZnJVUWNCTHBycXk1Y2VuOQ?oc=5",
+      "domain": "anadoluajans",
       "language": "",
       "tone": 0,
-      "seendate": "20270102T022223Z",
+      "seendate": "20270102T082725Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Cubans fear more US strikes as Iran conflict kicks off",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rVV8xTjhBa0xRTno4V293N2ZIVEFVT2xJWlNNaXp2MndyWmVXVHItNWh2QTExUEM0WE1EdklXQ2REVFEyc3J6M2dva1lobHJnZDhRR0ZHQmJkUDNEQmxmZEdKOXBHbW1FZmNSQmdiZk9zZm1hd1pzc213?oc=5",
+      "domain": "afp.com",
+      "language": "",
+      "tone": 0,
+      "seendate": "20270102T181753Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "World Leaders Condemn Strikes on Iran, Fearing Wider Conflict",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWpiTTNpRDRHZXFMbEZPeHFGbnU4c0c0b3BBZmFFc2ZKZkNubHpZRWVEYlNUUEJ2NHdoVWVKQXlJSWk2NC1KVHFuX3ZHSEhXX3V5SmNZUE1yUW9uOXJlWHJFZEo2dzRmRjVnYk5MU3FidzM1aFRtbGNEelliems5anhPa2NkeUxmdFg0SEdB?oc=5",
+      "domain": "thenewyorktimes",
+      "language": "",
+      "tone": 0,
+      "seendate": "20270102T160548Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40cU45WlE1RnVhanR5dTktQy1aaHRLWW8wSVNGbWlPTzlxQU5ZcW92akxOWi1jWC1ibmphc3hQeGYzMnRyNUpya1NES1BTbl9VUGh3dGtDQU1CUms?oc=5",
+      "domain": "bbc",
+      "language": "",
+      "tone": 0,
+      "seendate": "20270102T105156Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Trump says Iran supreme leader is dead as strikes kick off wave of reprisals",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "domain": "reuters",
+      "language": "",
+      "tone": 0,
+      "seendate": "20270102T180732Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Oil prices rise as Middle East conflict resumes",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUXVyNU42aE1lMWRxeWRXU0JIeE5ScjVBUzZ3U29wbXY5aXkydmRMOVBDZ3ZiaEEzV3M2UWgxcXB1SkZONloxWThWQ3V2MFJSQ2w2VE1wLU1RWHZUQzZXWFhhcGZkQ213X3UxREtrRkMyTldDVjlDTnIyUmVqY2RhbUtHUm9vcXhFUWdDNHNvWdIBkgFBVV95cUxQVHV5TmRKcUFSWjZjX3FhRFhxY2ozdF9RNDdISHFCakZVdHZXOEdOY3FpMnZISTJoMnV5MHlNSHl3ZkJEVFllQ1R1aDFaRDR4MWZUaTlaRXdYWF93RHRtYUZ4dGdURlRDQUFIRFk4VDlYU2ZRU3hZVndHUGhzX3lEOVRiX0FZYTBzTU52NGJFLTRDZw?oc=5",
+      "domain": "voa-voiceofamericaenglishnews",
+      "language": "",
+      "tone": 0,
+      "seendate": "20270102T153406Z",
       "source": "GoogleNews"
     },
     {
@@ -1497,130 +1542,85 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Trump, Cuba and a recipe for global conflict",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOWs1eEYyRjhhd28xX19falJxQncyVGo2Z1BtWl9JU1IxWEZFWFp2VXR2MWZobVpLMllLTDc0UnJXaWRwOGFwUVEzVDIzRU9ueklNTm9oc2V5b1JndlhJOGo4NHB1U0pWMzFUUGRRTHlQX3VXN2Q3aG1Yc1FhNkxpZXdHSGI?oc=5",
-      "domain": "financialtimes",
+      "title": "World leaders urge US, Israel and Iran to return to diplomacy as conflict spirals",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOREJHNExobzI2Z2JUM1dXWEg4X3ZuNmFTWk1lTWVRYnpjRTM2blhSZElwSm9ORkUxb3R2Ymp1Q1M1T3NseHNqaWw5ZWRqWTN4VDZzR3o1SmQ1Y196cWJrTDNTNm13Vy1fc2kxMEFMZlJtd3dLRzM0YnY4aGFiZUVsanUwbm1sUlROUkhKd3RWd3NkUlZHVS1YNG9jQUoxdkpiek02LTdJd1pDd1BQUEhxZTBad2k4SGRfYzhZSFFkSm15UU01?oc=5",
+      "domain": "theguardian",
       "language": "",
       "tone": 0,
-      "seendate": "20270101T141919Z",
+      "seendate": "20270102T153600Z",
       "source": "GoogleNews"
     },
     {
-      "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNDM0c0ZKX25RSUNMci1fbms1UlVjM1hzdjBNQjRpemNHY1VUbUkyTmFWbUZQNlBXemIwcFB4QndaTTA1STVTTTMwejJkSzk5cVRtY0JHb2gzRk9XbGlwV2JxNzZNSGFNVVpfZ05tS3dXeDBFUkhZZ1JVUkdhVVFVQWowUnFzMHpGMmhsUTc1azQ2M2FqcE5uc3Q0M19qVjRHb3ZiWF9yeXFfNHhXR21MRg?oc=5",
-      "domain": "al-monitor",
+      "title": "Hormuz Shipping Halts Again as Iran Threatens Attacks on Energy",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
+      "domain": "bloomberg",
       "language": "",
       "tone": 0,
-      "seendate": "20270102T024923Z",
+      "seendate": "20270102T171259Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Live updates: U.S., Israel launch new strikes against Iran",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?oc=5",
-      "domain": "pbs",
+      "title": "Could the US-Iran Conflict Trigger a Deeper Bitcoin Selloff?",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMlp0MUh4dno5NzBhNjM5QVNvc1BBQ0JRLU5CRFJON3F1M0QyN2M1LXVTMF9JbHk2anZuWW1YbWtZOXBkSkxiNVFFVGl4enRrR2t2aGJOV0lsWHBuQTBQb3dCQkhpZjBucnF2ZjNHNEtvMzlWRURWYXhhSXFHelYtWC1uV2pCWks2VWRhYXd0RUNHOV91T2sxYlpLdw?oc=5",
+      "domain": "yahoofinance",
       "language": "",
       "tone": 0,
-      "seendate": "20270102T000021Z",
+      "seendate": "20270102T170248Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Islamic Extremists Prolong Armed Conflict in Yemen and Sudan",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2FOT1EwMW9tRnJTTzd1bXRJWF9seFRrT1d3VUFFTC1Lb0dUQlhYQ0ZyaGNNeWs0ZGZKOFczMEpmMzMzZ0duSzNsaDh4NmUybXEwbVBJSUdmWHNpOWdVS09TTDJsS3Q2VzRyT29VMmVvTkp4RFEzOU12U2RQbzh0TDlLaTJReXJhZU9IajRaUzVDUDBmYWY0NEZsVWwzQW1lR1cxVS1fZUJudnljVEYtSDl2QnY?oc=5",
-      "domain": "fairobserver",
-      "language": "",
-      "tone": 0,
-      "seendate": "20270101T175925Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQjhVMXl1SFNGcTJFUmhWYUJQOEZPRFdxRV9lN3Z4VkVITXhmTEc3OWRwZVZseGgxZzE1emNvRUpqNGIzQ0NnTmdHallHcHdwLV9BNHRXaVlkMExuSHZ3M2xZZk1HZ1Bhc0x4Z0RpSF90eTdsdVV6dUs5TDBQSG01TU1JSdIBiAFBVV95cUxNZ0tTZ0FqVE5EdVlqSkJtRDlxZndGVzFYMVI5YTBoSGFPX0l0dy1zeUxxVVdRUWFYNU1rOTAyd1IzME5OdkFjWmMybGs2Q0VwWFJpaWxOc3U5T3dzNk5kNXl4NFF5dkNPbjRaUlYyQzd5enFCM1lKcFQ2VVVBNFltUWlKclJ0anJB?oc=5",
-      "domain": "cnbc",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261231T053943Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "US and Israel launch strikes on Iran as conflict reignites",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ0FwbGtURHo5ZTdxbWpoaVJ2S3NyVzhPNTM2OThDakhSRmJ2RTBob0M4Y0pYZklkdlpVeWRPcDFaMlpkQU9FSEc2RTBPb2VVbWlESF9NaTNqaVJFNGI1WU9nRlB1N3JTazZON0xWOHFnMGsyX1pjcnRDaUEwV01welpIRnFEdl9oSlVLNmw4bzZqYWlLMDdfcU9BS1RWdFpNWUVUdEdWUEsxMWpPZkxNSjU5WU1CVE1Gcmo4c0R6MlVlcUQ5S2c?oc=5",
-      "domain": "wbff",
-      "language": "",
-      "tone": 0,
-      "seendate": "20270102T040456Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Trump Rekindles Iran War After Monthslong Lull",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbllOOEs5VXBPOUpxdzZaMEpFM3FPcWZtRVRCVy1XTDNGYVY5Z2ZLbmtZbW96cVRlMmwwOFRoUUNpemNybGJvZkFwMHE2Nkd1bVlhQl9VMk1rNDNxZ296VG1aUnFTUGl1TWxSeDdpWlJxcHlFUmU2VW5XUnVGQlVFcHJxR19OUkFjbVhQYmo3OUplazZCVldVWElzemJPbVV0a3BSMw?oc=5",
-      "domain": "notus",
-      "language": "",
-      "tone": 0,
-      "seendate": "20270102T020949Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Sirens in southern Israel for 1st time amid Iran conflict",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObW5pczdxb1BrMjhyQmlndXNtczZpV3dWMHJoLXBaUkkydWtoTkRKb1ZMbXJxNmhud3JqTzR1alpvMmtoY0RJYm45VVh3RUY5dmZ0SE9QcTRYWmlHUmxTc1VyU3IxNnRBNDVUa296WldaaUp0blJScWRsZ3FRc3pMbmZoR0MwYm5LeGE4Q3ZXSkxlbFVUaXk0N0d2bmpvUmpwWXRUVURn?oc=5",
+      "title": "IAF has conducted joint strikes directly alongside US in current Iran conflict; Israel also struck targets in Iraq",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEROYWVaQlZZT3RMRjJwaVpJQXBOOWVrcHFoZGQtMmtiNC0tQ1NmSkRraFFzQ2dYX1ZER29aZl94dExKblNKVTZQTlRtek1Wc1FwU29jS0JabVlJUE5GbXlQOHRLQVVZN1BLN1lfMGV0NHdaMy0wRDN1TkZDeGM4WUdhZmViTmc5S0tPbEhDYWgyZkVWUFNUTUhCQ1BjQWlXVWozZzdHbE02dERYOU1vR2FTakJPTldZT3J2bFZkRk5vU09BUmVJRjhNUFljenBPQkpUcFZ6LWlqU2prMWhKWWtOSlNiM2F1NnBqRGdvei0?oc=5",
       "domain": "thetimesofisrael",
       "language": "",
       "tone": 0,
-      "seendate": "20270102T055139Z",
+      "seendate": "20270102T133639Z",
       "source": "GoogleNews"
     },
     {
-      "title": "UN envoy urges stronger protection for children caught in armed conflict",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hX3hIWUdOVWFJT18yNC1jcWoyTFp1aW5WX2ZzeXZLbUJ5UWRtWTJBVFQ2VHJtZU80ajVFY010RFJZSTJqQldxc0NvTTZWaVRmVV9tWFZocw?oc=5",
-      "domain": "unnews",
+      "title": "Today in History: January 2, militia occupies wildlife refuge in Oregon",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXZCQ0NmVHM2NEhsWHJ6dW9uaTdYRVE2WVVfYnVmbXhQWmY2VW9KalNJOWctM1ZVZk1QUjNqZV9xeFFCbm5teEMtcjRSOTk3UENWWmhKU0RodGh1TjRKLWxYVGx5ZzZXLXk5dUlOa2FNSVZTZTNLamhjVjZhYUF6QmRVOFRVYXU4WFZld3VCOTV6STJWbVpXLVg2RlBQNlRoLVdkMGZfaw?oc=5",
+      "domain": "wtopnews",
       "language": "",
       "tone": 0,
-      "seendate": "20261228T091231Z",
+      "seendate": "20270102T091006Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Iran fires missiles after new joint US-Israeli attack",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
-      "domain": "aljazeera",
+      "title": "US-Iran news today: US, Israel target leaders in Iran strikes as Tehran's retaliation kills at least 16 across the Gulf",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSjVLV01xaGtEZ0IyZUx2OUtvUDRFSUllWGFiWGI5bE5qN0RWNDJReE4wdHJWNi1VV1drVjV4UnZ2V2MyRWdibHdqa1dkN3NKOUtqQWsyZEwxejFpUWg3T0ppZHQxVzJmRGRfTFU3UXJNZVloSE5pSFF4X3M3QlBtVk9oOUNuMFdfcFRCZlZsTEt3UmxPd1BVOWFhMC1rZmpWQW02VmJfdmJKSndDMW1ROEhacFRiMm92aXU1Z9IBwgFBVV95cUxPRVJrOWh6TXVXYVBVLWlhMmlGbl9NSjZqdXZYLTctTkRFLURtUzNVVHU0bERGWWJ0SEpReXJ3VWUza01KOVlraXNYMG5xOUJlaHdkZFFZQlJQLVhvenFJbzhWMFBBMEhCOGdfTnVZT2FwbVdSZTVpQk9wTGtBdGxwWHlzUVBUVExBTHJpVHlOdDdxXy16WkQzNjRiZUZ5ZjVtdVBXZ05ka2lxVWM4TVlqQmc1SDNTcDAzdy1qWVdPZGV3QQ?oc=5",
+      "domain": "abc7chicago",
       "language": "",
       "tone": 0,
-      "seendate": "20270102T050123Z",
+      "seendate": "20270102T154033Z",
       "source": "GoogleNews"
     },
     {
-      "title": "US and Israel Reignite Iran Conflict With Wave of Attacks (1)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZGZXNkFVQ2pmeE5fTFR2RnFKWFhGQ1RlcDE4SkQ2VmY3UkloV1BfbVJFZjljUTNCdl9iX0xtcmx2X3pvOWNTRno3UXJpa1pySFM2R2I4bnROa3JHdTNhMjgwcHMtV1F5NVdVWmpxMGpNZkQ3emdBQlF5aDdxZHFrVkIwcExpbWZlMUI1MjlIWDVfcEVrRHRyVGlJeFVoNHpZVHl0Y2lFU0FmUFU?oc=5",
-      "domain": "bloomberggovernmentnews",
+      "title": "France, Italy, and Greece Deploy Frigates to Cyprus Amid Escalating Iran Conflict",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzVLTFl5Sjc3OFh1WFk2X05lNFlUYWpBNE1scnhDU3Z4NU5uX3FNZHppLVp5M2VBUHBWV28wNDVsZXJLLXViNUJITV85ZjBSa2trR0g5OU9kUHZYQTl6QUR5cEZ2RW9Nd3ZCQnM0R2h0WFp2ZXFtUGEtTklYY2pGbi12U3NRU3J5anZDc3pzdFY2YlBFVlZEMA?oc=5",
+      "domain": "navalnews",
       "language": "",
       "tone": 0,
-      "seendate": "20270102T020300Z",
+      "seendate": "20270102T170955Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Civil Unrest Index",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYllPaW96dVlnaHgyeENpN014ZkVjQjdzc3MxUmM2MlJPTWdIS3p0X3NSdGI2Wk5jUDRqOVZ1cjhBQ0Q0NGpqUlhEYzBCX2MxY3U4TEVTZWNhOHc?oc=5",
-      "domain": "acled",
+      "title": "US and Israel return to full conflict in Iran",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRmU0cnpKM09UX3NyLVRHdXNjd1dUMWtKT1BJRzNxZlh1c1NSUUtNYVlaUnY3RENOdlpEd1RkTUhPS1J4NlNZNFVXZHdoRWphVGs1RC1Gdzc3dV9nV2RUTW5SUmcxS2U2LVltMllGcGhXRkJhSnAzTzhGd3NNNjZoeUln?oc=5",
+      "domain": "asiatimes",
       "language": "",
       "tone": 0,
-      "seendate": "20261214T080000Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Iraq reports progress in talks to rein in powerful Iran-backed militia",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGVqRnAzY2lhcFFITjRxeFEyU1lIdTFZNXdsWVAxT2JCS3gxdC1kWnhhcll5aXRHNU8zdDRlN0tLRUVfV3VXR0wxQWNSdzl5QXpsZ2l2ZkVzeDc3TU1yYnRVbkhBQjF5Z0h0V19YTWtOeDBvc19TbDBnR2sxZUdXNzlFQ3loUTBzci1maW1yaWlpcW1nWWNDMEo3Rkl6b1MzdnFON29IZHVQNVU?oc=5",
-      "domain": "nbcnews",
-      "language": "",
-      "tone": 0,
-      "seendate": "20261230T122222Z",
+      "seendate": "20270102T103521Z",
       "source": "GoogleNews"
     }
   ],
   "timeseries": [],
   "llm_summary": "",
   "early_warning": {
-    "issued_at": "2027-01-02T06:19:29.685425+00:00",
+    "issued_at": "2027-01-02T18:24:48.036169+00:00",
     "horizon": "0-14 days",
     "classification": "precursor-anomaly-watch-not-event-probability",
-    "score": 0.0,
+    "score": 2.0,
     "level": "ROUTINE",
     "confidence": "MEDIUM",
     "confidence_score": 65.0,
@@ -1629,11 +1629,11 @@
         "id": "narrative_pressure",
         "label": "Cross-source precursor language",
         "available": true,
-        "score": 0.0,
+        "score": 3.8,
         "events_considered": 50,
-        "precursor_event_count": 0,
-        "precursor_share": 0.0,
-        "independent_sources": 40,
+        "precursor_event_count": 1,
+        "precursor_share": 0.02,
+        "independent_sources": 38,
         "signals": [
           {
             "id": "force_posture",
@@ -1662,10 +1662,22 @@
           {
             "id": "systems_disruption",
             "label": "Systems Disruption",
-            "event_count": 0,
-            "independent_sources": 0,
+            "event_count": 1,
+            "independent_sources": 1,
             "cross_source_confirmed": false,
-            "evidence": []
+            "evidence": [
+              {
+                "title": "Israel’s cyber directorate warns: cyberattacks in Iran conflict will be more powerful and faster than ever",
+                "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fZEJ5M3NGVGxqQjExZF83MzRrOUR2bTZtb2VVdUZ4NmdnQ0xqM1ZnNFNQNTA5ZDJ5cGE2MkViRXNkZkNLNk12N25nX2RYMnpEdW12aVp4OEJCZ2MzRTUtNlhGNURqNkRq?oc=5",
+                "source": "ctechbycalcalist",
+                "terms": [
+                  "cyberattack"
+                ],
+                "baskets": [
+                  "systems_disruption"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -1675,10 +1687,10 @@
         "available": true,
         "score": 0.0,
         "articles_considered": 100,
-        "current_window_articles": 0,
+        "current_window_articles": 1,
         "current_weighted_term_rate": 0.0,
-        "baseline_weeks": 12,
-        "anomaly_z": -0.99,
+        "baseline_weeks": 11,
+        "anomaly_z": -1.01,
         "evidence": [],
         "query_scope": "Google News RSS results restricted to site:nato.int; 90-day window"
       },
@@ -1717,16 +1729,6 @@
     },
     "alerts": [],
     "history": [
-      {
-        "timestamp": "2026-10-18T15:53:38.680255+00:00",
-        "score": 0.0,
-        "level": "ROUTINE",
-        "components": {
-          "narrative_pressure": 0.0,
-          "nato_posture_shift": 0.0,
-          "cross_market_dislocation": 0.0
-        }
-      },
       {
         "timestamp": "2026-10-18T20:45:36.546083+00:00",
         "score": 0.0,
@@ -3516,11 +3518,21 @@
           "nato_posture_shift": 0.0,
           "cross_market_dislocation": 0.0
         }
+      },
+      {
+        "timestamp": "2027-01-02T18:24:48.036169+00:00",
+        "score": 2.0,
+        "level": "ROUTINE",
+        "components": {
+          "narrative_pressure": 3.8,
+          "nato_posture_shift": 0.0,
+          "cross_market_dislocation": 0.0
+        }
       }
     ],
     "data_health": {
       "events_considered": 50,
-      "independent_sources": 40,
+      "independent_sources": 38,
       "nato_articles_considered": 100,
       "market_series_available": 0,
       "available_components": 2,
